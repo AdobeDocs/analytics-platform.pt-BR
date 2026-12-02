@@ -30,12 +30,12 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: b8df7948f34976921078790fe74b57bf4489173b
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1179'
 ht-degree: 1%
 ---
-# Insights de conversa
+# Conversation Insights
 
 {{release-limited-testing}}
 
@@ -59,6 +59,11 @@ Com os Insights de conversa, você pode entender:
 * Como as conversas afetam seus KPIs.
 
 Você pode determinar o desempenho de seus agentes em relação às diretivas, o grau de adesão dos agentes às diretrizes da marca e se os resultados justificam o custo de execução dos agentes.
+
+>[!IMPORTANT]
+>
+>Você é responsável por garantir que os dados de conversa fornecidos à Adobe estejam em conformidade com as obrigações aplicáveis de privacidade e proteção de dados, incluindo a remoção ou o tratamento de informações de identificação pessoal (PII), quando necessário. A Adobe não verifica dados de conversa em busca de PII ou outras informações confidenciais e não limpa, oculta ou remove automaticamente essas informações dos dados fornecidos.
+
 
 
 ## Conceitos
@@ -176,7 +181,7 @@ Os Insights de conversa são criados com base em três funcionalidades principai
 * **Extração de sinal e combinação de conversa**: transforma as solicitações e respostas não estruturadas (também conhecidas como transformações) em pontos de dados relatáveis, como intenção e sentimento. Assim, os usuários podem relatar esses pontos de dados em escala.
 * **Relatórios**: para determinar a eficácia e o ROI de um agente, analise as conversas em escala no contexto da jornada do cliente.
 
-O processo geral de coleta de dados, extração de sinais e combinação de conversas é descrito abaixo.
+O processo geral de coleta de dados, extração de sinais e combinação de conversas é descrito na seção a seguir.
 
 ![Ilustração de como funciona do Conversation Insights](assets/conversation-insights.png){zoomable="yes"}
 
