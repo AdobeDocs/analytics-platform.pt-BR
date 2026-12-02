@@ -41,14 +41,14 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '2440'
+source-wordcount: '2441'
 ht-degree: 9%
 ---
 # Medidas de proteção do Customer Journey Analytics
 
-Este documento fornece limites para vários componentes do Customer Journey Analytics. Para obter medidas de proteção, parâmetros de escopo e direitos, consulte a [Descrição do Produto para o Customer Journey Analytics](https://helpx.adobe.com/br/legal/product-descriptions/customer-journey-analytics.html), a [Descrição do Produto para o Complemento do Adobe Analytics: Customer Journey Analytics](https://helpx.adobe.com/br/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html) ou a [Descrição do Produto para o Customer Journey Analytics B2B edition](https://helpx.adobe.com/br/legal/product-descriptions/customer-journey-analytics-b2b.html).
+Este documento fornece limites para vários componentes do Customer Journey Analytics. Para obter medidas de proteção, parâmetros de escopo e direitos, consulte a [Descrição do Produto para o Customer Journey Analytics](https://helpx.adobe.com/br/legal/product-descriptions/customer-journey-analytics.html), a [Descrição do Produto para o Complemento do Adobe Analytics: Customer Journey Analytics](https://helpx.adobe.com/br/legal/product-descriptions/adobe-analytics-addon-customer-journey-analytics.html) ou a [Descrição do Produto para o Customer Journey Analytics B2B edition](https://helpx.adobe.com/legal/product-descriptions/customer-journey-analytics-b2b.html).
 
 ## Tipos de limite
 
@@ -126,7 +126,7 @@ Alguns dos recursos e seu valor associado para o limite dependem do pacote do Cu
 
 {style="table-layout:auto"}
 
-Consulte também [Medidas de proteção da Real-time Customer Data Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/rtcdp/guardrails/overview) da Experience Platform.
+Consulte também [Medidas de proteção da Real-time Customer Data Platform](https://experienceleague.adobe.com/en/docs/experience-platform/rtcdp/guardrails/overview) da Experience Platform.
 
 
 ## Expiração automatizada do conjunto de dados
@@ -165,15 +165,15 @@ Consulte também [Medidas de proteção da Real-time Customer Data Platform](htt
 | Nome | Valor | Tipo de limite | Descrição |
 |---|--:|---|---|
 | Campos | 10.000 | Proteção imposta pelo sistema | Número máximo de propriedades ou campos por linha em um conjunto de dados. |
-| Cadeias de Caracteres Exclusivas | 10 milhões - 1 bilhão | Proteção imposta pelo sistema | Número máximo de chaves exclusivas por conjunto de dados de pesquisa. Depende do pacote do Customer Journey Analytics (consulte Descrição do produto).<ul><li>Fundação: 10 milhões.</li><li>Select: 100 milhões.</li><li>Prime: 250 milhões.</li><li>Ultimate: 1 bilhão</li><ul> |
+| Cadeias de Caracteres Exclusivas | 10 milhões - 1 bilhão | Proteção imposta pelo sistema | Número máximo de chaves exclusivas por conjunto de dados de pesquisa. Depende do pacote do Customer Journey Analytics (consulte Descrição do produto).<ul><li>Fundação: 10 milhões.</li><li>Select: 100 milhões</li><li>Prime: 250 milhões.</li><li>Ultimate: 1 bilhão</li><ul> |
 | Linhas por pessoa | 1 milhão | Proteção imposta pelo sistema | Número máximo de linhas por ID de pessoa única em um determinado mês em uma conexão. |
 | Linhas por dia | 2,5 bilhões | Proteção de desempenho | Número médio máximo de linhas por dia em uma conexão. |
-| Linhas por conexão por ano | Varia de acordo com o data center atribuído (consulte a descrição para obter mais informações) | Proteção de desempenho | Limite de linha por ano em uma conexão. Os limites listados abaixo entram em vigor em 20 de janeiro de 2026 e podem aumentar com o tempo, para permitir mais linhas por conexão. <p>O limite de linha varia dependendo do data center atribuído, da seguinte maneira:</p><ul><li>**EUA Azure (padrão para clientes dos EUA)**: aproximadamente 500 bilhões (cerca de 42 bilhões por mês)</li><li>**EUA AWS (disponível por solicitação para clientes dos EUA)**: aproximadamente 30 bilhões (cerca de 2,5 bilhões por mês)</li><li>**Amsterdã**: aproximadamente 200 bilhões (cerca de 16,5 bilhões por mês)</li><li>**Todos os outros data centers**: 25 bilhões (cerca de 2 bilhões por mês)</li></ul><p>Se você espera exceder esses limites e deseja evitar problemas de degradação de desempenho, entre em contato com a equipe de conta da Adobe para discutir configurações alternativas.</p><p>As organizações podem escolher seu data center ao implementar inicialmente o AEP+Apps. Normalmente, essa decisão se baseia nos requisitos de residência de dados de cada cliente. Todos os casos de uso do AEP+Apps (não apenas volumes de linhas no Customer Journey Analytics) devem ser considerados ao escolher um data center.</p><p>Para obter informações sobre como visualizar a qual data center você está atribuído, consulte [locais de hospedagem do Customer Journey Analytics](/help/technotes/data-centers.md).</p> |
+| Linhas por conexão por ano | Varia de acordo com o data center atribuído (consulte a descrição para obter mais informações) | Proteção de desempenho | Limite de linha por ano em uma conexão. Os limites listados abaixo podem aumentar com o tempo, para permitir mais linhas por conexão. <p>O limite de linha varia dependendo do data center atribuído, da seguinte maneira:</p><ul><li>**EUA Azure (padrão para clientes dos EUA)**: aproximadamente 500 bilhões (cerca de 42 bilhões por mês)</li><li>**EUA AWS (disponível por solicitação para clientes dos EUA)**: aproximadamente 250 bilhões (cerca de 21 bilhões por mês)</li><li>**Amsterdã**: aproximadamente 250 bilhões (cerca de 21 bilhões por mês)</li><li>**Canadá**: aproximadamente 250 bilhões (cerca de 21 bilhões por mês)</li><li>**Todos os outros data centers**: 25 bilhões (cerca de 2 bilhões por mês)</li></ul><p>Se você espera exceder esses limites e deseja evitar problemas de degradação de desempenho, entre em contato com a equipe de conta da Adobe para discutir configurações alternativas.</p><p>As organizações podem escolher seu data center ao implementar inicialmente o AEP+Apps. Normalmente, essa decisão se baseia nos requisitos de residência de dados de cada cliente. Todos os casos de uso do AEP+Apps (não apenas volumes de linhas no Customer Journey Analytics) devem ser considerados ao escolher um data center.</p><p>Para obter informações sobre como visualizar a qual data center você está atribuído, consulte [locais de hospedagem do Customer Journey Analytics](/help/technotes/data-centers.md).</p> |
 | Tamanho da linha | 2 | Proteção de desempenho / Proteção imposta pelo sistema | Tamanho médio em quilobytes por linha de dados assimilados na Customer Journey Analytics (limite flexível). Um limite estático para o tamanho da linha é determinado por medidas de proteção para a assimilação de dados no Experience Platform. |
 
 {style="table-layout:auto"}
 
-Consulte também [Medidas de proteção para assimilação de dados](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=pt-BR) do Experience Platform.
+Consulte também [Medidas de proteção para assimilação de dados](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html) do Experience Platform.
 
 
 ## Exportação de dados de destinos
@@ -185,7 +185,7 @@ Consulte também [Medidas de proteção para assimilação de dados](https://exp
 
 {style="table-layout:auto"}
 
-Consulte também [Medidas de proteção de exportação do conjunto de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/guardrails#dataset-exports) do Experience Platform
+Consulte também [Medidas de proteção de exportação do conjunto de dados](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/guardrails#dataset-exports) do Experience Platform
 
 
 ## Zona de aterrissagem de dados
@@ -303,7 +303,7 @@ Consulte também [Medidas de proteção de exportação do conjunto de dados](ht
 
 >[!NOTE]
 >
->Os tempos de processamento abaixo são medidas de proteção, não contratos de nível de serviço (SLAs). A latência varia dependendo da configuração do cliente, dos volumes de dados e dos aplicativos do consumidor. Os tempos de processamento real geralmente são mais rápidos. Consulte seu contrato com a Customer Journey Analytics para obter os termos contratuais e SLAs específicos. Consulte [Medidas de proteção para assimilação de dados](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=pt-BR) do Experience Platform para obter mais informações.
+>Os tempos de processamento abaixo são medidas de proteção, não contratos de nível de serviço (SLAs). A latência varia dependendo da configuração do cliente, dos volumes de dados e dos aplicativos do consumidor. Os tempos de processamento real geralmente são mais rápidos. Consulte seu contrato com a Customer Journey Analytics para obter os termos contratuais e SLAs específicos. Consulte [Medidas de proteção para assimilação de dados](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html) do Experience Platform para obter mais informações.
 
 | Fluxo de dados | Latência esperada |
 |---|---|
