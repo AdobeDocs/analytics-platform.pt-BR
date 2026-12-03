@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
 workflow-type: tm+mt
 source-wordcount: '1323'
-ht-degree: 4%
+ht-degree: 13%
 ---
 
 # Configurar uma visualização de matriz
@@ -82,7 +82,7 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Contagem de sobreposição versus intensidade de correlação"
->abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada na qual um item de dimensão de linha e um item de dimensão de coluna se sobrepõem.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próxima a métrica dos dois itens de dimensão se move ao longo do tempo. Um valor de +1 significa que eles sobem e caem juntos, 0 significa que não há relacionamento, e -1 significa que eles se movem em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem ter uma forte correlação.</p>"
+>abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada na qual um item de dimensão de linha e um item de dimensão de coluna se sobrepõem.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próxima a métrica dos dois itens de dimensão se move ao longo do tempo. Um valor de +1 significa que eles variam na mesma direção, 0 significa que não há relação entre eles e -1 significa que variam em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -94,7 +94,7 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 
    * [!UICONTROL **Contagem de sobreposição**]: mostra a quantidade de sobreposição existente para cada item de dimensão de linha com cada item de dimensão de coluna. Cada célula mostra o valor da métrica selecionada para as pessoas, sessões ou eventos (dependendo do container) em que ambos os itens de dimensão ocorrem.
 
-   * [!UICONTROL **Intensidade da correlação**]: mostra o quão perto a métrica selecionada para cada item de dimensão de linha e cada item de dimensão de coluna se move juntos no intervalo de datas do painel, como uma correlação linear de -1 a +1. Um valor de +1 significa que os dois itens de dimensão sempre sobem e caem juntos, 0 significa que não há relação e -1 significa que eles sempre se movem em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem ter uma forte correlação. A correlação é calculada na granularidade de tempo mostrada na configuração [!UICONTROL **Granularidade de correlação**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+   * [!UICONTROL **Intensidade da correlação**]: mostra o quão perto a métrica selecionada para cada item de dimensão de linha e cada item de dimensão de coluna se move juntos no intervalo de datas do painel, como uma correlação linear de -1 a +1. Um valor de +1 significa que os dois itens de dimensão sempre sobem e caem juntos, 0 significa que não há relação e -1 significa que eles sempre se movem em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte. A correlação é calculada na granularidade de tempo mostrada na configuração [!UICONTROL **Granularidade de correlação**]. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
    Uma legenda no canto superior direito da visualização Matriz mostra a escala de cores da exibição atual: baixa a alta para contagem de sobreposição ou negativa (-1) a positiva (+1) para intensidade de correlação.
 
@@ -154,7 +154,7 @@ Para exibir a sobreposição em uma visualização Venn:
 
 1. Em uma visualização de Matriz, clique com o botão direito do mouse na célula cuja sobreposição você deseja exibir.
 
-1. Selecione [!UICONTROL **Exibir em Venn**].
+1. Select [!UICONTROL **Programa em Venn**].
 
    Uma visualização de Venn é adicionada ao painel. Um círculo representa o item de dimensão da linha e o outro círculo representa o item de dimensão da coluna. A visualização de Venn usa a mesma métrica que a visualização de Matrix. <!-- SME CHECK: Where is the Venn visualization added? Are segments created for each dimension item, and do they use the Matrix container? Is the option available for diagonal cells and in the Correlation strength view? -->
 
