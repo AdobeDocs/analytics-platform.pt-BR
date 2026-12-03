@@ -49,10 +49,10 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 616f285c80b32279ea75f22dabe471831153cf2b
+source-git-commit: abba8ac9f616261dfe6a0996968ff3af4bd10043
 workflow-type: tm+mt
-source-wordcount: '1461'
-ht-degree: 17%
+source-wordcount: '1351'
+ht-degree: 16%
 ---
 # Notas de versão atuais do Customer Journey Analytics (outubro a dezembro de 2026)
 
@@ -73,9 +73,7 @@ Essas notas de versão abordam o período de outubro de 2026. As versões do Ado
 | **CX Enterprise Coworker: faça perguntas sobre seu conteúdo** <br/>Agora você pode usar o Chat do Colaborador para obter respostas precisas sobre seu conteúdo do Content Analytics. Faça uma pergunta específica, como &quot;Quais imagens geraram mais receita no último trimestre?&quot;, ou geral, como &quot;Qual tipo de conteúdo devo priorizar?&quot;. O colaborador entende como os dados do Content Analytics são estruturados e aplica as regras de relatório que um analista experiente aplicaria, para que profissionais de marketing e outros usuários empresariais obtenham resultados confiáveis sem um profundo conhecimento sobre o Content Analytics.<p></p>Para obter mais informações, consulte [Fazer perguntas sobre seu conteúdo com o Chat do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions) | 14 de outubro de 2026 | 3 de novembro de 2026 |
 | **Experiência no produto para o Colaborador**<br/> O Colaborador agora está disponível em um painel de chat no Analysis Workspace. O Colaborador usa o projeto aberto como contexto, para que você possa fazer perguntas sobre a análise sem explicar o que o projeto contém.<p>Usando a experiência no produto para o Colaborador, você pode:</p><ul><li>Resuma o projeto aberto, encontre insights e execute a análise de causa raiz.</li><li>Crie e edite o projeto com prompts em linguagem natural. Por exemplo, você pode adicionar painéis e tabelas, analisar dados, alterar tipos de visualização e intervalos de datas e criar segmentos.</li></ul><p>Para obter mais informações, consulte [Usar a experiência no produto para o Colaborador](/help/analysis-workspace/coworker.md).</p> | 29 de outubro de 2026 | A ser determinado |
 | **API do Customer Journey Analytics: relatórios de tendências de data avançados**<br/> Um novo guia descreve recursos avançados de relatórios de tendências de data, incluindo comparações de intervalo de datas e adição de segmentos.<p>Para obter mais informações, consulte [Relatórios de tendências de data avançados](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced) na documentação da API do Customer Journey Analytics.</p> | | 1 de novembro de 2026 |
-| **API do Customer Journey Analytics: Automatizar relatórios recorrentes**<br/> Um novo guia descreve como configurar relatórios recorrentes do Customer Journey Analytics para seu fluxo de trabalho automatizado, com métricas novas em um agendamento.<p>(Link para a documentação a seguir).</p> | | 30 de novembro de 2026 |
-| **API do Customer Journey Analytics: Relatórios de detalhamento**<br/> Um novo guia descreve solicitações simples de relatórios de detalhamento e fornece exemplos. O guia também explica a diferença entre detalhamentos simples e [relatórios de várias dimensões](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim).<p>(Link para a documentação a seguir).</p> | | 30 de novembro de 2026 |
-| **API do Customer Journey Analytics: práticas recomendadas de visualização de dados**<br/> Um novo guia descreve as práticas recomendadas para trabalhar com identificadores de visualização de dados em vários serviços de API.<p>(Link para a documentação a seguir).</p> | | 30 de novembro de 2026 |
+
 
 
 ### Correções no Customer Journey Analytics

@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ Foram feitas as seguintes atualizações na documentação do Customer Journey A
 
 | Recurso | Descrição |
 |---|---|
+| **dezembro de 2026** | |
+| Grades de proteção para linhas por conexão por ano | Atualização da [garantia para linhas por conexão por ano](/help/technotes/guardrails.md#data-transfer-limits) com limites mais altos para alguns data centers. |
 | **novembro de 2026** | |
 | Usar o Colaborador ao atualizar para o Customer Journey Analytics | Atualização do [Upgrade do Adobe Analytics para o Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) com links para novos recursos do Adobe CX Enterprise Coworker, como gerar etapas de atualização e validar seus dados. |
 | Escopo de desduplicação de métrica | Removido o cuidado aplicado quando o escopo de desduplicação de uma [métrica era definido como Pessoa](/help/data-views/component-settings/metric-deduplication.md), que afirmava que a métrica era avaliada por meses completos do calendário. Para uma métrica com um escopo de desduplicação definido como Pessoa, a desduplicação agora se aplica somente na janela de relatórios selecionada. |
