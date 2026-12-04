@@ -15,7 +15,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
+source-git-commit: d4e5167bfcb453e16eb83e523f8fe8f704df5ce9
 workflow-type: tm+mt
 source-wordcount: '2154'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Confirme ambas as partes da entrega:
 1. O Brand Visibility está recebendo e detectando os logs do site relevante. O site está então disponível para seleção na origem do Adobe Brand Visibility no Experience Platform.
 
 O encaminhamento de log BYOCDN fornece os dados de solicitação de CDN do lado do servidor usados para análise de tráfego de agente automatizado. Os dados não dependem da execução das tags JavaScript em um navegador. O necessário
-O feed de log da CDN garante que o conjunto de dados de resumo de downstream contenha os dados de tráfego de agente de Visibilidade da marca desejados. Consulte a [referência de encaminhamento de log BYOCDN](https://experienceleague.adobe.com/pt-br/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) para obter mais informações.
+O feed de log da CDN garante que o conjunto de dados de resumo de downstream contenha os dados de tráfego de agente de Visibilidade da marca desejados. Consulte a [referência de encaminhamento de log BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) para obter mais informações.
 
 ### Informações necessárias
 
@@ -309,6 +309,7 @@ A integração de entrada está pronta para a configuração do Customer Journey
 
 >[!MORELIKETHIS]
 >
->* [Conector de origem do Adobe Brand Visibility](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/bv)
->* [Conectar o Adobe Brand Visibility ao Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>* [Conector de origem do Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [Conectar o Adobe Brand Visibility ao Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
 >
+
