@@ -443,7 +443,7 @@ Essa coluna provavelmente mapeia dezenas de métricas separadas, dependendo da i
 
 1. Use a pesquisa `event.tsv` para mapear cada valor numérico para seu nome de métrica.
 1. Use o documento de design da solução para mapear cada nome de evento do Analytics para o nome de métrica correspondente no Customer Journey Analytics.
-1. Selecione o componente mapeado na interface de Visualizações de dados e anote a ID do componente. Se a ID do componente for muito difícil de controlar, você poderá preencher o campo de ID de alias do feed de dados e usá-lo.
+1. Select o componente mapeado na interface de visualizações de dados e anote a ID do componente. Se a ID do componente for muito difícil de controlar, você poderá preencher o campo de ID de alias do feed de dados e usá-lo.
 1. Repita o processo para cada métrica que sua organização usa.
 
 {{cja-df-post}}
@@ -483,7 +483,7 @@ O Customer Journey Analytics não respeita as &quot;ocorrências excluídas&quot
 1. Verifique se o campo XDM que sinaliza as ocorrências excluídas está incluído como um componente (dimensão ou métrica, dependendo de como você configurou esse sinalizador). Selecionar [Ocultar componente nos relatórios](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-dataviews/component-settings/overview) provavelmente é benéfico para este campo.
 1. Em [Configurações de visualização de dados](/help/data-views/session-settings.md), selecione o menu suspenso **[!UICONTROL Adicionar segmento]** e selecione **[!UICONTROL Criar segmento]**.
 1. Crie um segmento que exclua todos os eventos em que o componente de ocorrência de exclusão existe ou contém valores que você deseja excluir.
-1. Selecione **[!UICONTROL Salvar]** no segmento e na visualização de dados.
+1. Select **[!UICONTROL Save]** no segmento e na visualização de dados.
 
 As ocorrências excluídas agora não existem nos relatórios do Customer Journey Analytics, mas ainda estão disponíveis nas exportações do feed de dados.
 

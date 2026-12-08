@@ -77,7 +77,7 @@ Você pode usar a [interface de usuário](https://experienceleague.adobe.com/pt-
 
 ### Criar consulta
 
-Você pode usar toda a funcionalidade do SQL ANSI padrão para instruções SELECT e outros comandos limitados para criar e executar queries que geram os dados para seu feed de dados. Consulte [Sintaxe SQL](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/syntax) para obter mais informações. Além dessa sintaxe SQL, o Adobe oferece suporte a:
+Você pode usar toda a funcionalidade do ANSI SQL padrão para instruções SELECT e outros comandos limitados para criar e executar queries que geram os dados para seu feed de dados. Consulte [Sintaxe SQL](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/syntax) para obter mais informações. Além dessa sintaxe SQL, o Adobe oferece suporte a:
 
 - [Funções definidas pela Adobe (ADF)](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/adobe-defined-functions) pré-criadas que ajudam a executar tarefas comerciais comuns em dados de eventos armazenados no data lake da Experience Platform, incluindo funções para [Sessionização](https://experienceleague.adobe.com/pt-br/docs/analytics/components/virtual-report-suites/vrs-mobile-visit-processing) e [Atribuição](https://experienceleague.adobe.com/pt-br/docs/analytics/analyze/analysis-workspace/attribution/overview),
 - várias [funções Spark SQL](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/spark-sql-functions) internas,
@@ -398,7 +398,7 @@ Os seguintes destinos de armazenamento na nuvem são compatíveis:
 
 É possível exportar e agendar a exportação de seus conjuntos de dados de saída por meio da interface do usuário do Experience Platform. Esta seção descreve as etapas envolvidas.
 
-#### Selecionar destino
+#### Destino do Select
 
 Determine para qual destino de armazenamento na nuvem você deseja exportar o conjunto de dados de saída. Em seguida, [selecione o destino](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination). Quando ainda não tiver configurado um destino para o armazenamento na nuvem de sua preferência, você deve [criar uma nova conexão de destino](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/connect-destination).
 
@@ -411,7 +411,7 @@ Como parte da configuração de um destino, você pode
 
 #### Selecionar conjunto de dados
 
-Ao selecionar o destino, na próxima etapa **[!UICONTROL Selecionar conjuntos de dados]**, é necessário selecionar o conjunto de dados de saída na lista de conjuntos de dados. Se você tiver criado várias consultas programadas e quiser que os conjuntos de dados de saída sejam enviados para o mesmo destino de armazenamento na nuvem, poderá selecionar os conjuntos de dados de saída correspondentes. Consulte [Selecionar seus conjuntos de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets) para obter mais informações.
+Ao selecionar o destino, na próxima etapa **[!UICONTROL conjuntos de dados do Select]**, é necessário selecionar o conjunto de dados de saída na lista de conjuntos de dados. Se você tiver criado várias consultas programadas e quiser que os conjuntos de dados de saída sejam enviados para o mesmo destino de armazenamento na nuvem, poderá selecionar os conjuntos de dados de saída correspondentes. Consulte [Select seus conjuntos de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets) para obter mais informações.
 
 #### Programar exportação do conjunto de dados
 
