@@ -47,31 +47,31 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # Relatórios de dados do Marketo Engage
 
-Você pode aproveitar os conjuntos de dados disponíveis do Marketo Engage no Experience Platform para fornecer análises e soluções de relatórios valiosas para profissionais de marketing B2B. Em seguida, relate esses conjuntos de dados na Customer Journey Analytics.
+Para fornecer análises e soluções de relatórios valiosas para profissionais de marketing B2B, aproveite os conjuntos de dados disponíveis do Marketo Engage no Experience Platform. Em seguida, relate esses conjuntos de dados na Customer Journey Analytics.
 
 Esteja ciente que:
 
 * Os relatórios do Marketo Engage são melhores para medir e otimizar programas de marketing diretamente no Marketo e são rápidos, prescritivos e fáceis de usar pelo profissional de marketing.
-* O Customer Jornada Analytics fornece uma solução de análise personalizável muito mais ampla para jornadas de clientes que abrangem vários canais, produtos e unidades de negócios, incluindo, mas não se limitando a, dados do Marketo.
+* A Customer Journey Analytics fornece uma solução de análise personalizável muito mais ampla para jornadas de clientes que abrangem vários canais, produtos e unidades de negócios, incluindo, mas não se limitando a, dados da Marketo.
 
 Consulte [comparação de relatórios](#reporting-comparison) para obter mais detalhes.
 
 >[!NOTE]
 >
->Você pode considerar o [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md) para obter muito mais valor dos dados do Marketo Engage. Você pode combinar conjuntos de dados do Marketo Engage com conjuntos de dados de conta e pesquisa. E relatar o nível da conta e da oportunidade no Customer Journey Analytics B2B edition.
+>Considere o [Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md) para obter muito mais valor dos dados do Marketo Engage. Você pode combinar conjuntos de dados do Marketo Engage com conjuntos de dados de conta e pesquisa. E relatar o nível da conta e da oportunidade no Customer Journey Analytics B2B edition.
 >
 
 
 Para criar relatórios sobre dados do Marketo Engage no Customer Journey Analytics, siga estas etapas:
 
-+++Selecionar estratégia de ID
++++Estratégia da Select ID
 
 Se quiser assimilar dados de atividade do Marketo na Customer Journey Analytics, é necessário selecionar uma estratégia de ID apropriada para garantir que os dados do Marketo possam ser vinculados aos dados do Customer Journey Analytics.
 
@@ -96,28 +96,30 @@ A compilação em gráfico ajuda das seguintes maneiras:
 A compilação em gráfico é uma solução viável para vincular dados do Marketo e do Customer Journey Analytics porque:
 
 * Os dados do evento da Web têm uma ID persistente em cada linha (por exemplo, ECID).
-* Os dados do Marketo têm IDs confiáveis nos dados com Munckin ID, ECID e email.
+* Os dados do Marketo têm IDs confiáveis nos dados com Munchkin ID, ECID e email.
 * A compilação baseada em gráfico liga deterministicamente a ECID à Munchkin ID, ao email ou a qualquer outra ID disponível nos dados do Marketo.
 * A compilação baseada em gráfico usa as regras de vinculação e os namespaces do Gráfico de identidade configurados explicitamente.
 
 Para verificar essa estratégia de ID, execute um piloto controlado de compilação baseada em gráfico.
 
-1. Adicione a ECID como um campo personalizado no Marketo e adicione o campo personalizado ao código de JavaScript do lado do cliente munckin.js para a coleta de dados do Marketo Engage.
+1. Adicione a ECID como um campo personalizado no Marketo e adicione o campo personalizado ao código do JavaScript do lado do cliente munchkin.js para coleta de dados do Marketo Engage.
 1. Configure uma conexão temporária de Jornada ao cliente que inclua pelo menos um conjunto de dados do Marketo e um conjunto de dados de evento da Web.
-1. Defina um intervalo de dados estreito para trazer uma quantidade limitada, mas representável, de dados.
+1. Defina um intervalo estreito de dados para importar uma quantidade limitada, mas representável, de dados.
 1. Verifique a compilação por meio da configuração de uma visualização de dados e relatórios no Workspace. Consulte as etapas abaixo para obter mais informações.
+
+Para fornecer um comportamento mais estável de assimilação de dados e gerenciamento de identidade, consulte [Migrar mapeamento ECID do conjunto de dados Pessoa para o conjunto de dados Atividade](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} na documentação do Experience Platform.
 
 +++
 
 +++Mapear campos de dados de origem do Marketo para seus destinos XDM
 
-Mapeie os objetos [Pessoas](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) e [Atividades](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) aos respectivos campos de público-alvo do esquema XDM.
+Mapeie os objetos [Pessoas](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) e [Atividades](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) aos respectivos campos de público-alvo do esquema XDM.
 
 +++
 
 +++Assimilar dados do Marketo na Adobe Experience Platform
 
-Use o [conector do Marketo Engage](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para trazer dados do Marketo para o Experience Platform e manter esses dados atualizados usando os aplicativos da Experience Platform.
+Use o [conector do Marketo Engage](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para trazer dados do Marketo para o Experience Platform e manter esses dados atualizados usando os aplicativos do Experience Platform.
 
 +++
 
@@ -130,13 +132,13 @@ Para criar relatórios sobre conjuntos de dados do Experience Platform, primeiro
 
 +++Criar uma ou mais visualizações de dados
 
-Uma [visualização de dados](/help/data-views/data-views.md) é um container específico do Customer Journey Analytics que permite determinar como interpretar dados de uma conexão. Especifica todas as dimensões e métricas disponíveis no Analysis Workspace, neste caso, métricas e dimensões específicas do Marketo. Também especifica a partir de quais colunas essas dimensões e métricas obtêm os dados. As visualizações de dados são definidas na preparação de relatórios no Analysis Workspace.
+Uma [visualização de dados](/help/data-views/data-views.md) é um container específico do Customer Journey Analytics que permite determinar como interpretar dados de uma conexão. Especifica todas as dimensões e métricas disponíveis no Analysis Workspace, incluindo métricas e dimensões específicas do Marketo. Também especifica a partir de quais colunas essas dimensões e métricas obtêm os dados. As visualizações de dados são definidas para preparar relatórios no Analysis Workspace.
 
 +++ 
 
 +++Relatório no Analysis Workspace
 
-Um caso de uso que você pode explorar é: Quantas visitas de páginas da Web por clientes potenciais você teve em abril-junho de 2020?
+Um caso de uso a ser explorado é: quantas visitas de páginas da Web por clientes potenciais você teve em abril-junho de 2020?
 
 1. Abrir [Espaço de trabalho do Analytics](/help/analysis-workspace/home.md) e criar um novo projeto.
 Clientes com CDP B2B/B2P podem realizar análise no estilo B2C no Customer Journey Analytics. Os objetos B2B ainda não estão disponíveis.
@@ -153,7 +155,7 @@ Clientes com CDP B2B/B2P podem realizar análise no estilo B2C no Customer Journ
 
    ![Tabela de forma livre mostrando Eventos e workEmail.Address e Exibições de Página da Web.](../assets/marketo-freeform2.png)
 
-Os dados do Marketo Engage no Customer Journey Analytics podem ser diferentes do que você vê nos relatórios encontrados no Marketo Engage.
+Os dados do Marketo Engage no Customer Journey Analytics podem diferir dos relatórios no Marketo Engage.
 
 +++
 
@@ -180,7 +182,7 @@ O Customer Journey Analytics é uma ferramenta de análise avançada entre canai
 * Mapeamento avançado de jornadas do cliente em vários canais e pontos de contato.
 * Segmentação e combinação complexas de dados online e offline.
 * Painéis de KPI personalizados para relatórios operacionais e de nível executivo.
-* Modelagem de atribuição holística (além de apenas digital ou email).
+* Modelagem de atribuição (além do digital ou de email).
 
 
 ### Marketo Engage
@@ -190,7 +192,7 @@ O Marketo Engage oferece relatórios no aplicativo com foco nos KPIs de automaç
 #### Principais recursos
 
 * **Análise de marketing nativa**: relatórios padrão para email, páginas de aterrissagem, campanhas, clientes potenciais, oportunidades, pipeline e atribuição de receita (primeiro, último, multitoque).
-* **Análise avançada de BI (complemento)**: arraste e solte, aponte e clique no criador de relatórios personalizado para analisar dados de programa/conta/cliente potencial (consulte a Visão geral recente da Análise avançada de BI).
+* **Análise avançada de BI (complemento)**: arraste e solte, aponte e clique no criador de relatórios personalizado para analisar dados de programa/conta/cliente potencial (consulte Visão geral recente da Análise avançada de BI).
 * **Painéis pré-criados**: para desempenho da campanha, eficácia do canal, contribuição de pipeline/receita.
 * **Análise de programa e canal**: atribuição e ROI específicos para jornadas gerenciadas pela Marketo.
 * **Centrado em marketing**: concentrado nos usuários que precisam de transparência no funnel de marketing: estatísticas de email, formulários, campanhas inteligentes e impacto na receita.
