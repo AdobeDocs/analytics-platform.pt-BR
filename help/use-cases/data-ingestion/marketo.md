@@ -107,19 +107,19 @@ Para verificar essa estratégia de ID, execute um piloto controlado de compilaç
 1. Defina um intervalo estreito de dados para importar uma quantidade limitada, mas representável, de dados.
 1. Verifique a compilação por meio da configuração de uma visualização de dados e relatórios no Workspace. Consulte as etapas abaixo para obter mais informações.
 
-Para fornecer um comportamento mais estável de assimilação de dados e gerenciamento de identidade, consulte [Migrar mapeamento ECID do conjunto de dados Pessoa para o conjunto de dados Atividade](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} na documentação do Experience Platform.
+Para fornecer um comportamento mais estável de assimilação de dados e gerenciamento de identidade, consulte [Migrar mapeamento ECID do conjunto de dados Pessoa para o conjunto de dados Atividade](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"} na documentação do Experience Platform.
 
 +++
 
 +++Mapear campos de dados de origem do Marketo para seus destinos XDM
 
-Mapeie os objetos [Pessoas](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) e [Atividades](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) aos respectivos campos de público-alvo do esquema XDM.
+Mapeie os objetos [Pessoas](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) e [Atividades](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo) aos respectivos campos de público-alvo do esquema XDM.
 
 +++
 
 +++Assimilar dados do Marketo na Adobe Experience Platform
 
-Use o [conector do Marketo Engage](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para trazer dados do Marketo para o Experience Platform e manter esses dados atualizados usando os aplicativos do Experience Platform.
+Use o [conector do Marketo Engage](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo) para trazer dados do Marketo para o Experience Platform e manter esses dados atualizados usando os aplicativos do Experience Platform.
 
 +++
 
