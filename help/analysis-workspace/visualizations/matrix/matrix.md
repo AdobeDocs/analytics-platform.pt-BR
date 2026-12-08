@@ -18,13 +18,22 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
+source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
 workflow-type: tm+mt
-source-wordcount: '846'
-ht-degree: 2%
+source-wordcount: '1727'
+ht-degree: 1%
 ---
 
 # Visão geral da matriz {#matrix-overview}
+
+<!-- markdownlint-disable MD034 -->
+
+>[!CONTEXTUALHELP]
+>id="cja_matrix_button"
+>title="Matriz"
+>abstract="Mostra como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam com base em uma métrica escolhida."
+
+<!-- markdownlint-enable MD034 -->
 
 A visualização de matriz no Analysis Workspace permite visualizar como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam entre si.
 
@@ -42,35 +51,45 @@ Por exemplo, a visualização de matriz a seguir mostra a contagem de sobreposi�
 
 ## Recursos principais
 
-* **Comparar duas dimensões diferentes**: veja como os itens em uma dimensão se relacionam com itens em outra dimensão.
+* **Comparar duas dimensões diferentes**: veja como os itens de dimensão em uma dimensão se relacionam com itens em outra dimensão.
 
-* **Comparar uma dimensão com ela mesma**: veja como os itens na mesma dimensão se relacionam.
+* **Comparar uma dimensão com ela mesma**: veja como os itens de dimensão na mesma dimensão se relacionam entre si.
 
-* **Sobreposição**: exibir a sobreposição de itens de dimensão.
+* **Escolha os itens de dimensão a serem comparados**: por padrão, os itens de dimensão com os valores de métrica mais altos são incluídos na matriz. Como alternativa, você pode pesquisar os itens de dimensão específicos que deseja comparar. Para obter mais informações, consulte [Criar uma visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization).
 
-* **Correlação**: veja a proximidade entre a tendência dos itens de dimensão, em uma escala de -1 (sempre mover em direções opostas) a +1 (sempre mover juntos).
+* **Sobreposição**: veja o valor da métrica escolhida para as pessoas, sessões ou eventos que incluem um item de dimensão de linha e um item de dimensão de coluna. Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength).
 
-* **Cores do mapa de calor**: a cor da célula mostra se a sobreposição é alta ou baixa, se a correlação é positiva ou negativa e se ela é forte. A sobreposição e a correlação têm paletas de cores separadas.
+* **Correlação**: veja a proximidade entre a tendência dos itens de dimensão, em uma escala de -1 (sempre mover em direções opostas) a +1 (sempre mover juntos). Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength).
+
+* **Cores do mapa de calor**: a cor da célula mostra se a sobreposição é alta ou baixa, se a correlação é positiva ou negativa e se ela é forte. A sobreposição e a correlação têm paletas de cores separadas. Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength).
 
 ## Possíveis insights
 
-* Encontre padrões e lacunas em duas dimensões. Por exemplo, você pode responder a perguntas como:
+### Sobreposição
 
-  * Quais campanhas têm bom desempenho em algumas regiões, mas não em outras?
+Escolha [!UICONTROL **Contagem de sobreposição**] ao criar a visualização de matriz para descobrir onde os itens de dimensão ocorrem juntos.
 
-  * Quais tipos de conteúdo têm melhor desempenho em cada tipo de dispositivo?
+| Insight | Exemplos | Configuração de matriz |
+|---------|----------|---------|
+| Encontre padrões e lacunas em duas dimensões. | <ul><li>Quais campanhas têm bom desempenho em algumas regiões, mas não em outras?</li><li>Quais tipos de conteúdo têm melhor desempenho em cada tipo de dispositivo?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais campanhas têm bom desempenho em algumas regiões, mas não em outras:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Campanha_</li><li>[!UICONTROL **Dimensão da coluna**]: _Região_</li><li>[!UICONTROL **Métrica**]: _Pedidos_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Sessão**]</li></ul><p>Cada célula mostra os pedidos de sessões que incluíam a campanha e a região. Compare as células na linha de uma campanha para ver as regiões em que a campanha tem bom ou mau desempenho.</p> |
+| Analisar quais produtos foram comprados ou visualizados juntos. | <ul><li>Quais produtos são comprados juntos na mesma ordem?</li><li>Quais pares de produtos as mesmas pessoas visualizam, adicionam ao carrinho ou compram em qualquer combinação?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais produtos são comprados juntos na mesma ordem:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Nome do produto_</li><li>[!UICONTROL **Dimensão da coluna**]: _Nome do produto_</li><li>[!UICONTROL **Métrica**]: _Pedidos_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Evento**]</li></ul><p>Cada célula mostra o número de pedidos que incluíam ambos os produtos.</p><p>Para ver com quais pares de produtos as mesmas pessoas interagem, use _Pessoas_ como métrica e [!UICONTROL **Pessoa**] como contêiner. Cada célula mostra o número de pessoas que tinham ambos os produtos em qualquer um dos eventos, por exemplo, visualizando um produto e comprando o outro.</p> |
+| Analise o comportamento entre canais. | <ul><li>Quantas pessoas vieram de cada combinação de canais de marketing?</li><li>Quantas pessoas usam cada combinação de dispositivos ou fontes de dados, como um celular e um tablet?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quantas pessoas vieram de cada combinação de canais de marketing:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Canal de marketing_</li><li>[!UICONTROL **Dimensão da coluna**]: _Canal de marketing_</li><li>[!UICONTROL **Métrica**]: _Pessoas_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Pessoa**]</li></ul><p>Cada célula mostra o número de pessoas que vieram de ambos os canais de marketing.</p> |
 
-* Descubra a tendência dos itens de dimensão em relação uns aos outros. Por exemplo, você pode responder a perguntas como:
+{style="table-layout:auto"}
 
-  * Quais canais de marketing se unem ao longo do tempo, quais se movem de forma independente e quais se movem em direções opostas?
+### Correlação
 
-  * Quais páginas têm tráfego que aumenta e cai junto?
+Escolha [!UICONTROL **Força de correlação**] ao criar a visualização de matriz para encontrar itens de dimensão cujas linhas de tendência se movem juntas ou em direções opostas.
 
-* Comparar uma dimensão a si mesma. Por exemplo, você pode responder a perguntas como:
+| Insight | Exemplos | Configuração de matriz |
+|---------|----------|---------|
+| Compare os gastos com marketing por canal, como os dados de gastos que você usa no [Adobe Marketing Campaign Analytics](https://experienceleague.adobe.com/pt-br/docs/marketing-campaign-analytics/using/overview). | <ul><li>Quais canais de marketing gastaram valores que seguem essa tendência em conjunto? Isso pode ajudá-lo a entender perguntas como: a TV e os gastos com redes sociais pagas aumentam durante uma campanha de fim de ano?</li><li>Quais canais foram gastos e se movem independentemente de outros canais ou na direção oposta? Isso pode ajudá-lo a entender questões como, quando você muda o orçamento da TV para o social pago, os gastos da TV caem conforme os gastos sociais pagos aumentam?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais canais de marketing têm valores de gastos que tendem juntos:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Força de correlação**]</li><li>[!UICONTROL **Dimensão da linha**]: _Canal de marketing_</li><li>[!UICONTROL **Dimensão da coluna**]: _Canal de marketing_</li><li>[!UICONTROL **Métrica**]: _Gastos_</li></ul><p>Cada célula mostra quão próximo gasto para as duas tendências de canais de marketing juntas, de -1 a +1.</p> |
+| Compare a tendência de páginas ou produtos. | <ul><li>Quais páginas têm exibições de página que tendem juntas? Isso pode ajudá-lo a entender perguntas como: quando as exibições de página de um novo produto surgem após um lançamento, as exibições de página da página de perguntas frequentes do produto também surgem?</li><li>Quais produtos têm vendas que tendem juntas e quais tendências em direções opostas? Isso pode ajudá-lo a entender questões como, quando as vendas de um novo modelo de telefone aumentam, as vendas do modelo anterior caem?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais páginas têm exibições de página com tendência conjunta:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Força de correlação**]</li><li>[!UICONTROL **Dimensão da linha**]: _Página_</li><li>[!UICONTROL **Dimensão da coluna**]: _Página_</li><li>[!UICONTROL **Métrica**]: _Exibições de Página_</li></ul><p>Cada célula mostra a proximidade das visualizações de página para as duas páginas em conjunto, de -1 a +1.</p> |
+| Encontre uma influência externa compartilhada, como sazonalidade ou uma campanha. Os itens do Dimension podem ser direcionados em conjunto mesmo quando raramente ocorrem juntos. | <ul><li>Quais produtos têm vendas que crescem e se encaixam, mesmo que raramente sejam comprados juntos? Isso pode ajudá-lo a entender questões como, as vendas de protetor solar e maiôs aumentam no verão?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais produtos têm vendas que se juntam e crescem:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Força de correlação**]</li><li>[!UICONTROL **Dimensão da linha**]: _Nome do produto_</li><li>[!UICONTROL **Dimensão da coluna**]: _Nome do produto_</li><li>[!UICONTROL **Métrica**]: _Receita_</li></ul><p>Cada célula mostra a proximidade da tendência da receita dos dois produtos, de -1 a +1. Uma forte correlação entre produtos raramente comprados em conjunto pode indicar uma influência externa partilhada, como a sazonalidade.</p> |
 
-  * Quais produtos são frequentemente comprados pelas mesmas pessoas?
+{style="table-layout:auto"}
 
-  * Quais dispositivos as mesmas pessoas usam juntos, como celulares e tablets?
+<!-- SME CHECK: The SME said that marketing spend by channel (for Marketing Campaign Analytics) is one of the main use cases. Where does the spend data come from (such as summary data), and which metric and dimension do users typically choose (the table uses Marketing Channel and Spend as placeholders)? Is there a reason to call out, such as channels whose spend moves together being hard to separate in a mix model? Marketing Campaign Analytics spend data is often weekly. Should the doc tell users to select Week or a coarser Correlation granularity for spend data to correlate meaningfully? -->
 
 ## Escolha entre as visualizações Matriz, Tabela de forma livre, Venn ou Dispersão
 
@@ -80,25 +99,26 @@ A visualização de matriz tem semelhanças com [o uso de várias colunas de dim
 
 Escolha a visualização que melhor se adapta à sua análise:
 
-* **Matriz:** para obter uma determinada métrica, veja como cada item de dimensão em uma dimensão está relacionado a cada item de dimensão em outra, incluindo lacunas e itens de dimensão que são direcionados em conjunto.
+| Visualização | Quando usar |
+| --- | --- |
+| **Matriz** | Para uma determinada métrica, veja como cada item de dimensão em uma dimensão está relacionado a cada item de dimensão em outra, incluindo lacunas e itens de dimensão que tendem juntos.<p>![Visualização de matriz que mostra uma grade de itens de dimensão de 2 dimensões](assets/matrix-overview.png){width="600"}</p> |
+| **Tabela de forma livre com várias colunas de dimensão** | É possível adicionar até 5 dimensões como colunas separadas a uma tabela de forma livre. Os itens do Dimension que aparecem na mesma linha da tabela são concatenados. Adicione qualquer número de métricas à tabela para exibir dados de métrica para cada item de dimensão concatenado. Filtre, classifique e adicione detalhamentos a itens de dimensão concatenados.<p>![Tabela de forma livre com várias colunas de dimensão, onde cada linha combina um item de dimensão de cada dimensão](../freeform-table/assets/multi-dim-example.png){width="600"}</p> |
+| **Venn** | Para uma única métrica, visualize a sobreposição de até três segmentos.<p>![Visualização de Venn que mostra a sobreposição de 3 segmentos](../assets/venn.png){width="600"}</p> |
+| **Dispersão** | Compare itens de dimensão entre duas ou três métricas para encontrar padrões e valores atípicos.<p>![Visualização de dispersão que representa os itens de dimensão por 2 métricas](../assets/scatter.png){width="600"}</p> |
 
-* **Tabela de forma livre com várias colunas de dimensão:** você pode adicionar até 5 dimensões como colunas separadas a uma tabela de forma livre. Os itens do Dimension que aparecem na mesma linha da tabela são concatenados. Adicione qualquer número de métricas à tabela para exibir dados de métrica para cada item de dimensão concatenado. Filtre, classifique e adicione detalhamentos a itens de dimensão concatenados.
-
-* **Venn:** Para obter uma única métrica, exiba a sobreposição de até 3 segmentos.
-
-* **Dispersão:** compare itens de dimensão entre duas ou três métricas para encontrar padrões e valores atípicos.
+{style="table-layout:auto"}
 
 ### Entenda as diferenças
 
-<!-- SME CHECK: Confirm the Matrix cells: segments can't be used as rows or columns. Container row: confirm what each Matrix container means for overlap, and that freeform combinations are based on the dimension items that apply to each event. -->
+<!-- SME CHECK: Confirm the Matrix cells: segments can't be used as rows or columns. Container row: confirm that freeform combinations are based on the dimension items that apply to each event. -->
 
 | Função | Matriz | Várias colunas de dimensão em uma tabela de forma livre | Venn | Dispersão |
 | --- | --- | --- | --- | --- |
 | **Componentes usados** | 2 dimensões; 1 métrica<p>Compara itens de dimensão de duas dimensões ou de uma dimensão com ela mesma.</p> | Até 5 dimensões; qualquer número de métricas<p>Os itens de Dimension que aparecem na mesma linha são concatenados e se comportam como um único item de dimensão. As linhas concatenadas são comparadas por seus valores de métrica.</p> | Até 3 segmentos; 1 métrica<p>Compara a sobreposição entre segmentos.</p> | 1 dimensão; até 3 métricas<p>Compara itens de dimensão entre métricas.</p> |
-| **Container** | Definido na visualização: Pessoa (padrão), Sessão ou Evento<p>Determina se a sobreposição conta itens de dimensão que ocorrem para a mesma pessoa, na mesma sessão ou no mesmo evento.</p> | Nenhuma configuração de container<p>Cada linha combina os itens de dimensão que se aplicam ao mesmo evento. A métrica escolhida, como Pessoas ou Sessões, determina o que é contado.</p> | Definir em cada segmento<p>Cada segmento usa seu próprio [container](/help/components/segments/seg-overview.md#containers) (Pessoa, Sessão ou Evento). A métrica determina o que é contado em cada sobreposição.</p> | Nenhuma configuração de container<p>As métricas escolhidas determinam o que é contado.</p> |
+| **Container** | Definido na visualização: Pessoa (padrão), Sessão ou Evento<p>Os itens do Dimension se sobrepõem somente quando ambos estão presentes para a mesma pessoa, na mesma sessão ou no mesmo evento. Para Pessoa e Sessão, os itens de dimensão podem ocorrer em qualquer sequência. Cada célula funciona como um segmento que inclui ambos os itens de dimensão no container.</p><p>Disponível somente para contagem de sobreposição.</p> | Nenhuma configuração de container<p>Cada linha combina os itens de dimensão que se aplicam ao mesmo evento. A métrica escolhida, como Pessoas ou Sessões, determina o que é contado.</p> | Definir em cada segmento<p>Cada segmento usa seu próprio [container](/help/components/segments/seg-overview.md#containers) (Pessoa, Sessão ou Evento). A métrica determina o que é contado em cada sobreposição.</p> | Nenhuma configuração de container<p>As métricas escolhidas determinam o que é contado.</p> |
 | **Layout** | Grade, semelhante a uma tabela dinâmica<p>Os itens de Dimension de uma dimensão são linhas e os itens de dimensão de outra dimensão são colunas.</p> | Lista<p>Cada linha combina um item de dimensão de cada coluna de dimensão.</p> | Círculos sobrepostos | Pontos no eixo X e no eixo Y |
-| **Mostra a sobreposição** | Sim<p>Mostra a sobreposição entre cada item de dimensão nas linhas e cada item de dimensão nas colunas.</p><p>Use a exibição **[!UICONTROL Contagem de sobreposição]**.</p> | Sim<p>Mostra a métrica para cada combinação de itens de dimensão, uma combinação por linha.</p> | Sim<p>Mostra a sobreposição entre segmentos.</p> | Não |
-| **Mostra a correlação** | Sim, entre itens de dimensão<p>Mostra a proximidade entre a tendência dos itens de dimensão ao longo do tempo, em uma escala de -1 (direções opostas) a +1 (juntos).</p><p>Use a exibição **[!UICONTROL Força de correlação]**.</p> | Não | Não | Sim, entre métricas<p>Mostra como as métricas estão relacionadas umas com as outras. Cada ponto é um item de dimensão representado por até 3 métricas.</p> |
+| **Mostra a sobreposição** | Sim<p>Mostra a sobreposição entre cada item de dimensão nas linhas e cada item de dimensão nas colunas.</p><p>Escolha **[!UICONTROL Contagem de sobreposição]** ao criar a Matriz.</p> | Sim<p>Mostra a métrica para cada combinação de itens de dimensão, uma combinação por linha.</p> | Sim<p>Mostra a sobreposição entre segmentos.</p> | Não |
+| **Mostra a correlação** | Sim, entre itens de dimensão<p>Mostra a proximidade entre a tendência dos itens de dimensão ao longo do tempo, em uma escala de -1 (direções opostas) a +1 (juntos).</p><p>Escolha **[!UICONTROL Força de correlação]** ao criar a Matriz.</p> | Não | Não | Sim, entre métricas<p>Mostra como as métricas estão relacionadas umas com as outras. Cada ponto é um item de dimensão representado por até 3 métricas.</p> |
 
 {style="table-layout:auto"}
 
