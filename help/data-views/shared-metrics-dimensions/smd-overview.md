@@ -39,7 +39,7 @@ Embora dimensões e métricas compartilhadas permitam que componentes comuns sej
 
 ## Permissões
 
-* [Administradores de produtos](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/technotes/access-control#product-administrator-role) também precisam das **Permissões para Gerenciar Políticas de Uso de Dados** e **Exibir Políticas de Uso de Dados** para todas as sandboxes nas [Permissões do Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/access-control/home#permissions).
+* [Administradores de produtos](https://experienceleague.adobe.com/en/docs/analytics-platform/using/technotes/access-control#product-administrator-role) também precisam das **Permissões para Gerenciar Políticas de Uso de Dados** e **Exibir Políticas de Uso de Dados** para todas as sandboxes nas [Permissões do Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/home#permissions).
 
 ## Fluxo de trabalho
 
@@ -71,7 +71,7 @@ Todas as dimensões e métricas compartilhadas são exibidas abaixo dos quatro c
 
 ![Visualização de dimensões e métricas disponíveis](assets/shared-metrics-dimensions.png)
 
-* **Filtro**: selecione o ícone ![Filtrar](../../assets/icons/Filter.svg) para mostrar ou ocultar os filtros disponíveis. Os seguintes filtros estão disponíveis:
+* **Filtro**: use o ícone ![Filtrar](../../assets/icons/Filter.svg) para exibir ou ocultar os filtros disponíveis. Os seguintes filtros estão disponíveis:
   * **[!UICONTROL Tipo de componente]**: exibir somente dimensões ou métricas.
   * **[!UICONTROL Conjunto de Dados]**: exibir somente componentes nos quais o conjunto de dados esteja incluído nas visualizações de dados nas quais um componente está compartilhado.
   * **[!UICONTROL Visualização de dados]**: visualizar somente componentes compartilhados com essa visualização de dados.
@@ -79,12 +79,12 @@ Todas as dimensões e métricas compartilhadas são exibidas abaixo dos quatro c
   * **[!UICONTROL Duplicatas]**: exibir somente componentes que tenham a mesma identificação de componente que outro componente. Esses filtros são idênticos à revisão de componentes por meio dos cartões de visão geral.
 * **Pesquisa**: use o ícone ![Pesquisar](../../assets/icons/Search.svg) para procurar um componente por nome.
 * **[!UICONTROL Conexão]**: um menu suspenso que altera a [conexão](/help/connections/overview.md). As dimensões e métricas compartilhadas são sempre específicas para uma única conexão.
-* **[!UICONTROL Personalizar tabela]**: selecione o ícone ![Personalizar tabela](/help/assets/icons/ColumnSetting.svg) para mostrar ou ocultar colunas na tabela. As opções disponíveis incluem:
+* **[!UICONTROL Personalizar tabela]**: Select o ícone ![Personalizar tabela](/help/assets/icons/ColumnSetting.svg) para mostrar ou ocultar colunas na tabela. As opções disponíveis incluem:
   * **[!UICONTROL Nome do campo]**: o nome da dimensão ou métrica compartilhada. Este campo está sempre visível.
   * **[!UICONTROL Tipo]**: indica se o componente é uma dimensão ou uma métrica. Este campo está sempre visível.
   * **[!UICONTROL Tipo de conjunto de dados]**: o tipo de conjunto de dados. A maioria dos conjuntos de dados é de eventos.
-  * **[!UICONTROL Compartilhado para visualização de dados]**: todas as visualizações de dados nas quais este componente é compartilhado. Este campo está sempre visível. Selecione o link para abrir uma modal que lista todas as visualizações de dados nas quais esse componente está disponível.
-  * **[!UICONTROL Conjuntos de dados]**: todos os conjuntos de dados incluídos em cada visualização de dados à qual este componente é compartilhado. Selecione o link para abrir uma modal que lista todos os conjuntos de dados do componente.
+  * **[!UICONTROL Compartilhado para visualização de dados]**: todas as visualizações de dados nas quais este componente é compartilhado. Este campo está sempre visível. Clique no link do Select para abrir um modal que lista todas as visualizações de dados em que esse componente está disponível.
+  * **[!UICONTROL Conjuntos de dados]**: todos os conjuntos de dados incluídos em cada visualização de dados à qual este componente é compartilhado. Clique no link do Select para abrir um modal que lista todos os conjuntos de dados do componente.
   * **[!UICONTROL Criado por]**: o nome da pessoa que criou ou importou o componente para a interface de métricas e dimensões compartilhadas.
   * **[!UICONTROL Tipo de esquema]**: o formato em que os dados são armazenados. Os exemplos incluem `string`, `double` ou `boolean`.
   * **[!UICONTROL ID do Componente]**: a ID do componente da dimensão ou métrica. Todos os componentes que compartilham a mesma ID de componente nessa interface devem ser revisados e desduplicados.
@@ -106,7 +106,7 @@ Todas as dimensões e métricas compartilhadas são exibidas abaixo dos quatro c
   * **[!UICONTROL Grupo de dados de resumo]**: as configurações do [grupo de dados de resumo](/help/data-views/component-settings/summary-data-group.md) do componente.
   * **[!UICONTROL Data de criação]**: a data de criação ou de importação do componente.
   * **[!UICONTROL Última modificação]**: se o componente foi modificado depois de ter sido criado, a data em que foi modificado pela última vez.
-* **[!UICONTROL Histórico de trabalhos]**: se você importar ou compartilhar um grande número de componentes, um trabalho será criado automaticamente. Selecione o ícone ![Histórico](/help/assets/icons/History.svg) para abrir uma janela modal que mostre todas as instâncias de importação de dimensões e métricas de visualizações de dados individuais. Se nenhuma das ações de importação ou compartilhamento for grande o suficiente para acionar um trabalho, esse botão não aparecerá.
+* **[!UICONTROL Histórico de trabalhos]**: se você importar ou compartilhar um grande número de componentes, um trabalho será criado automaticamente. Select o ícone ![Histórico](/help/assets/icons/History.svg) para abrir uma janela modal que mostre todas as instâncias de importação de dimensões e métricas de visualizações de dados individuais. Se nenhuma das ações de importação ou compartilhamento for grande o suficiente para acionar um trabalho, esse botão não aparecerá.
 
 ## Editar componentes ou compartilhar componentes em visualizações de dados
 
@@ -116,6 +116,6 @@ Use a caixa de seleção ao lado de um componente para revelar todas as ações 
 
 * ![Ícone de lápis](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**: abra as dimensões e métricas selecionadas no [editor de componentes compartilhados](shared-component-editor.md), que permite ajustar suas [configurações de componentes](/help/data-views/component-settings/overview.md). Quando você seleciona vários componentes para editar, todos eles são abertos no editor de componentes. Você pode deslocar os componentes com o botão + clique no editor de componentes para editar o mesmo campo para vários componentes.
 * ![Ícone Compartilhar](/help/assets/icons/ShareAlt.svg) **[!UICONTROL Compartilhar no(s) modo(s) de exibição de dados]**: abre uma janela que mostra todos os modos de exibição de dados disponíveis na conexão selecionada. Marque a caixa de seleção para cada visualização de dados na qual você deseja disponibilizar este componente e selecione **[!UICONTROL Compartilhar]**.
-* ![Ícone Cancelar compartilhamento](/help/assets/icons/SaveTo.svg) **[!UICONTROL Cancelar compartilhamento das visualizações de dados]**: abre uma janela que mostra todas as visualizações de dados com as quais este componente está compartilhado no momento. Marque a caixa de seleção para cada exibição de dados da qual você deseja remover a disponibilidade deste componente e selecione **[!UICONTROL Cancelar compartilhamento]**.
+* ![Ícone Cancelar compartilhamento](/help/assets/icons/SaveTo.svg) **[!UICONTROL Cancelar compartilhamento das visualizações de dados]**: abre uma janela que mostra todas as visualizações de dados com as quais este componente está compartilhado no momento. Marque a caixa de seleção para cada visualização de dados da qual você deseja remover a disponibilidade deste componente e selecione **[!UICONTROL Cancelar compartilhamento]**.
 * ![Ícone de duplicado](/help/assets/icons/Copy.svg) **[!UICONTROL Duplicado]**: cria uma cópia dos componentes selecionados. Uma nova ID de componente é gerada para componentes duplicados.
 * ![Ícone Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]**: remove os componentes selecionados da interface. Se os componentes selecionados forem compartilhados com qualquer visualização de dados, eles não serão compartilhados.
