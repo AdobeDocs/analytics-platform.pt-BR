@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 6db3ace5744a4277477c2a712c12fdd9a5f57c82
+source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
 workflow-type: tm+mt
-source-wordcount: '4331'
-ht-degree: 15%
+source-wordcount: '4292'
+ht-degree: 14%
 ---
 # Criar um feed de dados
 
@@ -69,8 +69,8 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
 >[!CONTEXTUALHELP]
 >id="cja_datafeed_frequency_granularity"
->title="Frequência e granularidade"
->abstract="**Frequência de entrega** (feeds em tempo real): a frequência com que o feed de dados é entregue. As entregas horárias contêm o valor de uma hora de dados; as entregas diárias contêm o valor de um dia de dados.<p>Cada entrega também verifica uma janela de processamento contínua de 30 dias para qualificar segmentos, calcular sessões e manter valores de dimensão. Tanto a janela quanto o atraso do processamento podem afetar os eventos incluídos.</p><p>**Granularidade** (feeds de preenchimento retroativo): o intervalo de tempo usado para dividir os dados históricos. Cada bloco contém o valor de um dia de dados e é entregue o mais rápido possível, não uma vez por dia. Este campo é sempre definido como Diário e não pode ser modificado.</p>"
+>title="Frequência"
+>abstract="**Frequência de entrega** (feeds em tempo real): a frequência com que o feed de dados é entregue. As entregas horárias contêm o valor de uma hora de dados; as entregas diárias contêm o valor de um dia de dados.<p>Cada entrega também verifica uma janela de processamento contínua de 30 dias para qualificar segmentos, calcular sessões e manter valores de dimensão. Tanto a janela quanto o atraso do processamento podem afetar os eventos incluídos."
 
 <!-- markdownlint-enable MD034 -->
 
@@ -80,9 +80,9 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
 1. Na barra de navegação superior, vá para [!UICONTROL **Componentes**] > [!UICONTROL **Exportações**].
 
-1. Selecione a guia [!UICONTROL **Feeds de dados**].
+1. Select na guia [!UICONTROL **Feeds de dados**].
 
-1. Selecione [!UICONTROL **Criar**] no canto superior direito da tela.
+1. Select [!UICONTROL **Create**] no canto superior direito da tela.
 
    Ou, se nenhum feed de dados tiver sido criado anteriormente, selecione [!UICONTROL **Criar feed de dados**] dentro da tabela vazia.
 
@@ -97,7 +97,7 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
    | [!UICONTROL **Nome**] | O nome do feed de dados. Os nomes devem ser exclusivos na visualização de dados selecionada e podem ter até 255 caracteres. <!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
    | [!UICONTROL **Tags**] | Aplique tags ao feed de dados para facilitar a categorização. <!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
    | [!UICONTROL **Descrição**] | Especifique uma descrição para o feed de dados (até 500 caracteres). A descrição adicionada fica visível ao editar o feed de dados. |
-   | [!UICONTROL **Visualização de dados**] | Selecione a visualização de dados que contém os dados que você deseja exportar.<p>Considere o seguinte ao selecionar uma visualização de dados:</p> <ul><li>Se vários feeds de dados forem criados para a mesma visualização, cada feed de dados deverá ter definições de coluna diferentes.</li><li>A lista de colunas disponíveis depende da empresa de logon à qual a visualização de dados selecionada pertence. Se você alterar a visualização de dados, a lista de colunas disponíveis poderá ser alterada. </li></ul> |
+   | [!UICONTROL **Visualização de dados**] | Select a visualização de dados que contém os dados que você deseja exportar.<p>Considere o seguinte ao selecionar uma visualização de dados:</p> <ul><li>Se vários feeds de dados forem criados para a mesma visualização, cada feed de dados deverá ter definições de coluna diferentes.</li><li>A lista de colunas disponíveis depende da empresa de logon à qual a visualização de dados selecionada pertence. Se você alterar a visualização de dados, a lista de colunas disponíveis poderá ser alterada. </li></ul> |
 
 1. Selecione [!UICONTROL **Próximo**].
 
@@ -122,8 +122,8 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 1. Adicione componentes à configuração do feed de dados. O painel esquerdo mostra apenas componentes válidos para feeds de dados.
 
    * **Arrastar e soltar**: arraste os componentes do painel esquerdo para a tela. Mantenha o **[!UICONTROL Shift]** pressionado, ou mantenha pressionado o **[!UICONTROL Command]** (macOS) ou o **[!UICONTROL Ctrl]** (Windows) para selecionar e arrastar vários componentes de uma só vez.
-   * **Botão de adição**: selecione o ícone de adição ![Adicionar](/help/assets/icons/Add.svg) ao lado de qualquer componente no painel esquerdo para adicioná-lo à tela.
-   * **[!UICONTROL Mostrar tudo]**: selecione **[!UICONTROL Mostrar tudo]** na parte inferior da lista de componentes para abrir uma caixa de diálogo mostrando todos os componentes disponíveis. Marque a caixa de seleção ao lado de cada componente que você deseja adicionar e selecione **[!UICONTROL Adicionar selecionado]**. Quando um termo de pesquisa ou uma marca de filtro está ativa no painel à esquerda, o botão **[!UICONTROL Adicionar tudo]** também é exibido, permitindo adicionar todos os resultados filtrados de uma só vez.
+   * **Botão de adição**: Select o ícone de adição ![Adicionar](/help/assets/icons/Add.svg) ao lado de qualquer componente no painel esquerdo para adicioná-lo à tela.
+   * **[!UICONTROL Mostrar tudo]**: Select **[!UICONTROL Mostrar tudo]** na parte inferior da lista de componentes para abrir uma caixa de diálogo mostrando todos os componentes disponíveis. Marque a caixa de seleção ao lado de cada componente que você deseja adicionar e selecione **[!UICONTROL Adicionar selecionado]**. Quando um termo de pesquisa ou uma marca de filtro está ativa no painel à esquerda, o botão **[!UICONTROL Adicionar tudo]** também é exibido, permitindo adicionar todos os resultados filtrados de uma só vez.
 
    Considere o seguinte ao adicionar campos:
 
@@ -156,7 +156,7 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
    1. Passe o mouse sobre um componente na tela e selecione o ícone de informações ![Informações](/help/assets/icons/InfoOutline.svg).
 
-   1. Selecione o ícone de edição ![Editar](/help/assets/icons/Edit.svg) ao lado da ID e especifique uma nova ID de saída.
+   1. Select o ícone de edição ![Editar](/help/assets/icons/Edit.svg) ao lado da ID e especifique uma nova ID de saída.
 
       <!--add screenshot-->
 
@@ -166,7 +166,7 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
    1. Abaixo do painel **[!UICONTROL Visualização do esquema]**, selecione **[!UICONTROL IDs de saída para edição em massa]**.
 
-   1. Selecione **[!UICONTROL Copiar]** e cole o JSON em um editor de texto ou outra ferramenta.
+   1. Select **[!UICONTROL Copie]** e cole o JSON em um editor de texto ou outra ferramenta.
 
    1. Atualize os valores `id`, que são as IDs de saída. Você não pode alterar nomes (`name`) ou tipos (`type` e `dataType`) de componentes.
 
@@ -174,7 +174,7 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
    1. Revise o número de IDs alteradas, IDs inalteradas e erros. Se houver erros, selecione **[!UICONTROL Voltar]** para corrigi-los.
 
-   1. Selecione **[!UICONTROL Aplicar alterações]**.
+   1. Select **[!UICONTROL Aplicar alterações]**.
 
    <!--SME CHECK: How are JSON entries matched to components (order or name)? What happens if entries are reordered, removed, or added? Where are error details shown?-->
 
@@ -194,14 +194,13 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
 
    | Campo | Função |
    |---------|----------|
-   | [!UICONTROL **Tipo de feed**] | Selecione o tipo de feed que deseja criar:<ul><li>[!UICONTROL **Feed ativo**]: exporta dados atuais e futuros.</li><li>[!UICONTROL **Feed de preenchimento retroativo**]: exporta dados históricos. </li></ul> |
+   | [!UICONTROL **Tipo de feed**] | O Select exibe o tipo de feed que você deseja criar:<ul><li>[!UICONTROL **Feed ao vivo**]: exporta dados atuais e futuros a cada hora para o feed por hora ou por dia para os feeds diários, dependendo da janela de frequência.</li><li>[!UICONTROL **Feed de preenchimento retroativo**]: exporta dados históricos. Ao usar um feed de preenchimento retroativo, os dados históricos são divididos em partes, com cada parte contendo dados de um dia inteiro, da meia-noite à meia-noite no fuso horário da visualização de dados. Os dados são agrupados por dia, não são entregues uma vez por dia. Os dados de preenchimento retroativo são entregues o mais rápido possível.</p></li></ul> |
    | [!UICONTROL **Data de início**] | A data em que o feed de dados começa. Para feeds ao vivo, isso deve ser hoje ou uma data futura. Para feeds de preenchimento retroativo, essa deve ser uma data passada na janela de retenção de dados da visualização de dados. A data de início é baseada no fuso horário da visualização de dados. |
    | [!UICONTROL **Data de expiração**] <br/>Disponível somente para feeds em tempo real | A data em que o feed de dados expira e não é mais executado. A data é baseada no fuso horário da visualização de dados. |
    | [!UICONTROL **Data final**]<br/> Disponível somente para feeds de preenchimento retroativo | A data em que o feed de dados termina. A data final não pode ser no futuro. A data é baseada no fuso horário da visualização de dados. |
-   | [!UICONTROL **Frequência**]<br/> Disponível somente para feeds em tempo real | Selecione a frequência com que o feed de dados deve ser enviado. Eventos com carimbos de data e hora que caem na janela de frequência são incluídos na entrega do feed de dados. <p>Selecione para incluir dados de uma hora ou de um dia.</p><ul><li>**Diariamente**: os feeds contêm dados de um dia inteiro, da meia-noite a meia-noite no fuso horário da visualização de dados.</li><li>**Por hora**: os feeds contêm dados de uma hora.</li></ul> <p>Cada delivery também usa uma janela de processamento contínua de 30 dias, que leva e inclui a janela de frequência, para qualificar segmentos, calcular sessões e persistir valores de dimensão. A janela de processamento e a configuração [!UICONTROL **Atraso de processamento**] podem afetar os eventos incluídos. Para obter mais informações, consulte [Entender a janela de processamento](#data-feed-processing-window) e [Entender o atraso de processamento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Granularidade**]<br/> Disponível somente para feeds de preenchimento retroativo | O intervalo de tempo usado para dividir os dados históricos em partes. Cada bloco contém dados de um dia inteiro, da meia-noite à meia-noite no fuso horário da visualização de dados. <p>A granularidade determina como os dados são agrupados, não com que frequência são entregues. Os dados de preenchimento retroativo são entregues o mais rápido possível, não uma vez por dia.</p><p>Este campo é sempre definido como [!UICONTROL **Diariamente**] e não pode ser modificado.</p> |
+   | [!UICONTROL **Frequência**]<br/> Disponível somente para feeds em tempo real | Select com que frequência o feed de dados deve ser enviado. Eventos com carimbos de data e hora que caem na janela de frequência são incluídos na entrega do feed de dados. <p>Select para incluir dados de uma hora ou de um dia.</p><ul><li>**Diariamente**: os feeds contêm dados de um dia inteiro, da meia-noite a meia-noite no fuso horário da visualização de dados.</li><li>**Por hora**: os feeds contêm dados de uma hora.</li></ul> <p>Cada delivery também usa uma janela de processamento contínua de 30 dias, que leva e inclui a janela de frequência, para qualificar segmentos, calcular sessões e persistir valores de dimensão. A janela de processamento e a configuração [!UICONTROL **Atraso de processamento**] podem afetar os eventos incluídos. Para obter mais informações, consulte [Entender a janela de processamento](#data-feed-processing-window) e [Entender o atraso de processamento](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Atraso no processamento**] | O tempo que o Customer Journey Analytics aguarda antes de processar um arquivo de feed de dados. Todos os eventos recebidos com atraso durante o período de atraso do processamento são incluídos no feed de dados. <p>Escolha um atraso suficientemente longo para que os dados mais lentos da conexão terminem o processamento. Se o atraso for muito curto, os dados que ainda estão sendo processados não serão incluídos no arquivo de feed de dados.</p><p>O atraso mínimo de processamento é de 2 horas. O padrão é baseado nos conjuntos de dados da sua conexão. Por exemplo, se a compilação estiver ativada, o padrão será 6 horas. Alguns tipos de dados exigem um atraso mais longo. O atraso escolhido depende dos tipos de dados em sua conexão, como transmissão, lote, compilado, pesquisa ou dados de perfil.</p><p>Antes de configurar esta opção, veja os detalhes e os exemplos descritos na seção abaixo, [Entenda o atraso de processamento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Formato de compactação**] | Selecione o formato de compactação dos arquivos de saída do Parquet entregues ao destino da nuvem. Escolha entre os seguintes formatos:<ul><li>[!UICONTROL **Snappy**]: compactação e descompactação rápidas com tamanhos de arquivo moderados. Amplamente compatível com plataformas de dados modernas, como BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: amplamente compatível, inclusive com ferramentas que não oferecem suporte nativo ao Snappy. Recomendado se o pipeline downstream exigir um padrão de compactação amplamente reconhecido.</li><li>[!UICONTROL **Z Padrão (Zstd)**]: alta eficiência de compactação com descompactação rápida. Adequado se minimizar o tamanho do arquivo é uma prioridade e suas ferramentas suportam Zstd.</li></ul><p>Todos os formatos compactam os dados dentro de cada arquivo do Parquet, uma coluna de cada vez, de modo que o data warehouse ainda pode ler somente as colunas de que um query precisa.</p><p>Para obter informações sobre as vantagens do Parquet e como consultar ou carregar os arquivos após serem entregues, consulte [Trabalhar com arquivos Parquet em feeds de dados](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
+   | [!UICONTROL **Formato de compactação**] | Select o formato de compactação para os arquivos de saída do Parquet entregues ao destino da nuvem. Escolha entre os seguintes formatos:<ul><li>[!UICONTROL **Snappy**]: compactação e descompactação rápidas com tamanhos de arquivo moderados. Amplamente compatível com plataformas de dados modernas, como BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: amplamente compatível, inclusive com ferramentas que não oferecem suporte nativo ao Snappy. Recomendado se o pipeline downstream exigir um padrão de compactação amplamente reconhecido.</li><li>[!UICONTROL **Z Padrão (Zstd)**]: alta eficiência de compactação com descompactação rápida. Adequado se minimizar o tamanho do arquivo é uma prioridade e suas ferramentas suportam Zstd.</li></ul><p>Todos os formatos compactam os dados dentro de cada arquivo do Parquet, uma coluna de cada vez, de modo que o data warehouse ainda pode ler somente as colunas de que um query precisa.</p><p>Para obter informações sobre as vantagens do Parquet e como consultar ou carregar os arquivos após serem entregues, consulte [Trabalhar com arquivos Parquet em feeds de dados](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. Na guia [!UICONTROL **Entrega**], na seção [!UICONTROL **Destino**], configure o destino para onde deseja que os dados sejam enviados.
 
@@ -221,8 +220,8 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
    | Campo | Função |
    |---------|----------|
    | [!UICONTROL **Exibir destinos para todos os usuários**] | Se você for um administrador do sistema, poderá habilitar essa opção para exibir destinos criados por todos os usuários em sua organização. Quando esta opção está desativada, somente os destinos que você criou são exibidos. |
-   | [!UICONTROL **Conta**] | Realize uma das seguintes ações:<ul><li>**Usar uma conta existente:** Selecione o menu suspenso ao lado do campo **[!UICONTROL Conta]**. Ou comece digitando o nome da conta e selecione-o no menu suspenso. <p>As contas estão disponíveis somente se você as configurar ou se forem compartilhadas com uma organização da qual você faz parte.</p></li><li>**Criar uma nova conta:** Selecione **[!UICONTROL Adicionar conta]** no menu suspenso **[!UICONTROL Conta]**. Para obter informações sobre como configurar a conta, consulte [Configurar contas de exportação na nuvem](/help/components/exports/cloud-export-accounts.md).</li></ul> |
-   | [!UICONTROL **Localização**] | Realize uma das seguintes ações:<ul><li>**Usar um local existente:** Selecione o menu suspenso ao lado do campo **[!UICONTROL Local]**. Ou comece digitando o nome do local e selecione-o no menu suspenso.</li><li>**Criar um novo local:** Selecione **[!UICONTROL Adicionar local]** no menu suspenso **[!UICONTROL Local]**. Para obter informações sobre como configurar o local, consulte [Configurar locais de exportação na nuvem](/help/components/exports/cloud-export-locations.md).</li></ul> |
+   | [!UICONTROL **Conta**] | Realize uma das seguintes ações:<ul><li>**Usar uma conta existente:** Select no menu suspenso ao lado do campo **[!UICONTROL Conta]**. Ou comece digitando o nome da conta e selecione-o no menu suspenso. <p>As contas estão disponíveis somente se você as configurar ou se forem compartilhadas com uma organização da qual você faz parte.</p></li><li>**Crie uma nova conta:** Select **[!UICONTROL Adicionar conta]** no menu suspenso **[!UICONTROL Conta]**. Para obter informações sobre como configurar a conta, consulte [Configurar contas de exportação na nuvem](/help/components/exports/cloud-export-accounts.md).</li></ul> |
+   | [!UICONTROL **Localização**] | Realize uma das seguintes ações:<ul><li>**Usar um local existente:** Select no menu suspenso ao lado do campo **[!UICONTROL Local]**. Ou comece digitando o nome do local e selecione-o no menu suspenso.</li><li>**Crie um novo local:** Select **[!UICONTROL Adicionar local]** no menu suspenso **[!UICONTROL Local]**. Para obter informações sobre como configurar o local, consulte [Configurar locais de exportação na nuvem](/help/components/exports/cloud-export-locations.md).</li></ul> |
    | [!UICONTROL **Substituir caminho ou nome de arquivo padrão**] | Habilite esta opção para substituir o caminho ou nome de arquivo padrão definido para o local selecionado. A substituição se aplica somente a esse feed de dados e determina para onde os arquivos do feed de dados são enviados.<p>Quando esta opção está habilitada, o campo [!UICONTROL **Caminho ou nome de arquivo**] é exibido.</p> |
    | [!UICONTROL **Caminho ou nome de arquivo**]<br/> Disponível somente quando [!UICONTROL **Substituir caminho ou nome de arquivo padrão**] está habilitado | Especifique um caminho ou nome de arquivo (ou ambos) para determinar para onde os arquivos são enviados no local selecionado. Para salvar arquivos na pasta de nível superior do local, especifique `/`.<p>Para feeds em tempo real, você pode usar qualquer uma das variáveis a seguir para tornar o caminho ou o nome do arquivo dinâmico:</p><ul><li>**{yyyy}**: ano civil de 4 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{yy}**: ano civil de 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{MM}**: mês de 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{dd}**: dia de 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{HH}**: hora com 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{mm}**: minutos de 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{ss}**: segundos de 2 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{fff}**: nanossegundos de 3 dígitos (diferencia maiúsculas de minúsculas)</li><li>**{instance_id}**: UUID da solicitação (instância)</li><li>**{export_id}**: Exportar (agendar) UUID</li><li>**{idx}**: Índice começa em 0 (incrementado para cada arquivo)</li><li>**{total}**: Número total de arquivos para todo o trabalho de transferência</li><li>**{completion_millis}**: Tempo de transferência em milissegundos</li></ul><p>Por exemplo, se você especificar `${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`, um feed ao vivo entregue em 15 de janeiro de 2027 terá o seguinte caminho de arquivo e nome: `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **Notificação de problemas, quando concluída e expirando**] | Especifique um ou mais endereços de email para os quais uma notificação deve ser enviada quando o feed de dados terminar, estiver expirando ou encontrar problemas. Separe vários endereços de email com vírgulas. |
@@ -280,7 +279,7 @@ A janela de processamento limita a persistência para cada configuração de exp
 
 * [!UICONTROL **Sessão**]: os valores persistem até o final da sessão. Se uma sessão tiver sido iniciada antes da janela de processamento, os valores definidos antes da janela de processamento não serão considerados.
 * [!UICONTROL **Janela de relatório da pessoa**]: a janela de processamento de 30 dias é usada como expiração. Somente os valores definidos na janela de processamento persistem.
-* [!UICONTROL **Tempo personalizado**]: os valores persistem para o tempo personalizado definido na dimensão. Se o tempo personalizado for maior que a janela de processamento de 30 dias, o feed de dados olhará para trás antes do início da janela de processamento (até 90 dias) para que os valores de dimensão definidos antes da janela de processamento possam persistir para eventos no delivery.
+* [!UICONTROL **Tempo personalizado**]: os valores persistem para o tempo personalizado definido na dimensão. Se o tempo personalizado for maior que a janela de processamento de 30 dias, o feed de dados retroage antes do início da janela de processamento (até 90 dias ou até 13 meses no B2B edition) para que os valores de dimensão definidos antes da janela de processamento possam persistir para eventos no delivery.
 
   <!--FOLLOW-UP: Remove this note when the persistence back-end change (AN-495620) ships. Also remove the matching sentence in df-comparison-workspace.md (Dimension persistence bullet).-->
 

@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # Rótulos, políticas e ações de marketing
 
 Ao criar um conjunto de dados na Experience Platform, é possível criar [rótulos de uso de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-governance/labels/reference) para alguns ou todos os elementos no conjunto de dados. É possível visualizar esses rótulos e políticas no Customer Journey Analytics.
@@ -50,11 +48,11 @@ Os seguintes rótulos e ações de marketing são de especial interesse para o C
 
 | Rótulo | Ação de marketing | Definição |
 |---------|----------|---------|
-| `C2` | [!UICONTROL Exportar para terceiros] | O rótulo e a ação de marketing associada significam que os dados não podem ser exportados para terceiros se a política DULE correspondente estiver habilitada. |
-| `C3` | [!UICONTROL Combinar com dados diretamente identificáveis] | O rótulo e a ação de marketing associada significam que os dados não podem ser combinados ou usados com informações diretamente identificáveis, se a política DULE correspondente estiver habilitada. |
-| `C8` | [!UICONTROL Analytics] | O rótulo e a ação de marketing associada significam que os dados não podem ser usados para análises nos sites ou aplicativos de sua organização, se a política DULE correspondente estiver habilitada. |
-| `C9` | [!UICONTROL Ciência de dados] | O rótulo e a ação de marketing associada significam que os dados não podem ser usados em workflows de ciência de dados, se a política DULE correspondente estiver habilitada. |
-| `C12` | [!UICONTROL Exportação de dados] | O rótulo e a ação de marketing associada significam que os campos de esquema rotulados dessa maneira não podem ser exportados ou baixados do Customer Journey Analytics (por meio de relatórios, exportação, API e assim por diante), se a política DULE correspondente estiver habilitada. |
+| `C2` | [!UICONTROL Exportar para terceiros] | O rótulo e a ação de marketing associada significam que os dados não podem ser exportados para terceiros se a política de rótulos de uso de dados correspondente estiver habilitada. |
+| `C3` | [!UICONTROL Combinar com dados diretamente identificáveis] | O rótulo e a ação de marketing associada significam que os dados não podem ser combinados ou usados de outra forma com informações diretamente identificáveis, se a política de rótulos de uso de dados correspondente estiver habilitada. |
+| `C8` | [!UICONTROL Analytics] | O rótulo e a ação de marketing associada significam que os dados não podem ser usados para análises nos sites ou aplicativos de sua organização, se a política de rótulos de uso de dados correspondente estiver habilitada. |
+| `C9` | [!UICONTROL Ciência de dados] | O rótulo e a ação de marketing associada significam que os dados não podem ser usados em workflows de ciência de dados, se a política de rótulos de uso de dados correspondente estiver habilitada. |
+| `C12` | [!UICONTROL Exportação de dados] | O rótulo e a ação de marketing associada significam que os campos de esquema rotulados dessa maneira não podem ser exportados ou baixados do Customer Journey Analytics (por meio de relatórios, exportação, API e assim por diante), se a política de rótulos de uso de dados correspondente estiver habilitada. |
 
 >[!NOTE]
 >
