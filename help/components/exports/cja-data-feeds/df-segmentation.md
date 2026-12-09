@@ -1,6 +1,6 @@
 ---
 title: Segmentação em feeds de dados
-description: Saiba como aplicar segmentos aos feeds de dados do Customer Journey Analytics e entenda como os segmentos de intervalo de datas interagem com a janela de relatórios do feed.
+description: Saiba como aplicar segmentos aos feeds de dados do Customer Journey Analytics e como os intervalos de datas e a janela de processamento de 30 dias afetam a qualificação de segmentos.
 keywords: sequência de cliques;feed de dados;feed de dados;segmentação;segmentos;intervalo de datas
 feature: Components
 hide: true
@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: c7fc5df2a0fd7393b48bfe6bdfa7dccdfffde46c
+source-git-commit: 3ac48685b2139425c9954b4edc4b911296ee7cb9
 workflow-type: tm+mt
-source-wordcount: 357
+source-wordcount: '364'
 ht-degree: 0%
-
 ---
-
 
 # Segmentação em feeds de dados
 
@@ -48,17 +46,19 @@ Quando ambos são configurados, o Customer Journey Analytics os combina — some
 
 ## Segmentos que incluem um intervalo de datas
 
-Você pode usar segmentos que incluem intervalos de datas em um feed de dados. No entanto, a janela de relatório é sempre definida pelo delivery agendado do feed (por hora ou por dia). Se um segmento contiver um intervalo de datas, ele filtrará as linhas na janela do feed de dados sem alterar ou expandir a própria janela.
+Você pode usar segmentos que incluem intervalos de datas em um feed de dados. No entanto, cada delivery sempre contém os eventos na janela de frequência do feed (uma única hora ou dia). Se um segmento contiver um intervalo de datas, ele filtrará as linhas na janela de frequência sem alterar ou expandir a própria janela.
 
 Isso é diferente do Analysis Workspace, onde a aplicação de um segmento que inclui um intervalo de datas altera a janela de relatório ativa para corresponder ao intervalo de datas do segmento.
 
-## Qualificação do segmento e o intervalo de datas da pesquisa
+## Qualificação do segmento e a janela de processamento
 
-Para segmentos que usam um contêiner de Pessoa ou Sessão, a qualificação é determinada pela configuração **Intervalo de datas de retrospectiva**, não apenas pela janela de entrega. Se uma pessoa se qualificar dentro do intervalo de datas da retrospectiva, todos os eventos dessa pessoa na janela de distribuição serão incluídos. A configuração do contêiner determina o escopo:
+Para segmentos que usam um contêiner Pessoa ou Sessão, a qualificação é determinada pelos eventos na janela de processamento, não apenas pela janela de frequência. A janela de processamento é um período contínuo de 30 dias que inclui a janela de frequência. Isso não pode ser alterado. Eventos anteriores à janela de processamento não são considerados.
 
-- **Contêiner de eventos**: somente eventos que correspondem aos critérios do segmento na janela de entrega são incluídos.
-- **Contêiner de sessão**: todos os eventos em sessões qualificadas dentro da janela de entrega são incluídos, onde a qualificação de sessão é avaliada durante o intervalo de datas da retrospectiva.
-- **Contêiner de pessoa**: todos os eventos na janela de entrega são incluídos para qualquer pessoa que se qualifique durante o intervalo de datas da retrospectiva.
+A configuração do contêiner determina o escopo:
 
-Para obter mais informações sobre o intervalo de datas da retrospectiva e como ele afeta a qualificação de segmento, consulte [Criar um feed de dados](/help/components/exports/cja-data-feeds/create-feed.md).
+- **Contêiner de eventos**: somente eventos que correspondem aos critérios de segmento na janela de frequência são incluídos.
+- **Contêiner de sessão**: todos os eventos em sessões qualificadas na janela de frequência são incluídos, onde a qualificação de sessão é avaliada na janela de processamento.
+- **Contêiner de pessoa**: todos os eventos na janela de frequência são incluídos para qualquer pessoa que se qualifique durante a janela de processamento.
+
+Para obter mais informações sobre a janela de processamento e como ela afeta a qualificação de segmento, consulte [Entender a janela de processamento](/help/components/exports/cja-data-feeds/create-feed.md#data-feed-processing-window).
 

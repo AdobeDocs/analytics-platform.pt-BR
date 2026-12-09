@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Visão geral do Content Analytics
 
@@ -105,7 +103,7 @@ Os dados de mídia paga são coletados em conjuntos de dados diariamente dos con
 
 >[!NOTE]
 >
->Se você licenciou o complemento Privacy and Security Shield, saiba que a rotulagem DULE ou as Chaves gerenciadas pelo cliente não abrangem experiências e ativos sujeitos ao Content Analytics. Além disso, o Content Analytics não é um serviço em conformidade com a lei HIPAA dos EUA.
+>Se você licenciou o complemento Privacy and Security Shield, saiba que os rótulos de uso de dados ou as Chaves gerenciadas pelo cliente não abrangem experiências e ativos sujeitos ao Content Analytics. Além disso, o Content Analytics não é um serviço em conformidade com a lei HIPAA dos EUA.
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Os dados de mídia paga são coletados em conjuntos de dados diariamente dos con
 >
 >[Relatórios do Content Analytics](report/report.md)
 >[Configure o Content Analytics](config/configuration.md)
->[Cálculo de rejeições e taxa de rejeição no Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=pt&lang=pt)
+>[Cálculo de rejeições e taxa de rejeição no Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?lang=pt)
 >
 
