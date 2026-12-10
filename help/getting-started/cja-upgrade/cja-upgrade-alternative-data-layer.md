@@ -96,7 +96,7 @@ As etapas básicas para enviar toda a camada de dados para o Customer Journey An
 
 1. Configure a implementação para enviar dados para a Adobe no momento desejado e configure todo o conteúdo JSON como uma camada de dados.
 
-   Se o site usar a Camada de Dados de Clientes Adobe, envie seu estado calculado no objeto `data`. Consulte [Enviar a camada de dados para mapeamento na sequência de dados](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/web-sdk#data).
+   Se o site usar a Camada de Dados de Clientes Adobe, envie seu estado calculado no objeto `data`. Consulte [Enviar a camada de dados para mapeamento na sequência de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Mapeie cada elemento da camada de dados para o campo XDM desejado.
 

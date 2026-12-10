@@ -270,7 +270,7 @@ Para configurar seu armazenamento de dados:
 
 O conjunto de dados agora está configurado para encaminhar os dados coletados de seu site para seu conjunto de dados na Adobe Experience Platform.
 
-Consulte [Visão geral dos conjuntos de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html) para obter mais informações sobre como configurar um conjunto de dados e como lidar com dados confidenciais.
+Consulte [Visão geral dos conjuntos de dados](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html?lang=pt-BR) para obter mais informações sobre como configurar um conjunto de dados e como lidar com dados confidenciais.
 
 
 
@@ -315,7 +315,7 @@ Para criar e configurar a extensão do SDK da Web da Adobe Experience Platform:
 
    Selecione **[!UICONTROL Salvar]**.
 
-Consulte [Configurar a extensão do SDK da Web da Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html) para obter mais informações.
+Consulte [Configurar a extensão do SDK da Web da Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html?lang=pt-BR) para obter mais informações.
 
 A Web SDK obtém a ECID da Edge Network, portanto, não é necessário adicionar a extensão de tag do [!UICONTROL Experience Cloud ID Service] à propriedade.
 
@@ -343,7 +343,7 @@ Para definir um elemento de dados de nome de página:
 
      ![Criar elemento de data usando informações da página](./assets/create-dataelement-1.png)
 
-     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
+     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
 
    - Selecione **[!UICONTROL Salvar]**.
 

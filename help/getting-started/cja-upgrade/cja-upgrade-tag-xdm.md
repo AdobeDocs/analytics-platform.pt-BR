@@ -94,7 +94,7 @@ Para criar um elemento de dados de nome de página:
 
      ![Criar elemento de data usando informações da página](assets/create-dataelement-1.png)
 
-     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
+     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
 
 1. Selecione **[!UICONTROL Salvar]**.
 
