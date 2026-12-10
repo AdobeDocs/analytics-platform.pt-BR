@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - atualizações de documentação
@@ -70,6 +70,7 @@ Foram feitas as seguintes atualizações na documentação do Customer Journey A
 | Recurso | Descrição |
 |---|---|
 | **dezembro de 2026** | |
+| Medidas de proteção para a pessoa B2B para a compilação de conta | Adicionadas [medidas de proteção](/help/technotes/guardrails.md) para linhas reportáveis por conta e para a pessoa B2B para a janela de pesquisa de compilação de conta e frequência de repetição. Também foram removidas linhas duplicadas e esclarecidos os nomes das medidas de proteção da visualização de dados. |
 | Grades de proteção para linhas por conexão por ano | Atualização da [garantia para linhas por conexão por ano](/help/technotes/guardrails.md#data-transfer-limits) com limites mais altos para alguns data centers. |
 | **novembro de 2026** | |
 | Usar o Colaborador ao atualizar para o Customer Journey Analytics | Atualização do [Upgrade do Adobe Analytics para o Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md) com links para novos recursos do Adobe CX Enterprise Coworker, como gerar etapas de atualização e validar seus dados. |
