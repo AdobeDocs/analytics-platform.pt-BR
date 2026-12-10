@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '1187'
 ht-degree: 17%
@@ -66,7 +66,7 @@ Para cada configuração:
    | Campo | Descrição |
    |---------|----------|
    | **[!UICONTROL Nome]** | Especifique um nome para a configuração. |
-   | **[!UICONTROL Sandbox]** | Selecione a sandbox da Experience Platform que contém os conjuntos de dados de eventos de prompts, respostas e comentários que você deseja adicionar à sua conexão. Você será notificado se nenhum conjunto de dados compatível estiver disponível para a sandbox selecionada. |
+   | **[!UICONTROL Sandbox]** | O Select é a sandbox da Experience Platform que contém os conjuntos de dados de eventos de prompts, respostas e comentários que você deseja adicionar à sua conexão. Você será notificado se nenhum conjunto de dados compatível estiver disponível para a sandbox selecionada. |
 
 1. Na seção **[!UICONTROL Conjuntos de dados]**, especifique as seguintes informações:
 
@@ -74,9 +74,9 @@ Para cada configuração:
 
    | Campo | Descrição |
    |---------|----------|
-   | **[!UICONTROL Solicita o conjunto de dados do evento]** | Selecione o conjunto de dados que contém os dados do evento de prompts. |
-   | **[!UICONTROL Conjunto de dados de evento de respostas]** | Selecione o conjunto de dados que contém os dados do evento de respostas. |
-   | **[!UICONTROL Conjunto de dados do evento de comentários]** | Selecione o conjunto de dados que contém os dados do evento de feedback. |
+   | **[!UICONTROL Solicita o conjunto de dados do evento]** | Select o conjunto de dados que contém os dados do evento prompts. |
+   | **[!UICONTROL Conjunto de dados de evento de respostas]** | Select o conjunto de dados que contém os dados do evento de respostas. |
+   | **[!UICONTROL Conjunto de dados do evento de comentários]** | Select o conjunto de dados que contém os dados do evento de feedback. |
 
    Quando um conjunto de dados contém prompts e respostas, selecione o mesmo conjunto de dados para o **[!UICONTROL conjunto de dados de eventos de Prompts]** e o **[!UICONTROL conjunto de dados de eventos de Respostas]**.
 
@@ -85,7 +85,7 @@ Para cada configuração:
    * Todos os conjuntos de dados estão disponíveis.
    * Você tem [permissões do Customer Journey Analytics para editar conexões](/help/technotes/access-control.md).
 
-1. Na seção **[!UICONTROL Conexão]**, se nenhuma conexão já estiver configurada, use **[!UICONTROL Selecionar uma conexão]** para selecionar uma conexão.
+1. Na seção **[!UICONTROL Conexão]**, se nenhuma conexão já estiver configurada, use o **[!UICONTROL Select uma conexão]** para selecionar uma conexão.
 
    ![Conexão com os Insights de Conversa](assets/conversation-insights-configuration-connection.png)
 
@@ -93,44 +93,44 @@ Para cada configuração:
 
    ![Editar Conexão de Insights de Conversa](assets/conversation-insights-configuration-edit-connection.png)
 
-   Na caixa de diálogo **[!UICONTROL Selecionar uma conexão]**:
+   Na caixa de diálogo **[!UICONTROL Select uma conexão]**:
 
-   ![Selecionar Conexão dos Insights de Conversa](assets/conversation-insights-configuration-select-connection.png)
+   ![Conexão com o Select do Conversation Insights](assets/conversation-insights-configuration-select-connection.png)
 
    1. Marque a caixa de seleção ao lado da conexão à qual você deseja adicionar os conjuntos de dados de eventos de prompts, respostas e feedback.
-   1. Selecione **[!UICONTROL Usar conexão]**.
+   1. Select **[!UICONTROL Usar conexão]**.
 
    * Para pesquisar na lista de conexões para seleção, use o campo ![Pesquisar](/help/assets/icons/Search.svg).
    * Para configurar quais colunas serão exibidas na tabela, selecione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). Na caixa de diálogo **[!UICONTROL Personalizar tabela]**, selecione as colunas a serem mostradas. Em seguida, selecione **[!UICONTROL Aplicar]**.
 
-1. Na seção **[!UICONTROL Visualizações de dados]**, se nenhuma visualização de dados já estiver configurada, selecione **[!UICONTROL Selecionar visualizações de dados]** para selecionar visualizações de dados.
+1. Na seção **[!UICONTROL Visualizações de dados]**, se nenhuma visualização de dados já estiver configurada, selecione **[!UICONTROL Visualizações de dados do Select]** para selecionar visualizações de dados.
 
    Se as visualizações de dados já estiverem configuradas, selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar seleção de visualização de dados]** para reconfigurar a seleção de visualizações de dados.
 
-   Na caixa de diálogo **[!UICONTROL Selecionar várias visualizações de dados]**:
+   Na caixa de diálogo **[!UICONTROL Várias visualizações de dados do Select]**:
 
-   ![Visões de dados de Seleção de Insights de Conversa](assets/conversation-insights-configuration-select-data-views.png)
+   ![Visualizações de dados do Conversation Insights Select](assets/conversation-insights-configuration-select-data-views.png)
 
-   1. Selecione uma ou mais visualizações de dados que deseja usar para a configuração de Insights de conversa.
+   1. Select uma ou mais visualizações de dados que você deseja usar para a configuração de Insights de conversa.
 
-   1. Selecione **[!UICONTROL Usar visualizações de dados]** para usar as visualizações de dados. Selecione Cancelar para cancelar.
+   1. Select **[!UICONTROL Use visualizações de dados]** para usar as visualizações de dados. Selecione Cancelar para cancelar.
 
    * Para pesquisar na lista de visualizações de dados para seleção, use o campo ![Pesquisa](/help/assets/icons/Search.svg).
    * Para configurar quais colunas serão exibidas na tabela, selecione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg). Na caixa de diálogo **[!UICONTROL Personalizar tabela]**, selecione as colunas a serem mostradas. Em seguida, selecione **[!UICONTROL Aplicar]**.
 
 1. Para concluir a configuração:
 
-   * Selecione **[!UICONTROL Descartar]** para uma nova configuração que não foi criada.
+   * **[!UICONTROL Descartar]** do Select para uma nova configuração que não foi criada.
 
-   * Selecione **[!UICONTROL Salvar para mais tarde]** para obter uma nova configuração que você deseja salvar, mas que não deseja criar o artefato para (atualizações em visualizações de dados, por exemplo). Você pode revisitar a configuração posteriormente e concluir a criação real da configuração.
+   * Select **[!UICONTROL Salve para mais tarde]** para uma nova configuração que você deseja salvar, mas que não deseja criar o artefato para (atualizações em visualizações de dados, por exemplo). Você pode revisitar a configuração posteriormente e concluir a criação real da configuração.
 
-   * Selecione **[!UICONTROL Criar]** para criar a nova configuração.
+   * Select **[!UICONTROL Criar]** para criar a nova configuração.
 
-   * Selecione **[!UICONTROL Salvar]** para salvar a configuração modificada.
+   * Select **[!UICONTROL Save]** para salvar a configuração modificada.
 
-   * Selecione **[!UICONTROL Restaurar]** para restaurar a configuração e regenerar um novo conjunto de dados mesclado para a configuração.
+   * Select **[!UICONTROL Restore]** para restaurar a configuração e regenerar um novo conjunto de dados misturado para a configuração.
 
-   * Selecione **[!UICONTROL Sair]** para ignorar qualquer alteração na configuração.
+   * Select **[!UICONTROL Exit]** para ignorar qualquer alteração na configuração.
 
 ## Especificação de mesclagem
 
@@ -155,7 +155,7 @@ Por exemplo: se você quiser que o nome do campo **[!UICONTROL Produzido por]** 
 
 Para especificar a conversa mesclada:
 
-1. Selecione **[!UICONTROL Configurar especificação de mistura]**.
+1. Select **[!UICONTROL Configurar especificação de mistura]**.
 
 1. Na caixa de diálogo **[!UICONTROL Especificação de mesclagem]**, para cada **[!UICONTROL Nome do campo]**, revise o **[!UICONTROL vencedor do conjunto de dados]** sugerido e, opcionalmente, selecione um conjunto de dados diferente.
 
@@ -173,7 +173,7 @@ Para especificar a conversa mesclada:
 
    * Nenhuma seleção **[!UICONTROL Vencedora do Conjunto de Dados]** está disponível para campos de identidade específicos, como **[!UICONTROL ID de Conversa]** ou **[!UICONTROL ID de Virada]**.
 
-1. Selecione **[!UICONTROL Salvar]** para salvar a especificação. Selecione **[!UICONTROL Cancelar]** para cancelar a especificação.
+1. Select **[!UICONTROL Save]** para salvar a especificação. Select **[!UICONTROL Cancel]** para cancelar a especificação.
 
 ## Verificação de visualização de dados
 
