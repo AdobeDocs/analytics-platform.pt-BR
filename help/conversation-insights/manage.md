@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 6%
@@ -91,9 +91,9 @@ Para editar uma configuração existente de Insights de conversa:
 
 1. Siga um destes procedimentos:
 
-   * Selecione o nome da configuração que deseja editar.
-   * Marque a caixa de seleção ao lado da configuração que você deseja editar e selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** na barra de ações azul.
-   * Selecione ![Mais](/help/assets/icons/More.svg) para a configuração que você deseja editar. No menu de contexto, selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**.
+   * Select o nome da configuração que você deseja editar.
+   * Marque a caixa de seleção ao lado da configuração que você deseja editar e selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** na barra de ação azul.
+   * Select ![Mais](/help/assets/icons/More.svg) para a configuração que você deseja editar. No menu de contexto, selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]**.
 
 1. Use a caixa de diálogo [**[!UICONTROL Configuração / _nome da configuração_]**](./configure.md) para gerenciar os insights da conversa.
 
@@ -104,6 +104,6 @@ Para excluir uma configuração existente do Conversation Insights:
 1. Siga um destes procedimentos:
 
    * Marque a caixa de seleção ao lado da configuração que você deseja excluir e selecione ![Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]** na barra de ação azul.
-   * Selecione ![Mais](/help/assets/icons/More.svg) para a configuração que você deseja editar. No menu de contexto, selecione ![Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]**.
+   * Select ![Mais](/help/assets/icons/More.svg) para a configuração que você deseja editar. No menu de contexto, selecione ![Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]**.
 
 1. Na caixa de diálogo **[!UICONTROL Excluir configuração]**, selecione **[!UICONTROL Excluir]** para excluir a configuração. Selecione **[!UICONTROL Cancelar]** para cancelar.
