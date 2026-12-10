@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 82%
+source-wordcount: '3551'
+ht-degree: 80%
 ---
 # Assimilar dados por meio do Web SDK
 
@@ -93,7 +93,7 @@ Para configurar o esquema:
 
 1. Selecione **[!UICONTROL Criar esquema]**.
 
-1. Na etapa Selecionar uma classe do assistente Criar esquema:
+1. No Select, execute uma etapa de classe do assistente Criar esquema:
 
    1. Selecione **[!UICONTROL Evento de experiência]**.
 
@@ -343,9 +343,7 @@ Para definir um elemento de dados de nome de página:
 
      ![Criar elemento de data usando informações da página](./assets/create-dataelement-1.png)
 
-     Como alternativa, você pode usar o valor de uma variável da camada de dados, por exemplo `pageName` e o tipo de elemento de dados da [!UICONTROL Variável JavaScript] para definir o elemento de dados.
-
-     ![Criar elemento de dados usando a variável Javascript](./assets/create-dataelement-2.png)
+     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
 
    - Selecione **[!UICONTROL Salvar]**.
 

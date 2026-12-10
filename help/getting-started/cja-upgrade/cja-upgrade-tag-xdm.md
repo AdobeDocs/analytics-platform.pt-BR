@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # Adicionar lógica de coleção de dados XDM à tag {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ Para criar um elemento de dados de nome de página:
 
      ![Criar elemento de data usando informações da página](assets/create-dataelement-1.png)
 
-     Como alternativa, você pode usar o valor de uma variável da camada de dados, por exemplo `pageName` e o tipo de elemento de dados da [!UICONTROL Variável JavaScript] para definir o elemento de dados.
-
-     ![Criar elemento de dados usando a variável Javascript](assets/create-dataelement-2.png)
+     Como alternativa, se o site usa a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/overview), você poderia ter usado um valor da camada de dados. Instale a extensão Camada de Dados do Cliente Adobe e use o tipo de elemento de dados [estado calculado da camada de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state) com um caminho como `page.name`.
 
 1. Selecione **[!UICONTROL Salvar]**.
 

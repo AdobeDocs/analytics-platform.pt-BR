@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # Alternativa de atualização: enviar a camada de dados para o Customer Journey Analytics {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ Veja a seguir as vantagens e desvantagens de usar essa alternativa de atualizaç
 As etapas básicas para enviar toda a camada de dados para o Customer Journey Analytics são:
 
 1. Configure a implementação para enviar dados para a Adobe no momento desejado e configure todo o conteúdo JSON como uma camada de dados.
+
+   Se o site usar a Camada de Dados de Clientes Adobe, envie seu estado calculado no objeto `data`. Consulte [Enviar a camada de dados para mapeamento na sequência de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/web-sdk#data).
 
 1. Mapeie cada elemento da camada de dados para o campo XDM desejado.
 

@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # Criar ou editar uma visualização de dados
 
@@ -130,7 +130,7 @@ Esta seção é visível somente para admins provisionados com o Journey Optimiz
 
 <!-- markdownlint-enable MD034 -->
 
-Selecione **[!UICONTROL Habilitar para o Data Insights Agent]** para habilitar a exibição de dados para o Data Insights Agent. O Data Insights Agent é um agente de conversação de IA generativa que ajuda você a analisar rapidamente seus dados com solicitações de texto. O agente cria visualizações relevantes no Analysis Workspace usando componentes da visualização de dados e usando os dados reais.
+Select **[!UICONTROL Habilite para o Data Insights Agent]** para habilitar a exibição de dados para o Data Insights Agent. O Data Insights Agent é um agente de conversação de IA generativa que ajuda você a analisar rapidamente seus dados com solicitações de texto. O agente cria visualizações relevantes no Analysis Workspace usando componentes da visualização de dados e usando os dados reais.
 
 
 ### Calendário
@@ -182,7 +182,7 @@ Determina o nome dos containers para a visualização de dados. Os nomes dos con
 
 Para renomear contêineres do sistema:
 
-1. Selecione ![Editar](/help/assets/icons/Edit.svg) para editar o **[!UICONTROL Nome de exibição]** do contêiner.
+1. Select ![Editar](/help/assets/icons/Edit.svg) para editar o **[!UICONTROL Nome de exibição]** do contêiner.
 1. Defina um novo nome para o container.
 1. Selecione **[!UICONTROL Salvar]**.
 
@@ -197,16 +197,16 @@ Você adiciona contêineres personalizados à sua visualização de dados para q
 
 Para adicionar um contêiner personalizado:
 
-1. Selecione **[!UICONTROL Adicionar contêiner personalizado]**.
+1. Select **[!UICONTROL Adicionar contêiner personalizado]**.
 1. No diálogo **[!UICONTROL Adicionar contêiner]**:
-   1. Selecione um contêiner no menu suspenso **[!UICONTROL Contêiner]**. Por exemplo: **[!UICONTROL productListItems.productCategories]**. Após a seleção, você verá valores atualizados para **[!UICONTROL Caminho do esquema]** e **[!UICONTROL Tipo de esquema]**.
+   1. Select um contêiner do menu suspenso **[!UICONTROL Contêiner]**. Por exemplo: **[!UICONTROL productListItems.productCategories]**. Após a seleção, você verá valores atualizados para **[!UICONTROL Caminho do esquema]** e **[!UICONTROL Tipo de esquema]**.
 
    1. Digite um **[!UICONTROL Nome de exibição]** para o contêiner. Por exemplo: `Product Categories`.
    1. Selecione **[!UICONTROL Salvar]**.
 
 Para editar um contêiner personalizado:
 
-1. Selecione ![Mais](/help/assets/icons/More.svg) para o contêiner personalizado na coluna **[!UICONTROL Nome de exibição]**.
+1. Select ![Mais](/help/assets/icons/More.svg) para o contêiner personalizado na coluna **[!UICONTROL Nome para exibição]**.
 1. Selecione ![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** no menu de contexto.
 1. Na caixa de diálogo **[!UICONTROL Editar container]**:
    1. Modifique o **[!UICONTROL Contêiner]**, o **[!UICONTROL Nome de exibição]** ou ambos.
@@ -214,8 +214,8 @@ Para editar um contêiner personalizado:
 
 Para excluir um contêiner personalizado:
 
-1. Selecione ![Mais](/help/assets/icons/More.svg) para o contêiner personalizado na coluna Nome para exibição.
-1. Selecione ![Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]** no menu de contexto.
+1. Select ![Mais](/help/assets/icons/More.svg) para o contêiner personalizado na coluna Nome para exibição.
+1. Select ![Delete](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]** do menu de contexto.
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ Para excluir um contêiner personalizado:
 
 Para alterar a lista de contêineres personalizados:
 
-1. Selecione ![ColumnSetting](/help/assets/icons/ColumnSetting.svg).
+1. ![ColumnSetting](/help/assets/icons/ColumnSetting.svg) do Select.
 1. Em **[!UICONTROL Personalizar tabela]**:
-   1. Selecione as colunas a serem exibidas.
+   1. Select as colunas a serem exibidas.
    1. Selecione **[!UICONTROL Salvar]**.
 
 
@@ -269,7 +269,7 @@ Se você arrastar uma pasta de campos de esquema a partir do painel esquerdo, os
 
 ### Métricas ou dimensões duplicadas
 
-Duplicar métricas ou dimensões e depois modificar configurações específicas é uma maneira eficiente de criar várias métricas ou dimensões a partir de um único campo de esquema. Selecione a configuração [!UICONTROL Duplicar] abaixo do nome da métrica ou da dimensão no canto superior direito. Modifique a nova métrica ou dimensão e salve-a com um nome mais descritivo.
+Duplicar métricas ou dimensões e depois modificar configurações específicas é uma maneira eficiente de criar várias métricas ou dimensões a partir de um único campo de esquema. Select a configuração [!UICONTROL Duplicar] abaixo do nome da métrica ou da dimensão no canto superior direito. Modifique a nova métrica ou dimensão e salve-a com um nome mais descritivo.
 
 ### Filtrar campos ou conjuntos de dados do esquema
 
@@ -340,8 +340,8 @@ A seção **[!UICONTROL Componentes incluídos]** contém a lista de **[!UICONTR
 
   * **[!UICONTROL Tipo de dados]**: você pode selecionar um ou mais dos seguintes tipos de dados: [!UICONTROL String], [!UICONTROL Número inteiro], [!UICONTROL Curto], [!UICONTROL Booleano], [!UICONTROL Duplo], [!UICONTROL Byte], [!UICONTROL Longo], [!UICONTROL Data] ou [!UICONTROL Data/hora].
   * **[!UICONTROL Conjuntos de dados]**: selecione um ou mais conjuntos de dados.
-  * **[!UICONTROL Governança de dados]**: selecione um ou mais rótulos das subcategorias [!UICONTROL Rótulos personalizados], [!UICONTROL Rótulos de contrato], [!UICONTROL Rótulos de identidade], [!UICONTROL Rótulos de sensibilidade], [!UICONTROL ecossistema de parceiros] ou [!UICONTROL Políticas].
-  * **[!UICONTROL Outros]** - Selecione uma ou mais das seguintes opções:
+  * **[!UICONTROL Governança de dados]**: Select um ou mais rótulos das subcategorias [!UICONTROL Rótulos personalizados], [!UICONTROL Rótulos de contrato], [!UICONTROL Rótulos de identidade], [!UICONTROL Rótulos de sensibilidade], [!UICONTROL ecossistema de parceiros] ou [!UICONTROL Políticas].
+  * **[!UICONTROL Outros]** - Select uma ou mais das seguintes opções:
 
     * [!UICONTROL Contém dados]
 
@@ -363,7 +363,7 @@ A seção **[!UICONTROL Componentes incluídos]** contém a lista de **[!UICONTR
 
    ![Configurações de visualização de dados](assets/dataview-settings.png)
 
-1. Configure segmentos a serem aplicados a toda a visualização de dados. Consulte [Configurações (segmentos)](#settings-filters) abaixo.
+1. Configure segmentos a serem aplicados a toda a visualização de dados. Consulte [Configurações (segmentos)](#segment-settings) abaixo.
 1. Configurar o tempo-limite e as métricas da sessão. Consulte [Configurações da sessão](#session-settings) abaixo.
 
 1. Selecione **[!UICONTROL Salvar e continuar]** para continuar configurando sua visualização de dados nova ou existente. Selecione **[!UICONTROL Salvar]** para salvar a configuração da visualização de dados existente.
@@ -371,6 +371,8 @@ A seção **[!UICONTROL Componentes incluídos]** contém a lista de **[!UICONTR
 ### Configurações (segmentos) {#segment-settings}
 
 Você pode adicionar segmentos a serem aplicados a toda a visualização de dados. Esse segmento é aplicado a qualquer relatório executado no Workspace. Arraste um filtro dos componentes no painel esquerdo até o campo **[!UICONTROL Adicionar segmentos]**.
+
+Por exemplo, se você coletar dados por meio da Edge Network com a [detecção de bot da sequência de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) habilitada, cada evento incluirá uma pontuação de bot de `0` a `1` no campo `botDetection.score`. Adicione esse campo à visualização de dados como uma métrica e, em seguida, crie um segmento que exclua eventos em que essa métrica seja maior ou igual a um limite escolhido. Adicione esse segmento aqui para excluir o tráfego de bot de cada relatório que usa essa visualização de dados.
 
 ### Configurações da sessão
 

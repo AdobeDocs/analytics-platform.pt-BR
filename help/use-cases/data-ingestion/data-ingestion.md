@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '827'
-ht-degree: 86%
+source-wordcount: '841'
+ht-degree: 80%
 ---
 # Opções de ingestão de dados para o Customer Journey Analytics
 
@@ -55,7 +55,7 @@ Esse fluxo de trabalho utiliza o conector de origem do Analytics e varia depende
 
 ### Por meio de tags na Adobe Experience Platform (antes chamada de [!UICONTROL Launch])
 
-1. [Criar uma camada de dados](https://experienceleague.adobe.com/docs/analytics/implementation/prepare/data-layer.html?lang=pt-BR), se você ainda não tiver uma. Uma camada de dados é uma estrutura de objetos JavaScript no site que contém todos os valores de variável usados na implementação. Permite maior controle e manutenção simplificada na implementação.
+1. [Crie uma camada de dados](https://experienceleague.adobe.com/pt-br/docs/analytics/implementation/prepare/data-layer), caso ainda não o tenha feito. Uma camada de dados é uma estrutura JavaScript no site que expõe os dados usados na implementação. Permite maior controle e manutenção simplificada na implementação. A Adobe recomenda a [Camada de Dados de Clientes Adobe](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/acdl/overview).
 1. Use as tags da [Adobe Experience Platform Adicionar](https://experienceleague.adobe.com/docs/analytics/implementation/launch/overview.html?lang=pt-BR) para implementar o código em seu site para a coleção de dados, caso ainda não tenha implementado. Esta solução de gerenciamento de tags permite implantar o código do Analytics junto com outros requisitos de marcação. As tags oferecem integrações com outras soluções e produtos e permitem implantar código personalizado. Todas essas tarefas podem ser realizadas sem depender de equipes de desenvolvimento na organização para atualizar o código no site..
 1. Crie um [Conector de origem do Adobe Analytics](https://experienceleague.adobe.com/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics.html?lang=pt-BR) na Adobe Experience Platform. Esse conector de origem assimilará seus dados do Analytics na Experience Platform em uma estrutura padronizada chamada [Sistema do Experience Data Model (XDM)](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=pt-BR). Consulte também [Utilização dos dados do conjunto de relatórios do Adobe Analytics no Customer Journey Analytics](/help/getting-started/aa-vs-cja/aa-data-in-cja.md).
 1. Use o [Customer Journey Analytics](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-overview/cja-getting-started.html?lang=pt-BR) para criar uma ou mais conexões e visualizações de dados que informarão seu relatórios entre canais.

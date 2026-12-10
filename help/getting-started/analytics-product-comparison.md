@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 Use esta página para comparar os relatórios do Customer Journey Analytics e as ferramentas de exportação em atributos-chave para ajudá-lo a escolher a ferramenta certa para suas necessidades de análise ou exportação de dados.
 
-| Nome do produto e link de ajuda | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Exportação de tabela completa](/help/analysis-workspace/export/export-cloud.md) | [Feeds de dados](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [APIs](https://developer.adobe.com/cja-apis/docs/) | MCP | Extensão BI | Colaborador |
+| Nome do produto e link de ajuda | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [Exportação de tabela completa](/help/analysis-workspace/export/export-cloud.md) | [Feeds de dados](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [APIs](https://developer.adobe.com/cja-apis/docs/) | MCP | Extensão BI | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **Método de acesso** | Navegador | Microsoft Excel | Navegador | Configurar por meio do navegador | Ferramentas RESTful API | Ferramentas compatíveis com MCP | Ferramentas de BI | Ferramentas compatíveis com MCP |
 | **Granularidade de dados** | Agregado | Agregado | Agregado | Evento | Agregado | Agregado | Agregado | Agregado |
 | **ECID disponível** | Não | Não | Não | Sim | Não | Não | Não | Não |
 | **Carimbo de data e hora disponível** | Não | Não | Não | Sim | Não | Não | Não | Não |
 | **Nível de processamento** | Totalmente processado | Totalmente processado, com relatório em tempo real separado | Totalmente processado | Totalmente processado | Totalmente processado | Totalmente processado | Totalmente processado | Totalmente processado |
-| **Onde a filtragem de bot é aplicada** | No [Datastream](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) e/ou no [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | No [Datastream](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) e/ou no [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | No [Datastream](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) e/ou no [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | No [Datastream](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) e/ou no [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) |  |  | No [Datastream](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) e/ou no [CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection) | |
+| **Onde a filtragem de bot é aplicada** <br> [Saiba mais](/help/data-views/create-dataview.md#segment-settings) | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados |
 | **Limite de linha visível (antes da paginação)** | 400 | 50,000 | Limite de 3 milhões, 30 milhões, 150 milhões ou 300 milhões, dependendo do nível | Dependente da camada | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Várias visualizações de dados** | Sim, um projeto pode conter dados de várias visualizações de dados | Sim, um projeto pode conter dados de várias visualizações de dados | Não, uma exportação pode conter dados de apenas uma visualização de dados | Não, uma exportação pode conter dados de apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Sim, se solicitado pelo usuário |
 | **Número de colunas da dimensão** | Até 5 | ? | Até 10 | Ilimitado | Até 5 | ? | ? | ? |

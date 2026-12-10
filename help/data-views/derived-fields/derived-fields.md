@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # Campos derivados {#derived-fields}
 
@@ -393,6 +393,8 @@ Para usar o modelo, é necessário especificar os parâmetros corretos para cada
 
 Este modelo de função implementa a identificação leve de bots.
 
+Se você coletar dados por meio da Edge Network com a [detecção de bot da sequência de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/datastreams/bot-detection) habilitada, seus eventos já incluirão uma pontuação de bot que você pode segmentar diretamente. Consulte [Configurações (segmentos)](/help/data-views/create-dataview.md#segment-settings).
+
 +++ Detalhes
 
 {{select-package}}
@@ -724,7 +726,7 @@ Você define um campo derivado de `Trip Duration (bucketed)`. Você cria a segui
 
 ## Mais informações {#casewhen-more-info}
 
-O Customer Journey Analytics usa uma estrutura de container aninhado baseada no [XDM](https://experienceleague.adobe.com/pt-br/docs/experience-platform/xdm/home) (Experience Data Model) da Adobe Experience Platform. Consulte [Containers](../create-dataview.md#containers) e [Containers de segmentos](/help/components/segments/seg-overview.md#containers) para mais informações de contexto. Este modelo de contêiner, embora flexível por natureza, impõe algumas restrições ao usar o construtor de regras.
+O Customer Journey Analytics usa uma estrutura de container aninhado baseada no [XDM](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=pt-BR) (Experience Data Model) da Adobe Experience Platform. Consulte [Containers](../create-dataview.md#containers) e [Containers de segmentos](/help/components/segments/seg-overview.md#containers) para mais informações de contexto. Este modelo de contêiner, embora flexível por natureza, impõe algumas restrições ao usar o construtor de regras.
 
 O Customer Journey Analytics usa o seguinte modelo de container padrão:
 
