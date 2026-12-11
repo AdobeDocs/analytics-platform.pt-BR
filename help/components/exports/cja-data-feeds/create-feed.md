@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 14%
 ---
 # Criar um feed de dados
@@ -44,6 +44,8 @@ Ao criar um feed de dados, você fornece à Adobe:
 * A frequência com que os dados são enviados (incluindo o atraso de processamento para capturar eventos de chegada tardia)
 
 Antes de criar um feed de dados, é importante ter uma compreensão básica dos feeds de dados e garantir o atendimento de todos os pré-requisitos. Para obter mais informações, consulte: [Visão geral dos feeds de dados](data-feed-overview.md).
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## Criar e configurar um feed de dados {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
    | [!UICONTROL **Data de expiração**] <br/>Disponível somente para feeds em tempo real | A data em que o feed de dados expira e não é mais executado. A data é baseada no fuso horário da visualização de dados. |
    | [!UICONTROL **Data final**]<br/> Disponível somente para feeds de preenchimento retroativo | A data em que o feed de dados termina. A data final não pode ser no futuro. A data é baseada no fuso horário da visualização de dados. |
    | [!UICONTROL **Frequência**]<br/> Disponível somente para feeds em tempo real | Select com que frequência o feed de dados deve ser enviado. Eventos com carimbos de data e hora que caem na janela de frequência são incluídos na entrega do feed de dados. <p>Select para incluir dados de uma hora ou de um dia.</p><ul><li>**Diariamente**: os feeds contêm dados de um dia inteiro, da meia-noite a meia-noite no fuso horário da visualização de dados.</li><li>**Por hora**: os feeds contêm dados de uma hora.</li></ul> <p>Cada delivery também usa uma janela de processamento contínua de 30 dias, que leva e inclui a janela de frequência, para qualificar segmentos, calcular sessões e persistir valores de dimensão. A janela de processamento e a configuração [!UICONTROL **Atraso de processamento**] podem afetar os eventos incluídos. Para obter mais informações, consulte [Entender a janela de processamento](#data-feed-processing-window) e [Entender o atraso de processamento](#data-feed-processing-delay).</p> |
-   | [!UICONTROL **Atraso no processamento**] | O tempo que o Customer Journey Analytics aguarda antes de processar um arquivo de feed de dados. Todos os eventos recebidos com atraso durante o período de atraso do processamento são incluídos no feed de dados. <p>Escolha um atraso suficientemente longo para que os dados mais lentos da conexão terminem o processamento. Se o atraso for muito curto, os dados que ainda estão sendo processados não serão incluídos no arquivo de feed de dados.</p><p>O atraso mínimo de processamento é de 2 horas. O padrão é baseado nos conjuntos de dados da sua conexão. Por exemplo, se a compilação estiver ativada, o padrão será 6 horas. Alguns tipos de dados exigem um atraso mais longo. O atraso escolhido depende dos tipos de dados em sua conexão, como transmissão, lote, compilado, pesquisa ou dados de perfil.</p><p>Antes de configurar esta opção, veja os detalhes e os exemplos descritos na seção abaixo, [Entenda o atraso de processamento](#data-feed-processing-delay).</p> |
+   | [!UICONTROL **Atraso no processamento**] | O tempo que o Customer Journey Analytics aguarda antes de processar um arquivo de feed de dados. Todos os eventos recebidos com atraso durante o período de atraso do processamento são incluídos no feed de dados. <p>Escolha um atraso suficientemente longo para que os dados mais lentos da conexão terminem o processamento. Se o atraso for muito curto, os dados que ainda estão sendo processados não serão incluídos no arquivo de feed de dados.</p><p>O atraso mínimo de processamento é de 2 horas. O padrão depende de a conexão incluir conjuntos de dados do conector de origem do Analytics e se a compilação está habilitada. Alguns tipos de dados exigem um atraso mais longo. O atraso escolhido depende dos tipos de dados em sua conexão, como transmissão, lote, compilado, pesquisa ou dados de perfil.</p><p>Antes de configurar esta opção, veja os detalhes e os exemplos descritos na seção abaixo, [Entenda o atraso de processamento](#data-feed-processing-delay).</p> |
    | [!UICONTROL **Formato de compactação**] | Select o formato de compactação para os arquivos de saída do Parquet entregues ao destino da nuvem. Escolha entre os seguintes formatos:<ul><li>[!UICONTROL **Snappy**]: compactação e descompactação rápidas com tamanhos de arquivo moderados. Amplamente compatível com plataformas de dados modernas, como BigQuery, Snowflake e Apache Spark.</li><li>[!UICONTROL **GZip**]: amplamente compatível, inclusive com ferramentas que não oferecem suporte nativo ao Snappy. Recomendado se o pipeline downstream exigir um padrão de compactação amplamente reconhecido.</li><li>[!UICONTROL **Z Padrão (Zstd)**]: alta eficiência de compactação com descompactação rápida. Adequado se minimizar o tamanho do arquivo é uma prioridade e suas ferramentas suportam Zstd.</li></ul><p>Todos os formatos compactam os dados dentro de cada arquivo do Parquet, uma coluna de cada vez, de modo que o data warehouse ainda pode ler somente as colunas de que um query precisa.</p><p>Para obter informações sobre as vantagens do Parquet e como consultar ou carregar os arquivos após serem entregues, consulte [Trabalhar com arquivos Parquet em feeds de dados](/help/components/exports/cja-data-feeds/df-parquet.md).</p> |
 
 1. Na guia [!UICONTROL **Entrega**], na seção [!UICONTROL **Destino**], configure o destino para onde deseja que os dados sejam enviados.
@@ -346,7 +348,16 @@ Tipos diferentes de dados levam períodos variáveis para serem disponibilizados
 
 Escolha um atraso de processamento que seja longo o suficiente para que os dados mais lentos em sua conexão concluam ambas as fases. Se o atraso for muito curto, os dados que ainda estão sendo processados não serão incluídos no arquivo de feed de dados.
 
-Ao criar um feed de dados, o atraso de processamento assume como padrão um valor recomendado com base nos conjuntos de dados em sua conexão. Por exemplo, se a compilação estiver ativada para a conexão, o padrão é 6 horas. Você pode escolher um atraso mais curto, até o mínimo de 2 horas, mas um aviso será exibido porque alguns dados podem não ser incluídos no feed de dados.
+Ao criar um feed de dados, o atraso de processamento assume como padrão um valor recomendado com base nos conjuntos de dados em sua conexão. O atraso básico é de 2 horas. A inclusão de um conjunto de dados do conector de origem do Analytics adiciona 2 horas, e ativar a compilação para qualquer conjunto de dados adiciona 4 horas:
+
+| Conjuntos de dados em sua conexão | Atraso de processamento padrão |
+|---|---|
+| Pelo menos um conjunto de dados do conector de origem do Analytics e um conjunto de dados compilado | 8 horas |
+| Pelo menos um conjunto de dados do conector de origem do Analytics e nenhum conjunto de dados compilado | 4 horas |
+| Pelo menos um conjunto de dados compilado e nenhum conjunto de dados do conector de origem do Analytics | 6 horas |
+| Nenhum conjunto de dados compilado e nenhum conjunto de dados do conector de origem do Analytics | 2 horas |
+
+Você pode escolher um atraso mais curto, até o mínimo de 2 horas, mas um aviso será exibido porque alguns dados podem não ser incluídos no feed de dados.
 
 #### Fase 1: os dados chegam ao data lake da Experience Platform
 
@@ -355,8 +366,6 @@ Os tempos de chegada variam de acordo com o tipo de dados que você está coleta
 * **Conjuntos de dados de evento da Edge Network ou assimilação de streaming**: os dados normalmente chegam ao data lake em 60 minutos (consulte [Latências](/help/technotes/guardrails.md#latencies)).
 
 * **Conjuntos de dados do conector de origem do Analytics**: os dados normalmente chegam ao data lake em 2,25 horas (consulte [Latências](/help/technotes/guardrails.md#latencies)).
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **Conjuntos de dados de outros conectores de origem**: a latência varia de acordo com o conector de origem e quando os lotes são enviados. O processamento de upstream no Experience Platform, como o Preparo de dados, pode adicionar mais tempo.
 
@@ -378,7 +387,7 @@ Os tempos de assimilação de dados variam dependendo se a compilação do conju
 
 * **Conjuntos de dados não compilados**: isso pode levar até 90 minutos (consulte [Latências](/help/technotes/guardrails.md#latencies)).
 
-* **Conjuntos de dados compilados**: a compilação pode adicionar até 4 horas além dos 90 minutos que leva para conjuntos de dados não compilados (consulte [Latências](/help/technotes/guardrails.md#latencies)). Se a compilação estiver ativada para a conexão, o atraso padrão será de 6 horas. Os dados atualizados por uma repetição de compilação geralmente não são incluídos em arquivos de feed de dados que já foram processados.
+* **Conjuntos de dados compilados**: a compilação pode adicionar até 4 horas além dos 90 minutos que leva para conjuntos de dados não compilados (consulte [Latências](/help/technotes/guardrails.md#latencies)). Os dados atualizados por uma repetição de compilação geralmente não são incluídos em arquivos de feed de dados que já foram processados.
 
 >[!BEGINSHADEBOX]
 
