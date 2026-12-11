@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # Criar ou editar uma conexão {#create-or-edit-a-connection}
 
@@ -194,12 +195,12 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-A experiência de criação e edição de conexão reúne todos os conjuntos de dados e configurações de conexão no centro da tela com um fluxo de trabalho auxiliar. Ele fornece uma experiência detalhada de seleção, configuração e revisão de conjunto de dados. Também permite especificar informações críticas, como [tipo de conjunto de dados](#dataset-types), tamanho, esquema, ID do conjunto de dados, status do lote, status de preenchimento, identidades e muito mais, a fim de reduzir o risco de configuração incorreta da conexão. Esta é uma visão geral dos recursos:
+A experiência de criação e edição de conexão reúne todos os conjuntos de dados e configurações de conexão no centro da tela com um fluxo de trabalho auxiliar. O fluxo de trabalho fornece seleção, configuração e experiência de revisão detalhadas do conjunto de dados. O fluxo de trabalho permite especificar informações críticas como [tipo de conjunto de dados](#dataset-types), tamanho, esquema, ID, status e identidades para reduzir erros de configuração. Esta é uma visão geral dos recursos:
 
 * Você pode habilitar uma janela de retenção de dados sem interrupção ao criar a conexão.
 * Você pode adicionar e remover conjuntos de dados de uma conexão. (A remoção de um conjunto de dados o remove da conexão e afeta qualquer visualização de dados associada e projetos subjacentes do Analysis Workspace.)
 * Você pode habilitar e solicitar dados de preenchimento retroativo por conjunto de dados.
-* É possível editar conjuntos de dados, por exemplo, para solicitar outro preenchimento retroativo.
+* Para solicitar outro preenchimento retroativo, é possível editar conjuntos de dados.
 * É possível importar dados existentes por conjunto de dados.
 
 
@@ -330,7 +331,7 @@ Você [adiciona um ou mais conjuntos de dados](#add-datasets) ou [edita conjunto
 
 >[!NOTE]
 >
->Valores anteriores ao ano 1900 nos campos de “Data” e “Data e hora” em uma linha em qualquer tipo de conjunto de dados são substituídos pelo valor `null` antes que a linha seja assimilada.<br/>As linhas de um conjunto de dados evento ou resumo com um valor de carimbo de data e hora anterior ao ano 1900 são removidas da assimilação.
+>Valores anteriores a 1900 para os campos Data e Data e hora são substituídos por `null` antes da assimilação.<br/>As linhas em um evento ou conjunto de dados de resumo com carimbo de data/hora anterior a 1900 são descartadas.
 
 
 {{relational-model-based}}
@@ -689,7 +690,7 @@ Para editar um conjunto de dados que já foi configurado para uma conexão, na i
      1. Select **[!UICONTROL Aplicar]** para aplicar a seleção ou **[!UICONTROL Cancelar]** para cancelar a seleção.
    * Para exibir os dados de colunas que contêm dados de matriz ou objeto, selecione **[!UICONTROL Valores]**.
 
-   O painel **[!UICONTROL Informações do conjunto de dados]** mostra detalhes sobre o conjunto de dados. Select o valor de **[!UICONTROL Schema]** ou **[!UICONTROL Conjunto de Dados]** para abrir a interface relevante no Experience Platform em uma nova guia do navegador.
+   O painel **[!UICONTROL Informações do conjunto de dados]** mostra detalhes sobre o conjunto de dados. Select o valor **[!UICONTROL Schema]** ou **[!UICONTROL Dataset]** para abrir a interface no Experience Platform em uma nova guia.
 
    * Para remover um conjunto de dados da conexão, selecione ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
    * Para voltar atrás, selecione **[!UICONTROL Voltar]**.
@@ -720,7 +721,7 @@ Para editar um conjunto de dados que já foi configurado para uma conexão, na i
 
 ### Configurações do conjunto de dados
 
-Quando você adiciona conjuntos de dados ou edita um conjunto de dados existente, é necessário ajustar as configurações de cada conjunto de dados. As configurações disponíveis dependem do [tipo de conjunto de dados](#dataset-types) e, no caso de alguns tipos de conjunto de dados, do tipo de conexão (com base em pessoas ou em contas da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
+Quando você adiciona conjuntos de dados ou edita um conjunto de dados existente, é necessário ajustar as configurações de cada conjunto de dados. As configurações disponíveis dependem do [tipo de conjunto de dados](#dataset-types) e do tipo de conexão (com base em pessoa ou na conta do [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
 
 Todos os conjuntos de dados e tipos de conjunto de dados possuem [configurações e detalhes gerais](#general-dataset-settings-and-details), como importar ou não novos dados e solicitar preenchimentos retroativos.
 
@@ -733,12 +734,12 @@ Todos os conjuntos de dados e tipos de conjunto de dados possuem [configuraçõe
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="Habilitar filtragem de linhas"
->abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos que correspondem às regras de inclusão são ingeridos. Todos os outros eventos serão excluídos permanentemente e não estarão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nos filtros se aplicam somente aos novos dados ingeridos após a alteração e não afetam retroativamente os dados ingeridos anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
+>abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos que correspondem às regras de inclusão são ingeridos. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nos filtros se aplicam somente aos novos dados ingeridos após a alteração e não afetam retroativamente os dados ingeridos anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="Campo"
->abstract="Selecione um campo do conjunto de dados do evento a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
+>abstract="Select um campo do conjunto de dados a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -763,6 +764,7 @@ No caso de um conjunto de dados de evento em uma conexão baseada em pessoas, vo
 | **[!UICONTROL ID de pessoa]** | Selecione uma ID de pessoa no menu suspenso de identidades disponíveis. Essas identidades foram definidas no esquema do conjunto de dados na Experience Platform. Consulte [Usar o mapa de identidade como uma ID de pessoa](#use-identity-map-as-a-person-id) para obter informações sobre como usar o mapa de identidade como uma ID de pessoa.<p>Se não houver nenhuma ID de pessoa para escolher, isso significa que nenhuma ID de pessoa foi definida no esquema. Consulte [Definir campos de identidade na interface](https://experienceleague.adobe.com/pt-br/docs/experience-platform/xdm/ui/fields/identity) para obter mais informações. <p>O valor da ID de pessoa selecionada diferencia maiúsculas de minúsculas. Por exemplo, `abc123` e `ABC123` são dois valores diferentes.<p>Se um registro não contiver um valor referente à identidade selecionada como a ID de pessoa do conjunto de dados de evento, o registro será ignorado. |
 | **[!UICONTROL Habilitar identificação de identidade]** | Select para [habilitar a identificação de identidade](/help/stitching/overview.md) para este conjunto de dados de evento. |
 | **[!UICONTROL Carimbo de data e hora]** | Esta configuração é automaticamente definida como o campo de carimbo de data e hora padrão a partir de esquemas baseados em eventos na Experience Platform. |
+| **[!UICONTROL Habilitar filtragem de linha]** | Select para [habilitar a filtragem de linha](#enable-row-filtering). |
 | **[!UICONTROL Tipo de fonte de dados]** | Selecione um tipo de fonte de dados. Os tipos de fonte de dados incluem: <ul><li>[!UICONTROL Dados da Web]</li><li>[!UICONTROL Dados do aplicativo móvel]</li><li>[!UICONTROL Dados de POS]</li><li>[!UICONTROL Dados de CRM]</li><li>[!UICONTROL Dados de pesquisa]</li><li>[!UICONTROL Dados da central de atendimento]</li><li>[!UICONTROL Dados de produto]</li><li> [!UICONTROL Dados de contas]</li><li> [!UICONTROL Dados de transação]</li><li>[!UICONTROL Dados de feedback de clientes]</li><li> [!UICONTROL Outro]</li></ul>Este campo é usado para consultar os tipos de fontes de dados que estão sendo usados. |
 | **[!UICONTROL Descrição da fonte de dados]** | Uma descrição da fonte de dados quando você seleciona “Outro” como o tipo de fonte de dados. |
 
@@ -785,10 +787,51 @@ No caso de um conjunto de dados de evento em uma conexão baseada em contas, voc
 | **[!UICONTROL Carimbo de data e hora]** | Esta configuração é automaticamente definida como o campo de carimbo de data e hora padrão a partir de esquemas baseados em eventos na Experience Platform. |
 | **[!UICONTROL Tipo de fonte de dados]** | Selecione um tipo de fonte de dados. Os tipos de fonte de dados incluem: <ul><li>[!UICONTROL Dados da Web]</li><li>[!UICONTROL Dados do aplicativo móvel]</li><li>[!UICONTROL Dados de POS]</li><li>[!UICONTROL Dados de CRM]</li><li>[!UICONTROL Dados de pesquisa]</li><li>[!UICONTROL Dados da central de atendimento]</li><li>[!UICONTROL Dados de produto]</li><li> [!UICONTROL Dados de contas]</li><li> [!UICONTROL Dados de transação]</li><li>[!UICONTROL Dados de feedback de clientes]</li><li> [!UICONTROL Outro]</li></ul>Este campo é usado para consultar os tipos de fontes de dados que estão sendo usados. |
 | **[!UICONTROL Descrição da fonte de dados]** | Uma descrição da fonte de dados quando você seleciona “Outro” como o tipo de fonte de dados. |
+| **[!UICONTROL Habilitar filtragem de linha]** | Select para [habilitar a filtragem de linha](#enable-row-filtering). |
+
+
+##### Habilitar filtragem de linhas
+
+Para determinar quais eventos são assimilados no Customer Journey Analytics, ative a filtragem de linhas. Somente os eventos que correspondem às suas condições são assimilados. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.
+
+* Você pode criar até 10 condições.
+* As alterações nas condições na filtragem de linha se aplicam apenas aos novos dados assimilados após a alteração e não afetam os dados assimilados anteriormente de forma retroativa nem acionam um preenchimento retroativo histórico.
+
+>[!CAUTION]
+>
+>Use a filtragem de linhas com cuidado. As linhas excluídas durante a assimilação não podem ser recuperadas com a remoção do filtro. A recuperação de dados históricos excluídos requer um preenchimento retroativo completo.
+>
+
+Depois de salvar a conexão, a filtragem de linhas que está ativada para qualquer conjunto de dados de evento é aplicada às novas linhas que são assimiladas a partir desse momento. As linhas assimiladas atuais já no Customer Journey Analytics não são atualizadas.
+
+Os dados históricos assimilados existentes não são reprocessados automaticamente. Se as condições de filtragem de linha precisarem ser aplicadas aos dados históricos, um preenchimento retroativo do conjunto de dados será necessário. Por enquanto, os preenchimentos retroativos históricos exigem a assistência da Engenharia do e os clientes não podem iniciar preenchimentos retroativos históricos diretamente.
+
+
+![Habilitar filtragem de linha](./assets/enable-row-filtering.png)
+Para adicionar uma condição:
+
+1. Selecione ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
+1. Forneça detalhes sobre a condição.
+   1. Para selecionar um campo dos dados do evento, use o menu suspenso **[!UICONTROL Campo]**. Todos os campos definidos no esquema associado ao conjunto de dados do evento estão disponíveis para seleção.
+   1. Para selecionar um operador, use o menu suspenso **[!UICONTROL Operador]**. Você pode selecionar entre:
+      * **[!UICONTROL Igual]**. Incluir linhas nas quais o campo selecionado é igual ao valor especificado.
+      * **[!UICONTROL Igual a qualquer um de]**. Incluir linhas nas quais o campo selecionado é igual a qualquer um dos valores especificados.
+      * **[!UICONTROL Não é igual]**. Incluir linhas nas quais o campo selecionado não é igual ao valor especificado.
+      * **[!UICONTROL Não é igual a nenhum de]**. Incluir linhas nas quais o campo selecionado não é igual a nenhum dos valores especificados.
+   1. Insira um ou mais valores. Os valores exatos da string são usados. Use vírgula (`,`) para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição. Uma ![Marca de seleção](/help/assets/icons/Checkmark.svg) verde indica uma entrada válida.
+
+Para excluir uma condição:
+
+* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro da condição.
+
+Para combinar condições:
+
+* Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL <span style="color: white; background-color: #1473e6;">AND</span>]** or **[!UICONTROL <span style="color: white; background-color: #d83790;">OR</span>]**. Select o operador para alternar entre os valores.
 
 #### Conjunto de dados Perfil
 
 As configurações específicas de um conjunto de dados de perfil dependem do tipo de conexão.
+
 
 ##### Conexão baseada em pessoas
 
@@ -868,7 +911,7 @@ As configurações específicas de um conjunto de dados de resumo são:
 
 >[!NOTE]
 >
->Embora seja possível configurar e selecionar, por motivos de desempenho você deve evitar usar um conjunto de dados ad hoc para dados de séries temporais (evento, resumo). Conjuntos de dados relacionais ou genéricos baseados em XDM são muito mais adequados para dados de séries temporal que conjuntos de dados ad hoc.
+>Embora seja possível configurar e selecionar, por motivos de desempenho, evite usar um conjunto de dados ad hoc para dados de série temporal (evento, resumo). Conjuntos de dados relacionais ou genéricos baseados em XDM são muito mais adequados para dados de séries temporal que conjuntos de dados ad hoc.
 
 As configurações específicas de um conjunto de dados ad hoc são:
 
@@ -904,7 +947,7 @@ As configurações específicas de um conjunto de dados relacional são:
 
 #### Configurações e detalhes gerais do conjunto de dados
 
-Cada (tipo de conjunto de dados) tem as seguintes configurações comuns:
+Cada (tipo de) conjunto de dados tem as seguintes configurações comuns:
 
 {{common-dataset-settings}}
 
@@ -959,7 +1002,7 @@ Este mapa ajuda você a entender melhor como definiu sua conexão. E como você 
 
 ## Usar campos numéricos como chaves de pesquisa e valores de pesquisa {#numeric}
 
-Essa funcionalidade de pesquisa é útil se você quiser adicionar um campo numérico, como um custo ou margem, a um campo de chave baseado em string. Ela permite que valores numéricos façam parte de pesquisas, como chaves ou como valores. No esquema de pesquisa, você pode ter valores numéricos vinculados, por exemplo, aos nomes de produtos, COGS, custo de marketing da campanha ou margens. Este é um exemplo de esquema de pesquisa na Adobe Experience Platform:
+Essa funcionalidade de pesquisa é útil se você quiser adicionar um campo numérico, como um custo ou margem, a um campo de chave baseado em string. Ela permite que valores numéricos façam parte de pesquisas, como chaves ou como valores. No esquema de pesquisa, você pode ter valores numéricos vinculados aos nomes de produtos, COGS, custos de marketing ou margens. Este é um exemplo de esquema de pesquisa na Adobe Experience Platform:
 
 ![Esquema de pesquisa](assets/schema.png)
 
@@ -1003,7 +1046,7 @@ Esse cálculo é feito para cada conjunto de dados na conexão.
 
 1. Acesse os [Serviço de consultas da Adobe Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/home) e crie uma consulta.
 
-   A consulta seria semelhante a:
+   A consulta tem esta aparência:
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;
