@@ -47,7 +47,7 @@ ht-degree: 89%
 >[!CONTEXTUALHELP]
 >id="workspace_mediaplaybacktimespent_panel"
 >title="Tempo gasto com a reprodução da mídia"
->abstract="Analise o consumo de vídeo ao longo do tempo, selecione várias granularidades e, opcionalmente, divida e compare usando segmentos, dimensões, itens de dimensão ou intervalos de datas."
+>abstract="Analise o consumo de vídeo ao longo do tempo, selecione várias granularidades e, opcionalmente, detalhe e compare usando segmentos, dimensões, itens de dimensão ou intervalos de datas."
 
 <!-- markdownlint-enable MD034 -->
 

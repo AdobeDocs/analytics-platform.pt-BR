@@ -56,27 +56,27 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
 >[!TAB Power BI Desktop]
 
 1. Para garantir que o intervalo de datas se aplique a todas as visualizações, arraste e solte **[!UICONTROL daterangeday]** do painel **[!UICONTROL Dados]** em **[!UICONTROL Filtros nesta página]**.
-   1. Selecione o **[!UICONTROL daterangeday é (Todos)]** de **[!UICONTROL Filtros nesta página]**.
-   1. Selecione **[!UICONTROL Data relativa]** como o **[!UICONTROL Tipo de filtro]**.
+   1. Select o **[!UICONTROL daterangeday é (Todos)]** de **[!UICONTROL Filtros nesta página]**.
+   1. Select **[!UICONTROL Data relativa]** como o **[!UICONTROL Tipo de filtro]**.
    1. Defina o filtro como **[!UICONTROL Mostrar itens quando o valor]** **[!UICONTROL estiver nos últimos]** `1` **[!UICONTROL anos]**.
-   1. Selecione **[!UICONTROL Aplicar filtro]**.
+   1. Select **[!UICONTROL Aplicar filtro]**.
 
 1. No painel **[!UICONTROL Dados]**:
-   1. Selecione **[!UICONTROL datarangeday]**.
-   1. Selecione **[!UICONTROL product_category]**.
-   1. Selecione **[!UICONTROL product_name]**.
-   1. Selecionar **[!UICONTROL soma_receita_compra]**
-   1. Selecionar **[!UICONTROL soma de compras]**
+   1. Select **[!UICONTROL datarangeday]**.
+   1. **[!UICONTROL product_category]** do Select.
+   1. Select **[!UICONTROL product_name]**.
+   1. Select **[!UICONTROL soma_da_receita]**
+   1. **[!UICONTROL somar compras]** do Select
 
 1. Para modificar o gráfico de barras vertical para uma Tabela, verifique se a tabela está selecionada e selecione **[!UICONTROL Matriz]** no painel **[!UICONTROL Visualizações]**.
    * Arraste **[!UICONTROL product_name]** de **[!UICONTROL Colunas]** e solte o campo sob **[!UICONTROL product_categor]**&#x200B;y em **[!UICONTROL Linhas]** no painel **[!UICONTROL Visualização]**.
 
 1. Para limitar o número de produtos exibidos na tabela, selecione **[!UICONTROL product_name is (All)]** no painel **[!UICONTROL Filtros]**.
 
-   1. Selecione **[!UICONTROL Filtragem avançada]**.
-   1. Selecione **[!UICONTROL Tipo de filtro]** **[!UICONTROL N principais]** **[!UICONTROL Mostrar itens]** **[!UICONTROL Principais]** `15` **[!UICONTROL Por Valor]**.
+   1. **[!UICONTROL Filtragem avançada]** do Select.
+   1. Select **[!UICONTROL Tipo de filtro]** **[!UICONTROL N principais]** **[!UICONTROL Mostrar itens]** **[!UICONTROL Principais]** `15` **[!UICONTROL Por Valor]**.
    1. Arraste **[!UICONTROL compras]** do painel **[!UICONTROL Dados]** até **[!UICONTROL Adicionar campos de dados aqui]**.
-   1. Selecione **[!UICONTROL Aplicar filtro]**.
+   1. Select **[!UICONTROL Aplicar filtro]**.
 
 1. Para melhorar a legibilidade, selecione **[!UICONTROL Exibir]** no menu superior e selecione **[!UICONTROL Exibição de página]** > **[!UICONTROL Tamanho real]** e redimensione a visualização de tabela.
 
@@ -84,12 +84,12 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
 
    ![Tabela de matriz classificada de várias dimensões do Power BI Desktop](../assets/uc6-powerbi-data.png)
 
-1. Selecione **[!UICONTROL Página Inicial]** no menu superior e selecione **[!UICONTROL Novo visual]**. Um novo visual é adicionado ao relatório.
+1. Select **[!UICONTROL Início]** no menu superior e selecione **[!UICONTROL Novo visual]**. Um novo visual é adicionado ao relatório.
 
 1. No painel **[!UICONTROL Dados]**:
-   1. Selecione **[!UICONTROL product_category]**.
-   1. Selecione **[!UICONTROL product_name]**.
-   1. Selecione **[!UICONTROL purchase_revenue]**.
+   1. **[!UICONTROL product_category]** do Select.
+   1. Select **[!UICONTROL product_name]**.
+   1. Select **[!UICONTROL purchase_revenue]**.
 
 1. Para modificar o visual, selecione o gráfico de barras e selecione **[!UICONTROL Treemap]** no painel **[!UICONTROL Visualizações]**.
 1. Verifique se a **[!UICONTROL product_category]** está listada abaixo da **[!UICONTROL Category]** e se o **[!UICONTROL product_name]** está listado abaixo dos **[!UICONTROL Details]** no painel **[!UICONTROL Visualizações]**.
@@ -98,12 +98,12 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
 
    ![Mapa de árvore classificado de várias dimensões do Power BI Desktop](../assets/uc6-powerbi-treemap.png)
 
-1. Selecione **[!UICONTROL Página Inicial]** no menu superior e selecione **[!UICONTROL Novo visual]**. Um novo visual é adicionado ao relatório.
+1. Select **[!UICONTROL Início]** no menu superior e selecione **[!UICONTROL Novo visual]**. Um novo visual é adicionado ao relatório.
 
 1. No painel **[!UICONTROL Dados]**:
-   1. Selecione **[!UICONTROL product_category]**.
-   1. Selecione **[!UICONTROL purchase_revenue]**.
-   1. Selecione **[!UICONTROL comprar]**.
+   1. **[!UICONTROL product_category]** do Select.
+   1. Select **[!UICONTROL purchase_revenue]**.
+   1. Select **[!UICONTROL compra]**.
 
 1. No painel **[!UICONTROL Visualizações]**:
    1. Para modificar a visualização, selecione **[!UICONTROL Gráfico de linhas e colunas empilhadas]**.
@@ -118,10 +118,10 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
 
 >[!TAB Tableau Desktop]
 
-1. Selecione a guia **[!UICONTROL Folha 1]** na parte inferior para alternar da **[!UICONTROL Fonte de dados]**. Na exibição **[!UICONTROL Folha 1]**:
+1. Use o Select na guia **[!UICONTROL Folha 1]** na parte inferior para alternar da **[!UICONTROL Fonte de dados]**. Na exibição **[!UICONTROL Folha 1]**:
    1. Arraste a entrada **[!UICONTROL Daterange]** da lista **[!UICONTROL Tabelas]** no painel **[!UICONTROL Dados]** e solte a entrada na prateleira **[!UICONTROL Filtros]**.
    1. Na caixa de diálogo **[!UICONTROL Campo de Filtros \[Intervalo de datas\]]**, selecione **[!UICONTROL Intervalo de datas]** e selecione **[!UICONTROL Próximo >]**.
-   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Selecione **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
+   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Select **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
 
       A área de trabalho do Tableau deve ser parecida com a exibida abaixo.
 
@@ -130,53 +130,53 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
    1. Arraste **[!UICONTROL Categoria do Produto]** e solte ao lado de **[!UICONTROL Colunas]**.
    1. Arraste **[!UICONTROL Receita de Compra]** e solte ao lado de **[!UICONTROL Linhas]**. O valor muda para **[!UICONTROL SUM(Purchase Revenue)]**.
    1. Arraste Compras e solte ao lado de **[!UICONTROL Linhas]**. O valor muda para **[!UICONTROL SUM(Purchases)]**.
-   1. Selecione **[!UICONTROL SUM(Purchases)]** e, no menu suspenso, selecione **[!UICONTROL Eixo duplo]**.
-   1. Selecione **[!UICONTROL SUM(Purchases)]** em **[!UICONTROL Marks]** e selecione **[!UICONTROL Line]** no menu suspenso.
-   1. Selecione **[!UICONTROL SOMA(Receita da Compra)]** em **[!UICONTROL Marcas]** e selecione **[!UICONTROL Barra]** no menu suspenso.
-   1. Selecione **[!UICONTROL Exibição Inteira]** no menu **[!UICONTROL Ajustar]**.
-   1. Selecione o título **[!UICONTROL Receita de compra]** no gráfico e verifique se a receita de compra está em ordem crescente.
+   1. Select **[!UICONTROL SUM(Purchases)]** e, no menu suspenso, selecione **[!UICONTROL Eixo duplo]**.
+   1. Select **[!UICONTROL SUM(Purchases)]** em **[!UICONTROL Marks]** e selecione **[!UICONTROL Line]** no menu suspenso.
+   1. Select **[!UICONTROL SUM(Purchase Revenue)]** em **[!UICONTROL Marks]** e selecione **[!UICONTROL Bar]** no menu suspenso.
+   1. Select **[!UICONTROL Exibição Inteira]** do menu **[!UICONTROL Ajustar]**.
+   1. Select o título **[!UICONTROL Receita de compra]** no gráfico e verifique se a receita de compra está em ordem crescente.
 
       A área de trabalho do Tableau deve ser parecida com a exibida abaixo.
 
       ![Categoria Classificada de Várias Dimensões do Tableau Desktop](../assets/uc6-tableau-category.png)
 
 1. Renomeie a **[!UICONTROL Planilha 1]** atual para `Category`.
-1. Selecione **[!UICONTROL Nova Planilha]** para criar uma nova planilha e renomeá-la para `Data`.
+1. **[!UICONTROL Nova Planilha]** do Select para criar uma nova planilha e renomeá-la como `Data`.
 
    1. Arraste a entrada **[!UICONTROL Daterange]** da lista **[!UICONTROL Tabelas]** no painel **[!UICONTROL Dados]** e solte a entrada na prateleira **[!UICONTROL Filtros]**.
    1. Na caixa de diálogo **[!UICONTROL Campo de Filtros \[Intervalo de datas\]]**, selecione **[!UICONTROL Intervalo de datas]** e selecione **[!UICONTROL Próximo >]**.
-   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Selecione **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
+   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Select **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
    1. Arraste **[!UICONTROL Receita de Compra]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Colunas]**. O valor muda para **[!UICONTROL SUM(Purchase Revenue)]**.
    1. Arraste **[!UICONTROL Compra]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Colunas]**, ao lado de **[!UICONTROL Receita de Compra]**. O valor muda para **[!UICONTROL SUM(Purchases)]**.
    1. Arraste **[!UICONTROL Categoria do Produto]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Linhas]**.
    1. Arraste **[!UICONTROL Nome do Produto]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Linhas]**, ao lado de **[!UICONTROL Categoria do Produto]**.
    1. Para alterar as duas barras horizontais para uma tabela, selecione **[!UICONTROL Tabela de Texto]** de **[!UICONTROL Mostre-me]**.
    1. Para limitar o número de produtos, selecione **[!UICONTROL Compras]** em **[!UICONTROL Valores de Medida]**. No menu suspenso, selecione **[!UICONTROL Filtro]**.
-   1. Na caixa de diálogo **[!UICONTROL Filtrar \[Compras\]]**, selecione **[!UICONTROL Pelo menos]** e digite `7000`. Selecione **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
-   1. Selecione **[!UICONTROL Ajustar largura]** de **[!UICONTROL no menu suspenso]** Ajustar.
+   1. Na caixa de diálogo **[!UICONTROL Filtrar \[Compras\]]**, selecione **[!UICONTROL Pelo menos]** e digite `7000`. Select **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
+   1. Select **[!UICONTROL Ajustar largura]** de **[!UICONTROL o menu suspenso]** Ajustar.
 
       A área de trabalho do Tableau deve ser parecida com a exibida abaixo.
 
       ![Vários dados classificados do Tableau Desktop Dimension](../assets/uc6-tableau-data.png)
 
-1. Selecione **[!UICONTROL Nova planilha]** para criar uma nova planilha e renomeá-la como **[!UICONTROL Treemap]**.
+1. Select **[!UICONTROL Nova planilha]** para criar uma nova planilha e renomeá-la como **[!UICONTROL Treemap]**.
    1. Arraste a entrada **[!UICONTROL Daterange]** da lista **[!UICONTROL Tabelas]** no painel **[!UICONTROL Dados]** e solte a entrada na prateleira **[!UICONTROL Filtros]**.
    1. Na caixa de diálogo **[!UICONTROL Campo de Filtros \[Intervalo de datas\]]**, selecione **[!UICONTROL Intervalo de datas]** e selecione **[!UICONTROL Próximo >]**.
-   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Selecione **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
+   1. Na caixa de diálogo **[!UICONTROL Filtro \[Intervalo de datas\]]**, selecione **[!UICONTROL Datas relativas]**, selecione **[!UICONTROL Anos]** e especifique **[!UICONTROL Ano anterior]**. Select **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
    1. Arraste **[!UICONTROL Receita de Compra]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Linhas]**. O valor é alterado para **[!UICONTROL SUM(Purchase Revenue)]**.
    1. Arraste **[!UICONTROL Purchase]** do painel **[!UICONTROL Data]** para **[!UICONTROL Rows]**, ao lado de **[!UICONTROL Purchase Revenue]**. O valor muda para **[!UICONTROL SUM(Purchases)]**.
    1. Arraste **[!UICONTROL Categoria do Produto]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Colunas]**.
    1. Arraste **[!UICONTROL Nome do Produto]** do painel **[!UICONTROL Dados]** para **[!UICONTROL Colunas]**.
    1. Para alterar os dois gráficos de barras verticais para um mapa de árvore, selecione **[!UICONTROL Mapa de árvore]** em **[!UICONTROL Mostrar-me]**.
    1. Para limitar o número de produtos, selecione **[!UICONTROL Compras]** em **[!UICONTROL Valores de Medida]**. No menu suspenso, selecione **[!UICONTROL Filtro]**.
-   1. Na caixa de diálogo **[!UICONTROL Filtrar \[Compras\]]**, selecione **[!UICONTROL Pelo menos]** e digite `7000`. Selecione **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
-   1. Selecione **[!UICONTROL Ajustar largura]** no menu suspenso **[!UICONTROL Ajustar]**.
+   1. Na caixa de diálogo **[!UICONTROL Filtrar \[Compras\]]**, selecione **[!UICONTROL Pelo menos]** e digite `7000`. Select **[!UICONTROL Aplicar]** e **[!UICONTROL OK]**.
+   1. Select **[!UICONTROL Ajustar largura]** do menu suspenso **[!UICONTROL Ajustar]**.
 
       A área de trabalho do Tableau deve ser parecida com a exibida abaixo.
 
       ![Vários dados classificados do Tableau Desktop Dimension](../assets/uc6-tableau-treemap.png)
 
-1. Selecione o botão de guia **[!UICONTROL Novo Painel]** (na parte inferior) para criar um novo modo de exibição **[!UICONTROL Painel]**. No modo de exibição **[!UICONTROL Painel 1]**:
+1. Botão da guia **[!UICONTROL Novo Painel]** do Select (na parte inferior) para criar um novo modo de exibição **[!UICONTROL Painel]**. No modo de exibição **[!UICONTROL Painel 1]**:
    1. Arraste e solte a folha **[!UICONTROL Categoria]** da prateleira **[!UICONTROL Folhas]** na exibição **[!UICONTROL Painel 1]** onde se lê *Folhas de soltar aqui*.
    1. Arraste e solte a folha **[!UICONTROL Mapa de árvore]** da prateleira **[!UICONTROL Folhas]** abaixo da folha **[!UICONTROL Categoria]** na exibição **[!UICONTROL Painel 1]**.
    1. Arraste e solte a planilha **[!UICONTROL Dados]** da prateleira **[!UICONTROL Folhas]** abaixo da planilha **[!UICONTROL Mapa de árvore]** na exibição **[!UICONTROL Painel 1]**.
@@ -190,46 +190,46 @@ Um exemplo de painel **[!UICONTROL Vários Dimension Classificados]** para o cas
 >[!TAB Pesquisador]
 
 1. Na interface **[!UICONTROL Explorar]** do Looker, verifique se você possui uma configuração limpa. Caso contrário, selecione ![Configuração](/help/assets/icons/Setting.svg) **[!UICONTROL Remover campos e filtros]**.
-1. Selecione **[!UICONTROL + Filtro]** abaixo de **[!UICONTROL Filtros]**.
+1. Select **[!UICONTROL + Filtro]** abaixo de **[!UICONTROL Filtros]**.
 1. Na caixa de diálogo **[!UICONTROL Adicionar Filtro]**:
-   1. Selecionar **[!UICONTROL ‣ Visualização De Dados Cc]**
+   1. Select **[!UICONTROL ‣ Visualização De Dados Cc]**
    1. Na lista de campos, selecione **[!UICONTROL ‣ Data do Intervalo de Datas]** e **[!UICONTROL Data do Intervalo de Datas]**.
       ![Filtro de pesquisa](../assets/uc2-looker-filter.png)
 1. Especifique o filtro **[!UICONTROL Data do Intervalo de Datas da Visualização de Dados Cc]**, pois **[!UICONTROL está no intervalo]** **[!UICONTROL 2023/01/01]** **[!UICONTROL até (antes)]** **[!UICONTROL 2024/01/01]**.
 1. Na seção **[!UICONTROL ‣ Cc Data View]** no painel esquerdo:
-   1. Selecione a **[!UICONTROL Categoria do produto]**.
-   1. Selecione **[!UICONTROL Nome do Produto]**.
+   1. **[!UICONTROL Categoria do Produto]** do Select.
+   1. Select **[!UICONTROL Nome do Produto]**.
 1. Na seção **[!UICONTROL ‣ Campos Personalizados]** no painel esquerdo:
-   1. Selecione **[!UICONTROL Medida Personalizada]** no menu suspenso **[!UICONTROL + Adicionar]**.
+   1. **[!UICONTROL Medida Personalizada]** do Select do menu suspenso **[!UICONTROL + Adicionar]**.
    1. No diálogo **[!UICONTROL Criar medida personalizada]**:
-      1. Selecione **[!UICONTROL Receita de compra]** no menu suspenso **[!UICONTROL Campo a medir]**.
-      1. Selecione **[!UICONTROL Soma]** no menu suspenso **[!UICONTROL Tipo de medida]**.
+      1. A **[!UICONTROL Receita de Compra]** do Select a partir do menu suspenso **[!UICONTROL Campo a medir]**.
+      1. Select **[!UICONTROL Sum]** do menu suspenso **[!UICONTROL Tipo de medida]**.
       1. Insira um nome de campo personalizado para **[!UICONTROL Nome]**. Por exemplo: `Sum of Purchase Revenue`.
-      1. Selecione a guia **[!UICONTROL Detalhes do campo]**.
-      1. Selecione **[!UICONTROL Decimais]** no menu suspenso **[!UICONTROL Formatar]** e verifique se `0` está inserido em **[!UICONTROL Decimais]**.
+      1. Select na guia **[!UICONTROL Detalhes do campo]**.
+      1. Select **[!UICONTROL Decimals]** do menu suspenso **[!UICONTROL Formatar]** e verifique se `0` está inserido em **[!UICONTROL Decimals]**.
          ![Campo de métrica personalizado do pesquisador](../assets/uc5-looker-customfield.png)
       1. Selecione **[!UICONTROL Salvar]**.
-   1. Selecione **[!UICONTROL Medida Personalizada]** mais uma vez no menu suspenso **[!UICONTROL + Adicionar]**. Na caixa de diálogo **[!UICONTROL Criar medida personalizada]**:
-      1. Selecione **[!UICONTROL Compras]** no menu suspenso **[!UICONTROL Campo a medir]**.
-      1. Selecione **[!UICONTROL Soma]** no menu suspenso **[!UICONTROL Tipo de medida]**.
+   1. **[!UICONTROL Medida Personalizada]** do Select mais uma vez no menu suspenso **[!UICONTROL + Adicionar]**. Na caixa de diálogo **[!UICONTROL Criar medida personalizada]**:
+      1. **[!UICONTROL Compras]** do Select do menu suspenso **[!UICONTROL Campo a medir]**.
+      1. Select **[!UICONTROL Sum]** do menu suspenso **[!UICONTROL Tipo de medida]**.
       1. Insira um nome de campo personalizado para **[!UICONTROL Nome]**. Por exemplo: `Sum of Purchases`.
-      1. Selecione a guia **[!UICONTROL Detalhes do campo]**.
-      1. Selecione **[!UICONTROL Decimais]** no menu suspenso **[!UICONTROL Formatar]** e verifique se `0` está inserido em **[!UICONTROL Decimais]**.
+      1. Select na guia **[!UICONTROL Detalhes do campo]**.
+      1. Select **[!UICONTROL Decimals]** do menu suspenso **[!UICONTROL Formatar]** e verifique se `0` está inserido em **[!UICONTROL Decimals]**.
       1. Selecione **[!UICONTROL Salvar]**.
    1. Ambos os campos são adicionados automaticamente à visualização de dados.
-1. Na seção **[!UICONTROL Filtros]**, selecione **[!UICONTROL + Filtro]**. Na caixa de diálogo **[!UICONTROL Adicionar Filtro]**. Selecione **[!UICONTROL ‣ Campos Personalizados]** e depois **[!UICONTROL Receita de Compra]**.
-1. Selecione **[!UICONTROL é >]** e digite `800000` para limitar os resultados.
-1. Selecione **[!UICONTROL Executar]**.
-1. Selecione **[!UICONTROL ‣ Visualização]** para exibir a visualização de linha.
-1. Selecione **[!UICONTROL Editar]** em **[!UICONTROL Visualização]** para atualizar a visualização. Na caixa de diálogo pop-up:
-   1. Selecione a guia **[!UICONTROL Plot]**.
+1. Na seção **[!UICONTROL Filtros]**, selecione **[!UICONTROL + Filtro]**. Na caixa de diálogo **[!UICONTROL Adicionar Filtro]**. Select **[!UICONTROL ‣ Campos Personalizados]**, depois **[!UICONTROL Receita de Compra]**.
+1. Select **[!UICONTROL é >]** e digite `800000` para limitar os resultados.
+1. Select **[!UICONTROL Executar]**.
+1. Select **[!UICONTROL ‣ Visualização]** para exibir a visualização de linha.
+1. Select **[!UICONTROL Edit]** em **[!UICONTROL Visualization]** para atualizar a visualização. Na caixa de diálogo pop-up:
+   1. Select na guia **[!UICONTROL Plot]**.
    1. Role para baixo e selecione **[!UICONTROL Editar configuração do gráfico]**.
    1. Modifique o JSON na **[!UICONTROL Configuração do Gráfico (Substituir)]** como na captura de tela abaixo e selecione **[!UICONTROL Visualizar]**.
 
       ![Configuração de visualização do pesquisador](../assets/uc6-looker-visualization.png)
 
    1. Selecione **[!UICONTROL Aplicar]**.
-   1. Selecione ![CrossSize75](/help/assets/icons/CrossSize75.svg) ao lado de **[!UICONTROL Edit]** para ocultar a caixa de diálogo pop-up
+   1. Select ![CrossSize75](/help/assets/icons/CrossSize75.svg) ao lado de **[!UICONTROL Edit]** para ocultar a caixa de diálogo pop-up
 
 Você deve ver uma visualização e tabela semelhantes, como mostrado abaixo.
 
