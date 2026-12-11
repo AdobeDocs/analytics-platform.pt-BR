@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # Criar ou editar uma conexão {#create-or-edit-a-connection}
 
@@ -194,18 +195,18 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-A experiência de criação e edição de conexão reúne todos os conjuntos de dados e configurações de conexão no centro da tela com um fluxo de trabalho auxiliar. Ele fornece uma experiência detalhada de seleção, configuração e revisão de conjunto de dados. Também permite especificar informações críticas, como [tipo de conjunto de dados](#dataset-types), tamanho, esquema, ID do conjunto de dados, status do lote, status de preenchimento, identidades e muito mais, a fim de reduzir o risco de configuração incorreta da conexão. Esta é uma visão geral dos recursos:
+A experiência de criação e edição de conexão reúne todos os conjuntos de dados e configurações de conexão no centro da tela com um fluxo de trabalho auxiliar. O fluxo de trabalho fornece seleção, configuração e experiência de revisão detalhadas do conjunto de dados. O fluxo de trabalho permite especificar informações críticas como [tipo de conjunto de dados](#dataset-types), tamanho, esquema, ID, status e identidades para reduzir erros de configuração. Esta é uma visão geral dos recursos:
 
 * Você pode habilitar uma janela de retenção de dados sem interrupção ao criar a conexão.
 * Você pode adicionar e remover conjuntos de dados de uma conexão. (A remoção de um conjunto de dados o remove da conexão e afeta qualquer visualização de dados associada e projetos subjacentes do Analysis Workspace.)
 * Você pode habilitar e solicitar dados de preenchimento retroativo por conjunto de dados.
-* É possível editar conjuntos de dados, por exemplo, para solicitar outro preenchimento retroativo.
+* Para solicitar outro preenchimento retroativo, é possível editar conjuntos de dados.
 * É possível importar dados existentes por conjunto de dados.
 
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Conectar-se a fontes de dados](https://experienceleague.adobe.com/pt-br/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} para ver um vídeo de demonstração.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Conectar-se a fontes de dados](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"} para ver um vídeo de demonstração.
 
 >[!ENDSHADEBOX]
 
@@ -273,8 +274,8 @@ Na tela **[!UICONTROL Conexões]** > **[!UICONTROL *Nome da conexão *]**:
    | **[!UICONTROL ID de pessoa]** | A ID de pessoa usada para oferecer suporte a relatórios baseados em pessoas para o conjunto de dados. |
    | **[!UICONTROL Chave]** | A chave usada para um conjunto de dados de pesquisa. |
    | **[!UICONTROL Chave correspondente]** | A chave correspondente usada para um conjunto de dados de pesquisa. |
-   | **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
-   | **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo esteja configurado. |
+   | **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
+   | **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo esteja configurado. |
 
    Você pode pesquisar um conjunto de dados específico usando o campo ![Pesquisa](/help/assets/icons/Search.svg).
 
@@ -319,8 +320,8 @@ Na tela **[!UICONTROL Conexões]** > **[!UICONTROL *Nome da conexão *]**:
    | **[!UICONTROL ID de pessoa]** | A ID de pessoa usada para oferecer suporte a relatórios baseados em pessoas para o conjunto de dados. |
    | **[!UICONTROL Chave]** | A chave usada para um conjunto de dados de pesquisa. |
    | **[!UICONTROL Chave correspondente]** | A chave correspondente usada para um conjunto de dados de pesquisa. |
-   | **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
-   | **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo esteja configurado. |
+   | **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
+   | **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo esteja configurado. |
 
    Você pode pesquisar um conjunto de dados específico usando o campo ![Pesquisa](/help/assets/icons/Search.svg).
 
@@ -330,7 +331,7 @@ Você [adiciona um ou mais conjuntos de dados](#add-datasets) ou [edita conjunto
 
 >[!NOTE]
 >
->Valores anteriores ao ano 1900 nos campos de “Data” e “Data e hora” em uma linha em qualquer tipo de conjunto de dados são substituídos pelo valor `null` antes que a linha seja assimilada.<br/>As linhas de um conjunto de dados evento ou resumo com um valor de carimbo de data e hora anterior ao ano 1900 são removidas da assimilação.
+>Valores anteriores a 1900 para os campos Data e Data e hora são substituídos por `null` antes da assimilação.<br/>As linhas em um evento ou conjunto de dados de resumo com carimbo de data/hora anterior a 1900 são descartadas.
 
 
 {{relational-model-based}}
@@ -344,7 +345,7 @@ Você [adiciona um ou mais conjuntos de dados](#add-datasets) ou [edita conjunto
 >[!CONTEXTUALHELP]
 >id="cja_connection_optionalcontainers"
 >title="Contêineres opcionais"
->abstract="Selecione contêineres adicionais.<br/><br/>**[!UICONTROL Conta global &#x200B;]**: habilita a configuração de contas globais em uma conexão.<br/>**[!UICONTROL Oportunidade]**: habilita a configuração de oportunidades em uma conexão.<br/>**[!UICONTROL Grupo de compras &#x200B;]**: habilita a configuração de grupos de compras em uma conexão."
+>abstract="Selecione contêineres adicionais.<br/><br/>**[!UICONTROL Conta global ]**: habilita a configuração de contas globais em uma conexão.<br/>**[!UICONTROL Oportunidade]**: habilita a configuração de oportunidades em uma conexão.<br/>**[!UICONTROL Grupo de compras ]**: habilita a configuração de grupos de compras em uma conexão."
 
 >[!CONTEXTUALHELP]
 >id="cja_connection_accountid"
@@ -409,7 +410,7 @@ Você [adiciona um ou mais conjuntos de dados](#add-datasets) ou [edita conjunto
 >[!CONTEXTUALHELP]
 >id="connection_optionalcontainers"
 >title="Contêineres opcionais"
->abstract="Selecione contêineres adicionais.<br/><br/>**[!UICONTROL Conta global &#x200B;]**: habilita a configuração de contas globais em uma conexão.<br/>**[!UICONTROL Oportunidade]**: habilita a configuração de oportunidades em uma conexão.<br/>**[!UICONTROL Grupo de compras &#x200B;]**: habilita a configuração de grupos de compras em uma conexão."
+>abstract="Selecione contêineres adicionais.<br/><br/>**[!UICONTROL Conta global ]**: habilita a configuração de contas globais em uma conexão.<br/>**[!UICONTROL Oportunidade]**: habilita a configuração de oportunidades em uma conexão.<br/>**[!UICONTROL Grupo de compras ]**: habilita a configuração de grupos de compras em uma conexão."
 
 >[!CONTEXTUALHELP]
 >id="connection_personid"
@@ -459,7 +460,7 @@ Você [adiciona um ou mais conjuntos de dados](#add-datasets) ou [edita conjunto
 >[!CONTEXTUALHELP]
 >id="connection_matchingkeytype"
 >title="Tipo de chave correspondente"
->abstract="Selecione como associar: com base em uma correspondência por campo ou por container.<br/><br/>**[!UICONTROL Correspondência por campo &#x200B;]**: selecione um campo para associar com um dos conjuntos de dados de eventos. Se esta lista estiver vazia, você provavelmente não adicionou nem configurou um conjunto de dados de evento.<br/>**[!UICONTROL Corresponder por container]**: selecione um container a ser associado a um dos conjuntos de dados de evento."
+>abstract="Selecione como associar: com base em uma correspondência por campo ou por container.<br/><br/>**[!UICONTROL Correspondência por campo ]**: selecione um campo para associar com um dos conjuntos de dados de eventos. Se esta lista estiver vazia, você provavelmente não adicionou nem configurou um conjunto de dados de evento.<br/>**[!UICONTROL Corresponder por container]**: selecione um container a ser associado a um dos conjuntos de dados de evento."
 
 >[!CONTEXTUALHELP]
 >id="connection_importnewdata"
@@ -532,7 +533,7 @@ Há diferentes tipos de conjunto de dados: dados de [!UICONTROL Evento], dados d
 |---|---|---|---|---|
 | **[!UICONTROL Evento]** | Dados que representam eventos no tempo. Por exemplo, visitas à web, interações, transações, dados de POS, dados de pesquisa, dados de impressão publicitária e assim por diante. Esses dados podem ser dados típicos de fluxo de cliques, com uma ID de cliente ou uma ID de cookie e um registro de data e hora. Com os dados do evento, você tem flexibilidade para saber qual ID é usada como a ID de pessoa. | Definido como o campo de carimbo de data e hora padrão em esquemas baseados em eventos na [!UICONTROL Experience Platform]. | Qualquer esquema integrado ou personalizado baseado em uma classe XDM com o comportamento *Série temporal*. Os exemplos incluem *Evento de experiência XDM* e *Evento de decisão XDM*. | Você pode escolher a ID de pessoa ou a ID de conta da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} que deseja incluir. Cada esquema de conjunto de dados definido na Experience Platform pode ter seu próprio conjunto de uma ou mais identidades definidas e associadas a um namespace de identidade. Qualquer uma dessas identidades pode ser usada como ID de pessoa ou ID de conta da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. Os exemplos incluem ID de cookie, ID compilada, ID de usuário, código de rastreamento, ID de conta da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} etc. |
 | **[!UICONTROL Pesquisa]** | Você pode adicionar conjuntos de dados como pesquisas de campos em todos os tipos de conjuntos de dados: conjuntos de dados de perfil, pesquisa e evento (este último sempre foi compatível). Esse recurso adicional expande a capacidade de o Customer Journey Analytics aceitar modelos de dados complexos, incluindo B2B. Esses dados são usados para procurar valores ou chaves encontrados nos dados de evento, perfil ou pesquisa. Você pode adicionar até três níveis de pesquisa. Por exemplo, você pode fazer o upload de dados de pesquisa que mapeiam IDs numéricas nos dados do evento para nomes de produtos. Consulte o [Exemplo de B2B](/help/use-cases/b2b/example.md). <br/><br/>**Nota**: <ul><li>[Campos Derivados](/help/data-views/derived-fields/derived-fields.md) não podem ser usados como chaves correspondentes para pesquisas em Conexões.</li><li>Pesquisas grandes não são suportadas para [Chaves gerenciadas pelo cliente](/help/privacy/cmk.md) e [Conjuntos de dados ad hoc](#ad-hoc-dataset).</li></ul> | N/A | Qualquer esquema integrado ou personalizado baseado em uma classe XDM com o comportamento *Registro*, exceto a classe *Perfil individual XDM*. | N/A |
-| **[!UICONTROL Perfil]** | Dados que são aplicados à sua conta, pessoas, usuários ou clientes nos dados do [!UICONTROL evento]. Por exemplo, permite carregar dados do CRM sobre seus clientes. | N/A | Qualquer esquema integrado ou personalizado baseado na classe *Perfil individual XDM*. | É possível escolher qual ID de pessoa ou de conta da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} você deseja incluir. Cada conjunto de dados (exceto conjuntos de dados de resumo) definido em [!DNL Experience Platform] tem seu próprio conjunto de uma ou mais IDs de pessoa ou de conta [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} definido. Por exemplo, ID de cookie, ID compilada, ID de usuário, código de rastreamento, ID de conta etc.<br>![ID de pessoa &#x200B;](assets/person-id.png)**Observação**: se você criar uma conexão que inclui conjuntos de dados com IDs diferentes, o relatório refletirá isso. Para mesclar conjuntos de dados, é necessário usar a mesma ID de pessoa ou ID de conta [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
+| **[!UICONTROL Perfil]** | Dados que são aplicados à sua conta, pessoas, usuários ou clientes nos dados do [!UICONTROL evento]. Por exemplo, permite carregar dados do CRM sobre seus clientes. | N/A | Qualquer esquema integrado ou personalizado baseado na classe *Perfil individual XDM*. | É possível escolher qual ID de pessoa ou de conta da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} você deseja incluir. Cada conjunto de dados (exceto conjuntos de dados de resumo) definido em [!DNL Experience Platform] tem seu próprio conjunto de uma ou mais IDs de pessoa ou de conta [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} definido. Por exemplo, ID de cookie, ID compilada, ID de usuário, código de rastreamento, ID de conta etc.<br>![ID de pessoa ](assets/person-id.png)**Observação**: se você criar uma conexão que inclui conjuntos de dados com IDs diferentes, o relatório refletirá isso. Para mesclar conjuntos de dados, é necessário usar a mesma ID de pessoa ou ID de conta [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}. |
 | **Resumo** | Dados de série temporal que não estão associados a uma ID de pessoa individual. Os dados de resumo representam dados agregados em um nível diferente de agregação, por exemplo, campanhas. Você pode usar esses dados no Customer Journey Analytics para oferecer suporte a vários casos de uso. Veja [Dados resumidos](/help/data-views/summary-data.md) para obter mais informações. | Automaticamente definido como o campo de carimbo de data e hora padrão de esquemas de métricas de resumo baseados em eventos na Experience Platform. Somente a granularidade por hora ou por dia é aceita. | Qualquer esquema integrado ou personalizado baseado na classe *Métrica de resumo do XDM*. | N/A |
 
 Alternativamente, os tipos de conjunto de dados listados acima podem ser baseados em um esquema ad hoc ou relacional, em vez de em um esquema genérico baseado em XDM.
@@ -689,7 +690,7 @@ Para editar um conjunto de dados que já foi configurado para uma conexão, na i
      1. Select **[!UICONTROL Aplicar]** para aplicar a seleção ou **[!UICONTROL Cancelar]** para cancelar a seleção.
    * Para exibir os dados de colunas que contêm dados de matriz ou objeto, selecione **[!UICONTROL Valores]**.
 
-   O painel **[!UICONTROL Informações do conjunto de dados]** mostra detalhes sobre o conjunto de dados. Select o valor de **[!UICONTROL Schema]** ou **[!UICONTROL Conjunto de Dados]** para abrir a interface relevante no Experience Platform em uma nova guia do navegador.
+   O painel **[!UICONTROL Informações do conjunto de dados]** mostra detalhes sobre o conjunto de dados. Select o valor **[!UICONTROL Schema]** ou **[!UICONTROL Dataset]** para abrir a interface no Experience Platform em uma nova guia.
 
    * Para remover um conjunto de dados da conexão, selecione ![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**.
    * Para voltar atrás, selecione **[!UICONTROL Voltar]**.
@@ -720,7 +721,7 @@ Para editar um conjunto de dados que já foi configurado para uma conexão, na i
 
 ### Configurações do conjunto de dados
 
-Quando você adiciona conjuntos de dados ou edita um conjunto de dados existente, é necessário ajustar as configurações de cada conjunto de dados. As configurações disponíveis dependem do [tipo de conjunto de dados](#dataset-types) e, no caso de alguns tipos de conjunto de dados, do tipo de conexão (com base em pessoas ou em contas da [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
+Quando você adiciona conjuntos de dados ou edita um conjunto de dados existente, é necessário ajustar as configurações de cada conjunto de dados. As configurações disponíveis dependem do [tipo de conjunto de dados](#dataset-types) e do tipo de conexão (com base em pessoa ou na conta do [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}).
 
 Todos os conjuntos de dados e tipos de conjunto de dados possuem [configurações e detalhes gerais](#general-dataset-settings-and-details), como importar ou não novos dados e solicitar preenchimentos retroativos.
 
@@ -733,12 +734,12 @@ Todos os conjuntos de dados e tipos de conjunto de dados possuem [configuraçõe
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="Habilitar filtragem de linhas"
->abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos que correspondem às regras de inclusão são ingeridos. Todos os outros eventos serão excluídos permanentemente e não estarão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nos filtros se aplicam somente aos novos dados ingeridos após a alteração e não afetam retroativamente os dados ingeridos anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
+>abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos que correspondem às regras de inclusão são ingeridos. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nos filtros se aplicam somente aos novos dados ingeridos após a alteração e não afetam retroativamente os dados ingeridos anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="Campo"
->abstract="Selecione um campo do conjunto de dados do evento a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
+>abstract="Select um campo do conjunto de dados a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -763,6 +764,7 @@ No caso de um conjunto de dados de evento em uma conexão baseada em pessoas, vo
 | **[!UICONTROL ID de pessoa]** | Selecione uma ID de pessoa no menu suspenso de identidades disponíveis. Essas identidades foram definidas no esquema do conjunto de dados na Experience Platform. Consulte [Usar o mapa de identidade como uma ID de pessoa](#use-identity-map-as-a-person-id) para obter informações sobre como usar o mapa de identidade como uma ID de pessoa.<p>Se não houver nenhuma ID de pessoa para escolher, isso significa que nenhuma ID de pessoa foi definida no esquema. Consulte [Definir campos de identidade na interface](https://experienceleague.adobe.com/pt-br/docs/experience-platform/xdm/ui/fields/identity) para obter mais informações. <p>O valor da ID de pessoa selecionada diferencia maiúsculas de minúsculas. Por exemplo, `abc123` e `ABC123` são dois valores diferentes.<p>Se um registro não contiver um valor referente à identidade selecionada como a ID de pessoa do conjunto de dados de evento, o registro será ignorado. |
 | **[!UICONTROL Habilitar identificação de identidade]** | Select para [habilitar a identificação de identidade](/help/stitching/overview.md) para este conjunto de dados de evento. |
 | **[!UICONTROL Carimbo de data e hora]** | Esta configuração é automaticamente definida como o campo de carimbo de data e hora padrão a partir de esquemas baseados em eventos na Experience Platform. |
+| **[!UICONTROL Habilitar filtragem de linha]** | Select para [habilitar a filtragem de linha](#enable-row-filtering). |
 | **[!UICONTROL Tipo de fonte de dados]** | Selecione um tipo de fonte de dados. Os tipos de fonte de dados incluem: <ul><li>[!UICONTROL Dados da Web]</li><li>[!UICONTROL Dados do aplicativo móvel]</li><li>[!UICONTROL Dados de POS]</li><li>[!UICONTROL Dados de CRM]</li><li>[!UICONTROL Dados de pesquisa]</li><li>[!UICONTROL Dados da central de atendimento]</li><li>[!UICONTROL Dados de produto]</li><li> [!UICONTROL Dados de contas]</li><li> [!UICONTROL Dados de transação]</li><li>[!UICONTROL Dados de feedback de clientes]</li><li> [!UICONTROL Outro]</li></ul>Este campo é usado para consultar os tipos de fontes de dados que estão sendo usados. |
 | **[!UICONTROL Descrição da fonte de dados]** | Uma descrição da fonte de dados quando você seleciona “Outro” como o tipo de fonte de dados. |
 
@@ -785,10 +787,51 @@ No caso de um conjunto de dados de evento em uma conexão baseada em contas, voc
 | **[!UICONTROL Carimbo de data e hora]** | Esta configuração é automaticamente definida como o campo de carimbo de data e hora padrão a partir de esquemas baseados em eventos na Experience Platform. |
 | **[!UICONTROL Tipo de fonte de dados]** | Selecione um tipo de fonte de dados. Os tipos de fonte de dados incluem: <ul><li>[!UICONTROL Dados da Web]</li><li>[!UICONTROL Dados do aplicativo móvel]</li><li>[!UICONTROL Dados de POS]</li><li>[!UICONTROL Dados de CRM]</li><li>[!UICONTROL Dados de pesquisa]</li><li>[!UICONTROL Dados da central de atendimento]</li><li>[!UICONTROL Dados de produto]</li><li> [!UICONTROL Dados de contas]</li><li> [!UICONTROL Dados de transação]</li><li>[!UICONTROL Dados de feedback de clientes]</li><li> [!UICONTROL Outro]</li></ul>Este campo é usado para consultar os tipos de fontes de dados que estão sendo usados. |
 | **[!UICONTROL Descrição da fonte de dados]** | Uma descrição da fonte de dados quando você seleciona “Outro” como o tipo de fonte de dados. |
+| **[!UICONTROL Habilitar filtragem de linha]** | Select para [habilitar a filtragem de linha](#enable-row-filtering). |
+
+
+##### Habilitar filtragem de linhas
+
+Para determinar quais eventos são assimilados no Customer Journey Analytics, ative a filtragem de linhas. Somente os eventos que correspondem às suas condições são assimilados. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.
+
+* Você pode criar até 10 condições.
+* As alterações nas condições na filtragem de linha se aplicam apenas aos novos dados assimilados após a alteração e não afetam os dados assimilados anteriormente de forma retroativa nem acionam um preenchimento retroativo histórico.
+
+>[!CAUTION]
+>
+>Use a filtragem de linhas com cuidado. As linhas excluídas durante a assimilação não podem ser recuperadas com a remoção do filtro. A recuperação de dados históricos excluídos requer um preenchimento retroativo completo.
+>
+
+Depois de salvar a conexão, a filtragem de linhas que está ativada para qualquer conjunto de dados de evento é aplicada às novas linhas que são assimiladas a partir desse momento. As linhas assimiladas atuais já no Customer Journey Analytics não são atualizadas.
+
+Os dados históricos assimilados existentes não são reprocessados automaticamente. Se as condições de filtragem de linha precisarem ser aplicadas aos dados históricos, um preenchimento retroativo do conjunto de dados será necessário. Por enquanto, os preenchimentos retroativos históricos exigem a assistência da Engenharia do e os clientes não podem iniciar preenchimentos retroativos históricos diretamente.
+
+
+![Habilitar filtragem de linha](./assets/enable-row-filtering.png)
+Para adicionar uma condição:
+
+1. Selecione ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
+1. Forneça detalhes sobre a condição.
+   1. Para selecionar um campo dos dados do evento, use o menu suspenso **[!UICONTROL Campo]**. Todos os campos definidos no esquema associado ao conjunto de dados do evento estão disponíveis para seleção.
+   1. Para selecionar um operador, use o menu suspenso **[!UICONTROL Operador]**. Você pode selecionar entre:
+      * **[!UICONTROL Igual]**. Incluir linhas nas quais o campo selecionado é igual ao valor especificado.
+      * **[!UICONTROL Igual a qualquer um de]**. Incluir linhas nas quais o campo selecionado é igual a qualquer um dos valores especificados.
+      * **[!UICONTROL Não é igual]**. Incluir linhas nas quais o campo selecionado não é igual ao valor especificado.
+      * **[!UICONTROL Não é igual a nenhum de]**. Incluir linhas nas quais o campo selecionado não é igual a nenhum dos valores especificados.
+   1. Insira um ou mais valores. Os valores exatos da string são usados. Use vírgula (`,`) para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição. Uma ![Marca de seleção](/help/assets/icons/Checkmark.svg) verde indica uma entrada válida.
+
+Para excluir uma condição:
+
+* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro da condição.
+
+Para combinar condições:
+
+* Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL <span style="color: white; background-color: #1473e6;">AND</span>]** or **[!UICONTROL <span style="color: white; background-color: #d83790;">OR</span>]**. Select o operador para alternar entre os valores.
 
 #### Conjunto de dados Perfil
 
 As configurações específicas de um conjunto de dados de perfil dependem do tipo de conexão.
+
 
 ##### Conexão baseada em pessoas
 
@@ -868,7 +911,7 @@ As configurações específicas de um conjunto de dados de resumo são:
 
 >[!NOTE]
 >
->Embora seja possível configurar e selecionar, por motivos de desempenho você deve evitar usar um conjunto de dados ad hoc para dados de séries temporais (evento, resumo). Conjuntos de dados relacionais ou genéricos baseados em XDM são muito mais adequados para dados de séries temporal que conjuntos de dados ad hoc.
+>Embora seja possível configurar e selecionar, por motivos de desempenho, evite usar um conjunto de dados ad hoc para dados de série temporal (evento, resumo). Conjuntos de dados relacionais ou genéricos baseados em XDM são muito mais adequados para dados de séries temporal que conjuntos de dados ad hoc.
 
 As configurações específicas de um conjunto de dados ad hoc são:
 
@@ -904,7 +947,7 @@ As configurações específicas de um conjunto de dados relacional são:
 
 #### Configurações e detalhes gerais do conjunto de dados
 
-Cada (tipo de conjunto de dados) tem as seguintes configurações comuns:
+Cada (tipo de) conjunto de dados tem as seguintes configurações comuns:
 
 {{common-dataset-settings}}
 
@@ -936,7 +979,7 @@ Quando você exclui um conjunto de dados, aparece uma notificação sobre as imp
 
 ### Preenchimentos retroativos anteriores
 
-Ao selecionar ![Histórico](/help/assets/icons/History.svg) **[!UICONTROL Preenchimentos retroativos anteriores]** na interface, uma caixa de diálogo **[!UICONTROL Preenchimentos retroativos anteriores: _Nome do conjunto de dados_]**&#x200B;mostra os preenchimentos retroativos mais recentes do conjunto de dados.
+Ao selecionar ![Histórico](/help/assets/icons/History.svg) **[!UICONTROL Preenchimentos retroativos anteriores]** na interface, uma caixa de diálogo **[!UICONTROL Preenchimentos retroativos anteriores: _Nome do conjunto de dados_]**mostra os preenchimentos retroativos mais recentes do conjunto de dados.
 
 
 ## Visualização da conexão {#preview}
@@ -959,7 +1002,7 @@ Este mapa ajuda você a entender melhor como definiu sua conexão. E como você 
 
 ## Usar campos numéricos como chaves de pesquisa e valores de pesquisa {#numeric}
 
-Essa funcionalidade de pesquisa é útil se você quiser adicionar um campo numérico, como um custo ou margem, a um campo de chave baseado em string. Ela permite que valores numéricos façam parte de pesquisas, como chaves ou como valores. No esquema de pesquisa, você pode ter valores numéricos vinculados, por exemplo, aos nomes de produtos, COGS, custo de marketing da campanha ou margens. Este é um exemplo de esquema de pesquisa na Adobe Experience Platform:
+Essa funcionalidade de pesquisa é útil se você quiser adicionar um campo numérico, como um custo ou margem, a um campo de chave baseado em string. Ela permite que valores numéricos façam parte de pesquisas, como chaves ou como valores. No esquema de pesquisa, você pode ter valores numéricos vinculados aos nomes de produtos, COGS, custos de marketing ou margens. Este é um exemplo de esquema de pesquisa na Adobe Experience Platform:
 
 ![Esquema de pesquisa](assets/schema.png)
 
@@ -992,8 +1035,8 @@ Essa tabela mostra as duas opções de configuração quando houver casos de bor
 
 | Opção | Nenhuma ID presente no mapa de identidade | Várias IDs, nenhuma marcada como primária | Várias IDs são marcadas como primárias | ID única, marcada como primária ou não | Namespace inválido com uma ID marcada como primária |
 |---|---|---|---|---|---|
-| **[!UICONTROL Usar namespace de identidade principal] verificado**<br/>![&#x200B; Usar namespace de identidade principal](assets/use-primary-identity-namespace.png) | O Customer Journey Analytics descarta a linha. | O Customer Journey Analytics descarta a linha, pois nenhuma ID primária foi especificada. | Todas as IDs marcadas como primárias, em todos os namespaces, são extraídas para uma lista. Elas são então classificadas alfabeticamente; com essa nova classificação, o primeiro namespace com sua primeira ID é usado como a ID de pessoa. | Essa ID única é usada como a ID de pessoa. | Embora o namespace possa ser inválido (não está presente na Adobe Experience Platform), o Customer Journey Analytics usa a ID primária sob esse namespace como a ID de pessoa. |
-| **[!UICONTROL Namespace de Mapa de Identidade Específico] selecionado**<br/>![&#x200B; Não usar namespace de identidade primário](assets/not-use-primary-identity-namespace.png) | O Customer Journey Analytics descarta a linha. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. (Somente um namespace válido pode ser selecionado no momento da criação da conexão, portanto, não é possível que um namespace/ID inválido seja usada como ID de pessoa). |
+| **[!UICONTROL Usar namespace de identidade principal] verificado**<br/>![ Usar namespace de identidade principal](assets/use-primary-identity-namespace.png) | O Customer Journey Analytics descarta a linha. | O Customer Journey Analytics descarta a linha, pois nenhuma ID primária foi especificada. | Todas as IDs marcadas como primárias, em todos os namespaces, são extraídas para uma lista. Elas são então classificadas alfabeticamente; com essa nova classificação, o primeiro namespace com sua primeira ID é usado como a ID de pessoa. | Essa ID única é usada como a ID de pessoa. | Embora o namespace possa ser inválido (não está presente na Adobe Experience Platform), o Customer Journey Analytics usa a ID primária sob esse namespace como a ID de pessoa. |
+| **[!UICONTROL Namespace de Mapa de Identidade Específico] selecionado**<br/>![ Não usar namespace de identidade primário](assets/not-use-primary-identity-namespace.png) | O Customer Journey Analytics descarta a linha. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. | Todas as IDs no namespace selecionado são extraídas em uma lista e a primeira é usada como a ID de pessoa. (Somente um namespace válido pode ser selecionado no momento da criação da conexão, portanto, não é possível que um namespace/ID inválido seja usada como ID de pessoa). |
 
 {style="table-layout:auto"}
 
@@ -1003,7 +1046,7 @@ Esse cálculo é feito para cada conjunto de dados na conexão.
 
 1. Acesse os [Serviço de consultas da Adobe Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/home) e crie uma consulta.
 
-   A consulta seria semelhante a:
+   A consulta tem esta aparência:
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;
@@ -1017,5 +1060,5 @@ Esse cálculo é feito para cada conjunto de dados na conexão.
 >[!MORELIKETHIS]
 >
 >* [Visão geral da assimilação de dados](/help/data-ingestion/data-ingestion.md)
->* Blog: [como aproveitar os conjuntos de dados de evento, pesquisa e perfil no Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=pt)
+>* Blog: [como aproveitar os conjuntos de dados de evento, pesquisa e perfil no Adobe Customer Journey Analytics](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 
