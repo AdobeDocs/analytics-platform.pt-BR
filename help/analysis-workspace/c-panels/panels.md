@@ -54,7 +54,7 @@ Os seguintes tipos de painel estão disponíveis no Analysis Workspace para o [!
 | [Experimentação](experimentation.md) | Compare diferentes variações de experiências de usuário, marketing ou mensagens para determinar a opção ideal para gerar um resultado específico. |
 | [Forma livre](freeform-panel.md) | Realize comparações e detalhamentos ilimitados e, em seguida, adicione visualizações para obter uma visão ampla dos dados. |
 | [Público-alvo médio a cada minuto de mídia](average-minute-audience-panel.md) | Analise o público-alvo médio por minuto de um conteúdo específico ou ao longo de um período personalizado. |
-| [Visualizadores simultâneos de mídia &#x200B;](media-concurrent-viewers.md) | Analise os visualizadores simultâneos ao longo do tempo, com detalhes sobre o pico de simultaneidade e a capacidade de criar um detalhamento e comparar. |
+| [Visualizadores simultâneos de mídia ](media-concurrent-viewers.md) | Analise os visualizadores simultâneos ao longo do tempo, com detalhes sobre o pico de simultaneidade e a capacidade de criar um detalhamento e comparar. |
 | [Tempo gasto com a reprodução da mídia](/help/analysis-workspace/c-panels/media-playback-time-spent.md) | Analise o tempo de reprodução gasto para entender onde ocorre o pico de simultaneidade ou onde ocorrem quedas. |
 | [Próximo item ou anterior](next-previous.md) | Mostra as páginas seguintes ou anteriores que as pessoas acessam. |
 | [Insights rápidos](quickinsight.md) | Crie rapidamente uma tabela de forma livre e uma visualização de acompanhamento para analisar e descobrir insights mais rapidamente. |
@@ -117,7 +117,7 @@ Você pode gerenciar um painel das seguintes maneiras:
 
 ## Visualização de dados
 
-Cada painel está associado a uma [visualização de dados](/help/data-views/data-views.md). Você pode identificar o ![nome](/help/assets/icons/Data.svg) **[!UICONTROL *da exibição de dados *]**&#x200B;no menu suspenso na parte superior direita do painel.
+Cada painel está associado a uma [visualização de dados](/help/data-views/data-views.md). Você pode identificar o ![nome](/help/assets/icons/Data.svg) **[!UICONTROL *da exibição de dados *]**no menu suspenso na parte superior direita do painel.
 
 Ao criar um projeto em branco no espaço de trabalho, a visualização de dados padrão do painel inicial é a visualização de dados na qual você trabalhou pela última vez no Customer Journey Analytics.
 
@@ -188,7 +188,7 @@ A ilustração abaixo mostra as diferentes variações de segmentos (rápidos) o
 
 Para adicionar ou substituir segmentos ou detalhamentos (rápidos):
 
-1. Selecione um ou mais componentes no painel Componentes. Use &lt;b>![Select](/help/assets/icons/Select.svg) ou &lt;b>![Select](/help/assets/icons/Select.svg) para selecionar mais de um componente.
+1. Select um ou mais componentes no painel Componentes. Use o &lt;nome do host>![Select](/help/assets/icons/Select.svg) ou ^+![Select](/help/assets/icons/Select.svg) para selecionar mais de um componente.
 1. Arraste a seleção para a área designada, identificada **[!UICONTROL _Solte um componente para filtrar ou analisar os dados_]** ❶, ou sobre um componente existente já colocado próximo à área designada.
 1. Você tem duas opções quando vê ![Adicionar](/help/assets/icons/Add.svg) **[!UICONTROL Adicionar (pressione &quot;shift&quot; para criar a lista suspensa)]** ou ![Alternar](/help/assets/icons/Switch.svg) **[!UICONTROL Substituir (pressione &quot;shift&quot; para adicionar à lista suspensa)]**:
 
@@ -249,14 +249,14 @@ Para qualquer componente de métrica, segmento ou intervalo de datas em que voc�
 
 Para qualquer componente de *dimensão* que você solta **enquanto mantém**, o menu suspenso do segmento é criado. Esse menu suspenso permite filtrar o painel com base nos itens disponíveis para os itens de dimensão ignorados (menu suspenso de segmentos [static](#static)) ou componente de dimensão (menu suspenso de segmentos [dynamic](#dynamic)). Para configurar o menu suspenso explicitamente para filtrar um painel usando segmentos:
 
-* Selecione ![Detalhamento](/help/assets/icons/Breakdown.svg) e selecione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segmento]** | **[!UICONTROL Filtra os dados no painel]** do menu de contexto do componente ❾.
+* Select ![Detalhamento](/help/assets/icons/Breakdown.svg) e selecione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segmento]** | **[!UICONTROL Filtra os dados no painel]** do menu de contexto do componente ❾.
 
 
 #### Detalhar um painel
 
 Para qualquer componente de *dimensão* que você solta **enquanto mantém**, um menu suspenso de segmentos é criado. Você pode configurar esse menu suspenso para dividir o painel com base nos itens disponíveis para os itens de dimensão ignorados (menu suspenso de detalhamento [estático](#static)) ou componente de dimensão (menu suspenso de detalhamento [dinâmico](#dynamic)). Para configurar explicitamente o menu suspenso para dividir um painel usando detalhamentos:
 
-* Selecione ![Filtro](/help/assets/icons/Filter.svg) e selecione ![Detalhamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Detalhamento]** | **[!UICONTROL Analisa os dados no painel]** no menu de contexto do componente ❾.
+* Select ![Filtro](/help/assets/icons/Filter.svg) e selecione ![Detalhamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Detalhamento]** | **[!UICONTROL Analisa os dados no painel]** no menu de contexto do componente ❾.
 
 >[!IMPORTANT]
 >
@@ -287,24 +287,24 @@ Você pode gerenciar os componentes na área de lançamento da seguinte maneira:
 
 | O que fazer na área de soltar do painel... | Como fazer... |
 |---|---|
-| Para remover um segmento ou segmento rápido. | Selecione ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro do componente. |
-| Para remover um item selecionado de um menu suspenso. | Selecione ![CrossSize100](/help/assets/icons/CrossSize100.svg) dentro do item. |
-| Para remover todos os itens selecionados de um menu suspenso. | Selecione ![CrossSize200](/help/assets/icons/CrossSize200.svg) no menu suspenso. |
+| Para remover um segmento ou segmento rápido. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro do componente. |
+| Para remover um item selecionado de um menu suspenso. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) dentro do item. |
+| Para remover todos os itens selecionados de um menu suspenso. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) no menu suspenso. |
 | Para editar o rótulo de qualquer componente. | Passe o mouse sobre o rótulo do componente e selecione ![Editar](/help/assets/icons/Edit.svg). |
 | Para excluir o rótulo de qualquer componente. | Passe o mouse sobre o rótulo do componente e selecione **[!UICONTROL Excluir rótulo]** no menu de contexto do componente. |
-| Para excluir o componente da área de lançamento. | Selecione **[!UICONTROL Excluir menu suspenso]** no menu de contexto do componente. |
+| Para excluir o componente da área de lançamento. | Select **[!UICONTROL Excluir menu suspenso]** do menu de contexto para o componente. |
 | Para obter informações sobre um segmento ou segmento rápido. | Passe o mouse dentro do componente e selecione ![Informações](/help/assets/icons/Info.svg) para abrir o Dicionário de Dados com informações sobre o componente. |
 | Para obter informações sobre o componente que define um menu suspenso. | Passe o mouse dentro do menu suspenso e selecione ![InfoOutline](/help/assets/icons/InfoOutline.svg) para abrir o Dicionário de Dados com informações sobre o componente. |
 | Para editar um segmento rápido. | Passe o mouse dentro do segmento rápido e selecione ![Editar](/help/assets/icons/Edit.svg). Consulte [Segmentos rápidos](/help/components/segments/seg-quick.md) para obter mais detalhes. |
-| Para exigir uma seleção para um menu suspenso. | Selecione **[!UICONTROL Exigir seleção]** no menu de contexto do componente. |
-| Para não permitir filtros em um menu suspenso. | Selecione **[!UICONTROL Não permitir filtro]** no menu de contexto do componente. |
-| Para redefinir todos os componentes e limpar todas as seleções dos menus suspensos. | Selecione **[!UICONTROL Redefinir tudo]**. |
+| Para exigir uma seleção para um menu suspenso. | Select **[!UICONTROL Exigir seleção]** do menu de contexto para o componente. |
+| Para não permitir filtros em um menu suspenso. | Select **[!UICONTROL Não permitir filtro]** no menu de contexto do componente. |
+| Para redefinir todos os componentes e limpar todas as seleções dos menus suspensos. | Select **[!UICONTROL Redefinir tudo]**. |
 
 
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Using filters in Analysis Workspace](https://experienceleague.adobe.com/pt-br/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} para ver um vídeo de demonstração.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Using filters in Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} para ver um vídeo de demonstração.
 
 {{videoaa}}
 
@@ -312,7 +312,7 @@ Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Using filte
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtros suspensos dinâmicos](https://experienceleague.adobe.com/pt-br/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"} para ver um vídeo de demonstração.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Filtros suspensos dinâmicos](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"} para ver um vídeo de demonstração.
 
 >[!ENDSHADEBOX]
 

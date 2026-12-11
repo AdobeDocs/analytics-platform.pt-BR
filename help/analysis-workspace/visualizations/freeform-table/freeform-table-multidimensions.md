@@ -71,7 +71,7 @@ A seguir, veja como essa tabela aparece no Analysis Workspace:
 
      ![Arrastar dimensões individuais](assets/dimensions-add-individually.png)
 
-   * Selecione até 5 dimensões no menu do componente e arraste-as para a tabela de forma livre. As dimensões são adicionadas à tabela da esquerda para a direita na ordem em que são selecionadas.
+   * Select até 5 dimensões no menu de componentes e arraste-as para a tabela de forma livre. As dimensões são adicionadas à tabela da esquerda para a direita na ordem em que são selecionadas.
 
      Para selecionar várias dimensões, mantenha pressionada a tecla ***Command*** (no Mac) ou a tecla ***Ctrl*** (no Windows).
 

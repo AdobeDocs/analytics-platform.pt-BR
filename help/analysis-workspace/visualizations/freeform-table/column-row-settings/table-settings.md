@@ -44,7 +44,7 @@ As configurações de linha variam de acordo com qual componente foi arrastado p
 
 >[!BEGINSHADEBOX]
 
-Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurações de linha e coluna em uma tabela de forma livre](https://experienceleague.adobe.com/pt-br/docs/analytics-learn/tutorials/analysis-workspace/building-freeform-tables/row-and-column-settings-in-freeform-tables){target="_blank"} para assistir a um vídeo de demonstração.
+Consulte ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurações de linha e coluna em uma tabela de forma livre](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/building-freeform-tables/row-and-column-settings-in-freeform-tables){target="_blank"} para assistir a um vídeo de demonstração.
 
 {{videoaa}}
 
@@ -91,13 +91,13 @@ As opções adicionais de menu de contexto a seguir estão disponíveis ao selec
 | **[!UICONTROL Baixar seleção como CSV]** | Baixe imediatamente os itens de dimensão da visualização para o dispositivo local. |
 | **[!UICONTROL Excluir selecionados]** | Excluir linhas selecionadas. |
 | **[!UICONTROL Criar alerta a partir da seleção]** | Abra o [Criador de alertas](/help/components/c-intelligent-alerts/alert-builder.md) para criar um alerta a partir da seleção. |
-| **[!UICONTROL Detalhamento]** | Detalha o item de dimensão. Selecione na lista de **[!UICONTROL Dimensões]**, **[!UICONTROL Métricas]**, **[!UICONTROL Segmentos]** ou **[!UICONTROL Intervalos de datas]**. Para realizar uma pesquisa alternativa de um componente, utilize *Pesquisa*. |
+| **[!UICONTROL Detalhamento]** | Detalha o item de dimensão. Select da lista de **[!UICONTROL Dimensões]**, **[!UICONTROL Métricas]**, **[!UICONTROL Segmentos]** ou **[!UICONTROL Intervalos de datas]**. Para realizar uma pesquisa alternativa de um componente, utilize *Pesquisa*. |
 | **[!UICONTROL Visualizar]** | Visualize a seleção usando qualquer uma das visualizações disponíveis. |
 | **[!UICONTROL Seleção de tendências]** | Cria uma visualização de gráfico de linhas de tendência para a seleção. |
 | **[!UICONTROL Exibir somente as linhas selecionadas]** | Exibe somente as linhas selecionadas na visualização. |
 | **[!UICONTROL Exibir todas as linhas]** | Exibe todas as linhas na visualização. |
-| **[!UICONTROL Renomear linha selecionada]** | Renomeie a linha selecionada. Insira um **[!UICONTROL Nome]** na caixa de diálogo **[!UICONTROL Renomear linha selecionada]**. Selecione **[!UICONTROL OK]** para confirmar ou **[!UICONTROL Cancelar]** para cancelar. Depois que uma linha em uma tabela de forma livre é renomeada, o nome da dimensão na coluna de cabeçalho é anexado com **[!UICONTROL (modificado)]** e um ícone de ![engrenagem](/help/assets/icons/Gear.svg) está disponível para redefinir as linhas modificadas na coluna de cabeçalho de dimensão. Consulte [Classificações integradas](#inline-classifications-example). |
-| **[!UICONTROL Combinar linhas selecionadas]** | Combinar as linhas selecionadas. Insira um **[!UICONTROL Nome]** na caixa de diálogo **[!UICONTROL Combinar linhas selecionadas]**. Selecione **[!UICONTROL OK]** para confirmar ou **[!UICONTROL Cancelar]** para cancelar. Uma vez que as linhas em uma tabela de forma livre são combinadas, o nome da dimensão na coluna de cabeçalho é anexado com **[!UICONTROL (modificado)]** e um ícone de ![engrenagem](/help/assets/icons/Gear.svg) está disponível para redefinir as linhas modificadas na coluna de cabeçalho de dimensão. Consulte [Classificações integradas](#inline-classifications-example). |
+| **[!UICONTROL Renomear linha selecionada]** | Renomeie a linha selecionada. Insira um **[!UICONTROL Nome]** na caixa de diálogo **[!UICONTROL Renomear linha selecionada]**. Select **[!UICONTROL OK]** para confirmar ou **[!UICONTROL Cancelar]** para cancelar. Depois que uma linha em uma tabela de forma livre é renomeada, o nome da dimensão na coluna de cabeçalho é anexado com **[!UICONTROL (modificado)]** e um ícone de ![engrenagem](/help/assets/icons/Gear.svg) está disponível para redefinir as linhas modificadas na coluna de cabeçalho de dimensão. Consulte [Classificações integradas](#inline-classifications-example). |
+| **[!UICONTROL Combinar linhas selecionadas]** | Combinar as linhas selecionadas. Insira um **[!UICONTROL Nome]** na caixa de diálogo **[!UICONTROL Combinar linhas selecionadas]**. Select **[!UICONTROL OK]** para confirmar ou **[!UICONTROL Cancelar]** para cancelar. Uma vez que as linhas em uma tabela de forma livre são combinadas, o nome da dimensão na coluna de cabeçalho é anexado com **[!UICONTROL (modificado)]** e um ícone de ![engrenagem](/help/assets/icons/Gear.svg) está disponível para redefinir as linhas modificadas na coluna de cabeçalho de dimensão. Consulte [Classificações integradas](#inline-classifications-example). |
 | **[!UICONTROL Criar linhas modificadas como campo derivado]** | *Você deve ser um administrador de produto do Customer Journey Analytics para ver esta opção do menu de contexto.*<br/> Disponível em qualquer linha selecionada de uma tabela de forma livre que é modificada como resultado da renomeação ou combinação de linhas. Quando selecionada, a [Interface de campo derivada](/help/data-views/derived-fields/derived-fields.md#create-a-derived-field) é aberta com as modificações feitas na tabela de forma livre já preenchidas previamente. Consulte [Classificações integradas](#inline-classifications-example). |
 | **[!UICONTROL Criar anotação a partir da seleção]** | Abra o [Construtor de anotações](/help/components/annotations/create-annotations.md#annotation-builder) para criar uma anotação para a seleção. |
 | **[!UICONTROL Criar segmento a partir da seleção]** | Abra o [Construtor de segmentos](/help/components/segments/seg-builder.md) para criar um segmento a partir da seleção. |
@@ -120,7 +120,7 @@ As opções adicionais de menu de contexto a seguir estão disponíveis ao selec
 
 ## Modificar altura da linha
 
-Você pode definir a [densidade da exibição](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-workspace/build-workspace-project/view-density) de um projeto como **[!UICONTROL Compacto]**, **[!UICONTROL Confortável]** e **[!UICONTROL Expandido]**.
+Você pode definir a [densidade da exibição](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/build-workspace-project/view-density) de um projeto como **[!UICONTROL Compacto]**, **[!UICONTROL Confortável]** e **[!UICONTROL Expandido]**.
 
 
 ## Classificações em linha {#inline-classifications-example}
@@ -131,30 +131,30 @@ O exemplo abaixo ilustra como usar as opções de menu de contexto **[!UICONTROL
 
 * Renomeie a linha **[!UICONTROL Nenhum valor]** para **[!UICONTROL Outros]**.
 
-  1. Selecione **[!UICONTROL Renomear linha selecionada]** no menu de contexto na linha **[!UICONTROL Nenhum valor]** selecionada.
+  1. Select **[!UICONTROL Renomear a linha selecionada]** do menu de contexto na linha **[!UICONTROL Nenhum valor]** selecionada.
 
-     ![Selecione a opção Renomear menu de contexto de linha selecionado](assets/context-rename.png)
+     ![Opção de menu de contexto Renomear linha selecionada do Select](assets/context-rename.png)
 
   1. Na caixa de diálogo **[!UICONTROL Renomear linha selecionada]**:
 
      ![Caixa de diálogo Renomear linha selecionada](assets/dialog-rename.png)
 
      1. Inserir <code>Outros</code> para **[!UICONTROL Nome]**.
-     1. Selecione **[!UICONTROL OK]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Combine **[!UICONTROL Homens]** e **[!UICONTROL Mulheres]** linhas em uma linha **[!UICONTROL Adultos]**.
 
-  1. Selecione as linhas **[!UICONTROL Homens]** e **[!UICONTROL Mulheres]**.
-  1. Selecione **[!UICONTROL Combinar linhas selecionadas]** no menu de contexto de qualquer uma das linhas selecionadas.
+  1. Linhas **[!UICONTROL Homens]** e **[!UICONTROL Mulheres]** da Select.
+  1. Select **[!UICONTROL Combinar linhas selecionadas]** no menu de contexto de qualquer uma das linhas selecionadas.
 
-     ![Selecione a opção de menu Combinar linhas selecionadas](assets/context-combine.png)
+     ![Opção de menu Combinar linhas selecionadas do Select](assets/context-combine.png)
 
   1. Na caixa de diálogo **[!UICONTROL Combinar linhas selecionadas]**:
 
      ![Caixa de diálogo Combinar linha selecionada](assets/dialog-combine.png)
 
      1. Inserir <code>Adultos</code> para **[!UICONTROL Nome]**.
-     1. Selecione **[!UICONTROL OK]**.
+     1. Select **[!UICONTROL OK]**.
 
 * Crie um campo derivado a partir das modificações na tabela de forma livre.
 
@@ -163,9 +163,9 @@ O exemplo abaixo ilustra como usar as opções de menu de contexto **[!UICONTROL
   >  Você só poderá criar um campo derivado de modificações na tabela de forma livre quando for um administrador de produto do Customer Journey Analytics.
 
 
-  1. Selecione **[!UICONTROL Criar linhas modificadas como campo derivado]** no menu de contexto para qualquer linha selecionada na tabela modificada.
+  1. Select **[!UICONTROL Crie linhas modificadas como campo derivado]** no menu de contexto para qualquer linha selecionada na tabela modificada.
 
-     ![Selecione a opção de menu Criar linhas modificadas como campo derivado](assets/context-derived.png)
+     ![Opção de menu Criar linhas modificadas como campo derivado](assets/context-derived.png) do Select
 
   1. Inspecione, modifique opcionalmente e salve a definição do campo derivado com base em todas as modificações feitas na tabela.
 
@@ -173,7 +173,7 @@ O exemplo abaixo ilustra como usar as opções de menu de contexto **[!UICONTROL
 
 * Redefinir a tabela de forma livre para o estado anterior às modificações.
 
-  1. Selecione ![engrenagem](/help/assets/icons/Gear.svg) próximo a **[!UICONTROL _nome da dimensão _(modificado)]**.
-  1. Selecione **[!UICONTROL Redefinir linhas modificadas]** na janela pop-up **[!UICONTROL Linhas modificadas]**.
+  1. Select ![Gear](/help/assets/icons/Gear.svg) ao lado de **[!UICONTROL _nome da dimensão _(modificado)]**.
+  1. Select **[!UICONTROL Redefine as linhas modificadas]** do pop-up **[!UICONTROL Linhas modificadas]**.
 
      ![Redefinir tabela de forma livre](assets/popup-reset.png)

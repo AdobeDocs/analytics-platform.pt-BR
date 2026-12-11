@@ -33,11 +33,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a05097c6a462301be1f1e45e0c1aa3cfa0676ff6
 workflow-type: tm+mt
-source-wordcount: 1517
-ht-degree: 0%
-
+source-wordcount: '1517'
+ht-degree: 1%
 ---
-
 # Casos de uso da análise de público-alvo {#analyze-audiences-use-cases}
 
 A Análise de público-alvo permite a geração de relatórios de dados de associação de público-alvo do Experience Platform no Customer Journey Analytics. Isso é feito por meio de configurações gerenciadas pelo assistente de configurações da Análise de público-alvo, que ajuda a determinar qual conjunto de dados de perfil você está assimilando, juntamente com outros parâmetros e detalhes de configuração. (Para obter informações mais detalhadas, consulte [Visão geral da Análise de público-alvo](/help/connections/audience-analysis/audience-analysis-overview.md). )
@@ -62,7 +60,7 @@ A versão inicial da Análise de público-alvo estabelece a base essencial neces
 
   * Exemplo: para um conjunto de dados de evento compilado que combina o CRM e a ECID, e a configuração da Análise de público-alvo usa a ID do CRM, somente as linhas que contêm uma ID do CRM serão reconhecidas como parte do público-alvo reportável no CJA. Portanto, o tamanho do público resultante pode ser menor do que o previsto.
 
-## Exemplo de casos de uso
+## Casos de uso de exemplo
 
 ### Caso de uso 1
 

@@ -74,7 +74,7 @@ ht-degree: 10%
 
 >[!BEGINSHADEBOX]
 
-_Este artigo documenta a Visualização de mapa no_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**._<br/>_Consulte o [Mapa](https://experienceleague.adobe.com/pt-br/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) para a versão_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** deste artigo._
+_Este artigo documenta a Visualização de mapa no_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _**Customer Journey Analytics**._<br/>_Consulte o [Mapa](https://experienceleague.adobe.com/pt-br/docs/analytics/analyze/analysis-workspace/visualizations/map-visualization) para a versão_ ![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _**Adobe Analytics** deste artigo._
 
 >[!ENDSHADEBOX]
 
@@ -127,7 +127,7 @@ Para adicionar esses rótulos de contexto:
 
    1. (Opcional) Por padrão, essas dimensões são precisas ao nível da cidade ou do CEP na visualização do mapa e mostram 2 casas decimais nos relatórios do Workspace. É possível ajustá-los para serem precisos em um único metro na visualização do mapa e para mostrar 5 casas decimais nos relatórios do Workspace. Para obter mais informações sobre como ajustar o nível de precisão, consulte [Configurar locais precisos para dimensões](#configure-precise-locations-for-dimensions).
 
-1. Selecione **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
+1. Select **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
 
 #### Rótulos de contexto necessários para modelos geográficos
 
@@ -161,7 +161,7 @@ Para adicionar esses rótulos de contexto:
 
 1. (Condicional) Se você tiver dimensões personalizadas que deseja usar para dados geográficos, será possível configurar os rótulos de contexto nos campos personalizados:
 
-   1. Selecione a dimensão que contém os dados do país.
+   1. Select a dimensão que contém os dados do país.
 
    1. Na seção **[!UICONTROL Configurações do componente]** no painel direito, no campo **[!UICONTROL Rótulos de contexto]**, comece digitando `Geo Country` e selecione-o no menu suspenso.
 
@@ -169,7 +169,7 @@ Para adicionar esses rótulos de contexto:
 
    1. Repita esse processo para adicionar o rótulo de contexto **[!UICONTROL Geo: Geo Region]**, **[!UICONTROL Geo: Geo City]**, **[!UICONTROL Geo: Geo State]** e **[!UICONTROL Geo: Dma]** a cada dimensão que contenha os dados correspondentes.
 
-1. Selecione **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
+1. Select **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
 
 ### Os drivers gráficos devem suportar a renderização WebGL
 
@@ -199,7 +199,7 @@ A visualização de mapa no Customer Journey Analytics difere da visualização 
 
 <!-- markdownlint-enable MD034 -->
 
-1. Selecione o ícone [!UICONTROL **Visualizações**] no painel à esquerda e arraste o **[!UICONTROL Mapa]** da visualização ![Mapa](/help/assets/icons/Globe.svg) para um painel que contenha uma tabela de forma livre.
+1. Select o ícone [!UICONTROL **Visualizações**] no painel à esquerda e arraste o **[!UICONTROL Mapa]** da visualização ![Mapa](/help/assets/icons/Globe.svg) para um painel que contenha uma tabela de forma livre.
 
    Ou
 
@@ -242,7 +242,7 @@ A visualização de mapa no Customer Journey Analytics difere da visualização 
 
      * Use a roda de rolagem do mouse ou uma ação semelhante no trackpad.
 
-     * Selecione o ícone de adição ![ícone de ampliação](assets/map-zoomin-icon.png) na visualização de mapa.
+     * Select o ícone de adição ![ícone de ampliação](assets/map-zoomin-icon.png) na visualização de mapa.
 
      O mapa aumenta o zoom de acordo. A dimensão necessária (país > estado > cidade) é atualizada automaticamente com base no nível de zoom.
 
@@ -252,7 +252,7 @@ A visualização de mapa no Customer Journey Analytics difere da visualização 
 
      * Use a roda de rolagem do mouse ou uma ação semelhante no trackpad.
 
-     * Selecione o ícone de menos ![ícone de menos](assets/map-zoomout-icon.png) na visualização de mapa.
+     * Select o ícone de menos ![ícone de menos](assets/map-zoomout-icon.png) na visualização de mapa.
 
      O mapa aumenta o zoom de acordo. A dimensão necessária (país > estado > cidade) é atualizada automaticamente com base no nível de zoom.
 
@@ -276,7 +276,7 @@ A visualização de mapa no Customer Journey Analytics difere da visualização 
 
      * Um esquema de cores verde e vermelho indica positivo e negativo.
 
-   * **Configurações de visualização adicionais**: selecione o ícone Configurações ![Configuração](/help/assets/icons/Setting.svg) no cabeçalho da visualização para exibir configurações adicionais para a visualização de mapa. Para obter mais informações, consulte [Definir configurações de visualização](#configure-visualization-settings).
+   * **Configurações de visualização adicionais**: o Select exibe o ícone Configurações ![Configuração](/help/assets/icons/Setting.svg) no cabeçalho da visualização para exibir configurações adicionais para a visualização de mapa. Para obter mais informações, consulte [Definir configurações de visualização](#configure-visualization-settings).
 
 1. **Salve** o projeto para salvar todas as configurações do mapa (coordenadas, zoom, rotação).
 1. (Opcional) A tabela de forma livre abaixo da visualização pode ser preenchida arrastando as dimensões e métricas de localização do painel esquerdo.
@@ -310,11 +310,11 @@ Se você tiver conjuntos de dados personalizados com precisão profunda, poderá
 
 1. No Customer Journey Analytics, selecione **[!UICONTROL Gerenciamento de dados]** > **[!UICONTROL Visualizações de dados]**.
 
-1. Selecione a visualização de dados que contém as dimensões que você deseja configurar para usar locais mais precisos.
+1. Select a visualização de dados que contém as dimensões que você deseja configurar para usar locais mais precisos.
 
 1. Na visualização de dados, selecione a guia **[!UICONTROL Componentes]**.
 
-1. Selecione as dimensões que você está usando para a latitude e a longitude que deseja configurar. Para obter mais informações sobre quais dimensões você está usando, consulte [Rótulos de contexto obrigatórios para latitude e longitude na visualização de mapa](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
+1. Select as dimensões que você está usando para latitude e longitude que você deseja configurar. Para obter mais informações sobre quais dimensões você está usando, consulte [Rótulos de contexto obrigatórios para latitude e longitude na visualização de mapa](#required-context-labels-for-latitude-and-longitude-in-the-map-visualization).
 
 1. Configure o nível de precisão para a dimensão:
 
@@ -338,7 +338,7 @@ Se você tiver conjuntos de dados personalizados com precisão profunda, poderá
 
       * **5:** Preciso de um único metro na visualização de mapa. Mostra 5 casas decimais nos relatórios do Workspace.
 
-1. Selecione **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
+1. Select **[!UICONTROL Salvar e continuar]** > **[!UICONTROL Salvar e concluir]**.
 
 ## Criar um segmento a partir da visualização de mapa {#map-create-segment}
 
