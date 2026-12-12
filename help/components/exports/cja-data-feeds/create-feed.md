@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -353,8 +353,8 @@ Ao criar um feed de dados, o atraso de processamento assume como padrão um valo
 | Conjuntos de dados em sua conexão | Atraso de processamento padrão |
 |---|---|
 | Pelo menos um conjunto de dados do conector de origem do Analytics e um conjunto de dados compilado | 8 horas |
-| Pelo menos um conjunto de dados do conector de origem do Analytics e nenhum conjunto de dados compilado | 4 horas |
 | Pelo menos um conjunto de dados compilado e nenhum conjunto de dados do conector de origem do Analytics | 6 horas |
+| Pelo menos um conjunto de dados do conector de origem do Analytics e nenhum conjunto de dados compilado | 4 horas |
 | Nenhum conjunto de dados compilado e nenhum conjunto de dados do conector de origem do Analytics | 2 horas |
 
 Você pode escolher um atraso mais curto, até o mínimo de 2 horas, mas um aviso será exibido porque alguns dados podem não ser incluídos no feed de dados.
