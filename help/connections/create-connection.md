@@ -5,7 +5,6 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -34,7 +33,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
+source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
 workflow-type: tm+mt
 source-wordcount: '11011'
 ht-degree: 86%
@@ -792,6 +791,8 @@ No caso de um conjunto de dados de evento em uma conexão baseada em contas, voc
 
 ##### Habilitar filtragem de linhas
 
+{{release-limited-testing-section}}
+
 Para determinar quais eventos são assimilados no Customer Journey Analytics, ative a filtragem de linhas. Somente os eventos que correspondem às suas condições são assimilados. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.
 
 * Você pode criar até 10 condições.
@@ -826,7 +827,7 @@ Para excluir uma condição:
 
 Para combinar condições:
 
-* Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL <span style="color: white; background-color: #1473e6;">AND</span>]** or **[!UICONTROL <span style="color: white; background-color: #d83790;">OR</span>]**. Select o operador para alternar entre os valores.
+* Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select o operador para alternar entre os valores.
 
 #### Conjunto de dados Perfil
 
