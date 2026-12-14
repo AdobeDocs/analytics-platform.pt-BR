@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Depois de ter uma definição de sessões engajadas, a taxa de engajamento é o 
 
 ### Taxa de rejeição
 
-No GA4, uma rejeição é o inverso de uma sessão engajada, portanto, a taxa de rejeição do GA4 é igual a `1 - Engagement Rate`. Crie-o no Customer Journey Analytics como uma segunda métrica calculada usando essa fórmula.
-
-O Customer Journey Analytics também fornece uma métrica **[!UICONTROL Taxa de rejeição]** interna, mas sua definição padrão é diferente: ela conta sessões em que apenas um único evento foi gravado, o que é diretamente oposto à definição do GA4 para muitos sites. A comparação da taxa de rejeição do GA4 com a métrica padrão [!UICONTROL Taxa de rejeição] — em vez do cálculo `1 - Engagement Rate` — produz números materialmente diferentes.
+No GA4, uma rejeição é o inverso de uma sessão engajada, portanto, a taxa de rejeição do GA4 é igual a `1 - Engagement Rate`. A Customer Journey Analytics não fornece uma métrica **[!UICONTROL Taxa de rejeição]** pronta para uso. Você pode configurar uma definição de métrica de taxa de rejeição por visualização de dados semelhante à definição do GA4.
 
 >[!TIP]
 >

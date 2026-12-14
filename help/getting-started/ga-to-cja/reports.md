@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -63,7 +63,7 @@ No Analysis Workspace, aplique um modelo de atribuição **[!UICONTROL Primeiro 
 
 1. Arraste a dimensão **[!UICONTROL Canal de marketing]** para uma [[!UICONTROL Tabela de forma livre]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md).
 2. Clique com o botão direito do mouse em um cabeçalho de coluna de métrica e selecione **[!UICONTROL Usar modelo de atribuição não padrão]**.
-3. Selecione **[!UICONTROL Primeiro contato]** com uma janela de retrospectiva apropriada para sua análise.
+3. **[!UICONTROL Primeiro contato]** do Select com uma janela de retrospectiva apropriada para sua análise.
 
 Como alternativa, use o [[!UICONTROL painel Atribuição]](/help/analysis-workspace/c-panels/attribution.md) para obter uma comparação lado a lado entre o desempenho do canal de primeiro e último toque.
 
@@ -92,12 +92,12 @@ Os relatórios de atribuição do GA4 (no Advertising) mostram como canais difer
 
 No Analysis Workspace, use o [[!UICONTROL painel Atribuição]](/help/analysis-workspace/c-panels/attribution.md):
 
-1. Selecione o ícone Painéis e arraste um painel **[!UICONTROL Atribuição]** para a tela.
+1. Clique no ícone Painéis e arraste um painel **[!UICONTROL Atribuição]** para a tela.
 2. Arraste a dimensão **[!UICONTROL Canal de marketing]** para a caixa **[!UICONTROL Adicionar Dimension]**.
 3. Arraste a sua métrica de conversão (por exemplo, um evento de compra) para a caixa **[!UICONTROL Adicionar métrica]**.
 4. Selecione **[!UICONTROL Criar]**.
 
-O [!UICONTROL Painel de atribuição] produz uma tabela de comparação de modelo e uma visualização de [!UICONTROL Fluxo de canal] mostrando os principais caminhos que os visitantes tomaram antes da conversão. Selecione **[!UICONTROL Adicionar modelo]** para comparar vários modelos de atribuição simultaneamente.
+O [!UICONTROL Painel de atribuição] produz uma tabela de comparação de modelo e uma visualização de [!UICONTROL Fluxo de canal] mostrando os principais caminhos que os visitantes tomaram antes da conversão. Select **[!UICONTROL Adicionar modelo]** para comparar vários modelos de atribuição simultaneamente.
 
 +++
 
@@ -168,7 +168,7 @@ O relatório de jornada de compra do GA4 mostra como os usuários se movem pelo 
 
 No Analysis Workspace, use a visualização [**[!UICONTROL Fallout]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md):
 
-1. Selecione o ícone Visualizações e arraste uma visualização **[!UICONTROL Fallout]** para a tela.
+1. Select o ícone Visualizações e arraste uma visualização **[!UICONTROL Fallout]** para a tela.
 2. Localize a dimensão **[!UICONTROL Página]** e expanda-a para revelar valores de página individuais.
 3. Arraste a primeira etapa do funnel (por exemplo, uma página de produto) para o primeiro slot **[!UICONTROL Adicionar ponto de contato]**.
 4. Continue adicionando pontos de contato para cada etapa.
@@ -207,7 +207,7 @@ O relatório Visão geral de retenção do GA4 combina várias exibições de re
 
 **Retenção ao longo do tempo**: usar a visualização de [**[!UICONTROL Tabela de coorte]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md):
 
-1. Selecione o ícone Visualizações e arraste uma **[!UICONTROL Tabela de coorte]** para a tela.
+1. Select o ícone Visualizações e arraste uma **[!UICONTROL Tabela de coorte]** para a tela.
 2. Arraste a métrica **[!UICONTROL Pessoas]** para os campos de Critérios de Inclusão e de Retorno e selecione **[!UICONTROL Build]**.
 
 A [!UICONTROL Tabela de coorte] agrupa as pessoas por seu período inicial e rastreia o comportamento de retorno nos períodos subsequentes; os critérios de inclusão, retorno e granularidade são todos configuráveis.
@@ -244,7 +244,7 @@ Arraste qualquer uma dessas dimensões do painel Componentes para uma [[!UICONTR
 
 >[!NOTE]
 >
->Como os navegadores modernos reduziram os detalhes na sequência Usuário-Agente, valores completos e precisos dependem da coleta das [Dicas do cliente do usuário-agente](https://experienceleague.adobe.com/pt-br/docs/experience-platform/collection/use-cases/client-hints) na configuração do Web SDK.
+>Como os navegadores modernos reduziram os detalhes na sequência Usuário-Agente, valores completos e precisos dependem da coleta das [Dicas do cliente do usuário-agente](https://experienceleague.adobe.com/en/docs/experience-platform/collection/use-cases/client-hints) na configuração do Web SDK.
 
 +++
 
@@ -266,7 +266,7 @@ A exploração do Funnel no GA4 define uma sequência de etapas e mede a conclus
 
 No Analysis Workspace, use a visualização [**[!UICONTROL Fallout]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md):
 
-1. Selecione o ícone Visualizações e arraste uma visualização **[!UICONTROL Fallout]** para a tela.
+1. Select o ícone Visualizações e arraste uma visualização **[!UICONTROL Fallout]** para a tela.
 2. Arraste a dimensão, métrica ou segmento que representa sua primeira etapa para o primeiro slot **[!UICONTROL Adicionar ponto de contato]**.
 3. Continue adicionando um ponto de contato para cada etapa subsequente da sequência.
 
@@ -280,7 +280,7 @@ A Exploração de caminho do GA4 (Universal Analytics chamado de Fluxo de usuár
 
 No Analysis Workspace, use a visualização [**[!UICONTROL Fluxo]**](/help/analysis-workspace/visualizations/c-flow/flow.md):
 
-1. Selecione o ícone Visualizações e arraste uma visualização de **[!UICONTROL Fluxo]** para a tela.
+1. Select o ícone Visualizações e arraste uma visualização de **[!UICONTROL Fluxo]** para a tela.
 2. Arraste um valor da dimensão para a qual você deseja direcionar (por exemplo, um valor de **[!UICONTROL Página]** ou **[!UICONTROL Tipo de evento]**) no centro do fluxo.
 3. A visualização mostra o que os usuários fizeram antes e depois desse ponto.
 
@@ -294,7 +294,7 @@ A exploração da sobreposição de segmentos do GA4 mostra como vários segment
 
 No Analysis Workspace, use a visualização [**[!UICONTROL Venn]**](/help/analysis-workspace/visualizations/venn.md):
 
-1. Selecione o ícone Visualizações e arraste uma visualização **[!UICONTROL Venn]** para a tela.
+1. Select o ícone Visualizações e arraste uma visualização **[!UICONTROL Venn]** para a tela.
 2. Arraste até três segmentos do painel Componentes para a visualização.
 
 O diagrama de Venn mostra os tamanhos das interseções e a [[!UICONTROL Tabela de forma livre]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md) abaixo dele mostra os dados subjacentes.
@@ -307,7 +307,7 @@ A exploração de coorte do GA4 agrupa usuários por uma característica compart
 
 No Analysis Workspace, use a visualização [**[!UICONTROL Tabela de coorte]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md):
 
-1. Selecione o ícone Visualizações e arraste uma **[!UICONTROL Tabela de coorte]** para a tela.
+1. Select o ícone Visualizações e arraste uma **[!UICONTROL Tabela de coorte]** para a tela.
 2. Arraste a métrica **[!UICONTROL Pessoas]** para os campos de Critérios de Inclusão e de Retorno.
 3. Selecione **[!UICONTROL Criar]**.
 
@@ -404,7 +404,7 @@ No Analysis Workspace:
 
 A **Taxa de rejeição** do GA4 é a porcentagem de sessões que não foram envolvidas (menos de 10 segundos, nenhum evento principal, menos de 2 exibições de página). É o inverso da Taxa de engajamento.
 
-A métrica **[!UICONTROL Taxa de rejeição]** da Customer Journey Analytics usa uma definição diferente por padrão e pode ser configurada por visualização de dados. Essas diferenças produzem números materialmente diferentes que medem comportamentos diferentes.
+A Customer Journey Analytics não fornece uma métrica **[!UICONTROL Taxa de rejeição]** pronta para uso. É possível configurar uma definição de uma métrica de taxa de rejeição por visualização de dados.
 
 Para aproximar a taxa de rejeição do GA4 no Customer Journey Analytics, crie uma métrica de Taxa de envolvimento e inverta-a com uma segunda métrica calculada definida como `1 - Engagement Rate`. Consulte [Sessões envolvidas](compare-data.md#engagement-rate) para obter a compilação passo a passo.
 
