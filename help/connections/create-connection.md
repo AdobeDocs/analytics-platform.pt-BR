@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # Criar ou editar uma conexão {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ Todos os conjuntos de dados e tipos de conjunto de dados possuem [configuraçõe
 
 #### Conjunto de dados de evento {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="Habilitar filtragem de linhas"
->abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos que correspondem às regras de inclusão são ingeridos. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nos filtros se aplicam somente aos novos dados ingeridos após a alteração e não afetam retroativamente os dados ingeridos anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="Campo"
->abstract="Select um campo do conjunto de dados a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="Condição"
->abstract="Selecione um operador. O operador é usado para validar o campo selecionado em relação aos valores."
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="Valores"
->abstract="Insira um ou mais valores. O valor exato da string é usado. Use uma vírgula para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição."
 
 As configurações específicas de um conjunto de dados de evento dependem do tipo de conexão.
 
@@ -791,43 +770,67 @@ No caso de um conjunto de dados de evento em uma conexão baseada em contas, voc
 
 ##### Habilitar filtragem de linhas
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="Habilitar filtragem de linhas"
+>abstract="Os filtros de linhas determinam quais eventos são ingeridos no Customer Journey Analytics. Somente os eventos correspondentes são assimilados; todos os outros são permanentemente excluídos e indisponíveis para relatórios, segmentação ou análise.<ul><li>Você pode criar até 10 filtros.</li><li> As alterações nas condições se aplicam somente aos novos dados e não afetam retroativamente os dados assimilados anteriormente nem acionam um preenchimento retroativo histórico.</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="Campo"
+>abstract="Select um campo do conjunto de dados a ser usado para a condição. Você pode usar qualquer campo de qualquer tipo."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="Condição"
+>abstract="Selecione um operador. O operador é usado para validar o campo selecionado em relação aos valores."
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="Valores"
+>abstract="Insira um ou mais valores. O valor exato da string é usado. Use uma vírgula para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição."
+
+A filtragem de linhas limita a quantidade de dados assimilados de um conjunto de dados de evento, o que restringe os dados disponíveis no container de eventos do Customer Journey Analytics para relatórios e análise. Considere a filtragem de linhas quando não quiser que dados específicos de um conjunto de dados de evento estejam disponíveis no Customer Journey Analytics.
+
 {{release-limited-testing-section}}
 
 Para determinar quais eventos são assimilados no Customer Journey Analytics, ative a filtragem de linhas. Somente os eventos que correspondem às suas condições são assimilados. Todos os outros eventos são excluídos permanentemente e não estão disponíveis para relatórios, segmentação ou análise no Customer Journey Analytics.
 
 * Você pode criar até 10 condições.
-* As alterações nas condições na filtragem de linha se aplicam apenas aos novos dados assimilados após a alteração e não afetam os dados assimilados anteriormente de forma retroativa nem acionam um preenchimento retroativo histórico.
+* As alterações nas condições na filtragem de linha se aplicam aos novos dados assimilados após a alteração e não afetam os dados anteriores nem acionam um preenchimento retroativo histórico.
 
 >[!CAUTION]
 >
 >Use a filtragem de linhas com cuidado. As linhas excluídas durante a assimilação não podem ser recuperadas com a remoção do filtro. A recuperação de dados históricos excluídos requer um preenchimento retroativo completo.
 >
 
+Para habilitar a filtragem de linhas, selecione **[!UICONTROL Habilitar filtragem de linhas]**. Em seguida, você pode adicionar, modificar, combinar e excluir condições.
+
+![Habilitar filtragem de linha](./assets/enable-row-filtering.png)
+
+* Para adicionar uma condição:
+
+  1. Selecione ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
+  1. Forneça detalhes sobre a condição.
+     1. Para selecionar um campo dos dados do evento, use o menu suspenso **[!UICONTROL Campo]**. Todos os campos definidos no esquema associado ao conjunto de dados do evento estão disponíveis para seleção.
+     1. Para selecionar um operador, use o menu suspenso **[!UICONTROL Operador]**. Você pode selecionar entre:
+        * **[!UICONTROL Igual]**. Incluir linhas nas quais o campo selecionado é igual ao valor especificado.
+        * **[!UICONTROL Igual a qualquer um de]**. Incluir linhas nas quais o campo selecionado é igual a qualquer um dos valores especificados.
+        * **[!UICONTROL Não é igual]**. Incluir linhas nas quais o campo selecionado não é igual ao valor especificado.
+        * **[!UICONTROL Não é igual a nenhum de]**. Incluir linhas nas quais o campo selecionado não é igual a nenhum dos valores especificados.
+     1. Insira um ou mais valores. Os valores exatos da string são usados. Use vírgula (`,`) para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição. Uma ![Marca de seleção](/help/assets/icons/Checkmark.svg) verde indica uma entrada válida.
+
+* Para excluir uma condição:
+
+  * Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro da condição.
+
+* Para combinar condições:
+
+  * Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select o operador para alternar entre os valores.
+
 Depois de salvar a conexão, a filtragem de linhas que está ativada para qualquer conjunto de dados de evento é aplicada às novas linhas que são assimiladas a partir desse momento. As linhas assimiladas atuais já no Customer Journey Analytics não são atualizadas.
 
 Os dados históricos assimilados existentes não são reprocessados automaticamente. Se as condições de filtragem de linha precisarem ser aplicadas aos dados históricos, um preenchimento retroativo do conjunto de dados será necessário. Por enquanto, os preenchimentos retroativos históricos exigem a assistência da Engenharia do e os clientes não podem iniciar preenchimentos retroativos históricos diretamente.
-
-
-![Habilitar filtragem de linha](./assets/enable-row-filtering.png)
-Para adicionar uma condição:
-
-1. Selecione ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
-1. Forneça detalhes sobre a condição.
-   1. Para selecionar um campo dos dados do evento, use o menu suspenso **[!UICONTROL Campo]**. Todos os campos definidos no esquema associado ao conjunto de dados do evento estão disponíveis para seleção.
-   1. Para selecionar um operador, use o menu suspenso **[!UICONTROL Operador]**. Você pode selecionar entre:
-      * **[!UICONTROL Igual]**. Incluir linhas nas quais o campo selecionado é igual ao valor especificado.
-      * **[!UICONTROL Igual a qualquer um de]**. Incluir linhas nas quais o campo selecionado é igual a qualquer um dos valores especificados.
-      * **[!UICONTROL Não é igual]**. Incluir linhas nas quais o campo selecionado não é igual ao valor especificado.
-      * **[!UICONTROL Não é igual a nenhum de]**. Incluir linhas nas quais o campo selecionado não é igual a nenhum dos valores especificados.
-   1. Insira um ou mais valores. Os valores exatos da string são usados. Use vírgula (`,`) para separar valores. Cada valor separado por vírgula é considerado distinto e é incluído na condição. Uma ![Marca de seleção](/help/assets/icons/Checkmark.svg) verde indica uma entrada válida.
-
-Para excluir uma condição:
-
-* Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) dentro da condição.
-
-Para combinar condições:
-
-* Cada condição adicional é unida à condição anterior com um operador: **[!UICONTROL AND]** ou **[!UICONTROL OR]**. Select o operador para alternar entre os valores.
 
 #### Conjunto de dados Perfil
 
@@ -998,7 +1001,7 @@ Para ver um mapa dos relacionamentos entre os conjuntos de dados que fazem parte
 
 ![Mapa de conexão](assets/connectionmap.png)
 
-Este mapa ajuda você a entender melhor como definiu sua conexão. E como você configurou a relação entre seu evento, perfil, pesquisa e conjuntos de dados de resumo, usando contêineres e identificadores.
+Este mapa ajuda você a entender como definiu sua conexão. E como você configurou a relação entre seu evento, perfil, pesquisa e conjuntos de dados de resumo, usando contêineres e identificadores.
 
 
 ## Usar campos numéricos como chaves de pesquisa e valores de pesquisa {#numeric}
