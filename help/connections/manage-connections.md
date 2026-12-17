@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 86%
+source-wordcount: '7300'
+ht-degree: 83%
 ---
 # Gerenciar conexões {#manage-connections}
 
@@ -83,14 +84,14 @@ As seguintes colunas ou ícones estão disponíveis na tabela.
 | ![Informações](/help/assets/icons/InfoOutline.svg) | Para exibir informações sobre [!UICONTROL Conjuntos de dados incluídos], [!UICONTROL Sandbox], [!UICONTROL Proprietário] e muito mais, selecione ![Informações](/help/assets/icons/InfoOutline.svg) ao lado do nome da conexão.<p>Uma janela pop-up exibe detalhes sobre o conjunto de dados. <p>![Janela pop-up de informações da conexão](assets/connection-info-popup.png) |
 | ![Visualização de dados](/help/assets/icons/DataAdd.svg) | Para [criar uma exibição de dados](#create-a-data-view) para a conexão, selecione ![Exibição de dados](/help/assets/icons/DataAdd.svg). Esse ícone só é exibido quando nenhuma exibição de dados já está associada à conexão. |
 | ![Mais](/help/assets/icons/More.svg) | Selecione ![Mais](/help/assets/icons/More.svg) para abrir um menu de contexto. Você pode selecionar: <p>![Editar](/help/assets/icons/Edit.svg) **[!UICONTROL Editar]** para [editar](#edit-a-connection) uma conexão.<p>![Excluir](/help/assets/icons/Delete.svg) **[!UICONTROL Excluir]** para [excluir](#delete-a-connection) uma conexão.<p>![Visualização de dados](/help/assets/icons/DataAdd.svg) **[!UICONTROL Criar nova visualização de dados]** para [criar uma nova visualização de dados](#create-a-data-view) para a conexão.<p>![GraphPathing](/help/assets/icons/GraphPathing.svg) **[!UICONTROL Mapa de conexão]** para exibir um [mapa de conexão](#map-a-connection) para a conexão. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Tipo de conexão &#x200B;]** | O tipo de conexão: com base em **[!UICONTROL Pessoa]** ou em **[!UICONTROL Conta]**. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Tipo de conexão ]** | O tipo de conexão: com base em **[!UICONTROL Pessoa]** ou em **[!UICONTROL Conta]**. |
 | **[!UICONTROL Conjuntos de dados]** | Um ou mais links para os conjuntos de dados que fazem parte da conexão. É possível selecionar o hiperlink do conjunto de dados para exibi-lo na conexão. Se mais conjuntos de dados fizerem parte da conexão selecionada, selecione **[!UICONTROL +*x* mais]** para mostrar um painel **[!UICONTROL Conjuntos de dados incluídos]**. Este painel mostra links para todos os conjuntos de dados e uma opção para ![Pesquisar](/help/assets/icons/Search.svg) pesquisar conjuntos de dados específicos que fazem parte da conexão.<p>![Conjuntos de dados incluídos](assets/datasets-included.png)<p>Selecione o nome de um conjunto de dados para abri-lo na interface da Experience Platform em uma nova guia. |
 | **[!UICONTROL Sandbox]** | A [sandbox da Adobe Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sandbox/home) da qual essa conexão obtém seus conjuntos de dados. Você seleciona esta sandbox ao criar a conexão. Não é possível alterar a sandbox depois que uma conexão é salva. |
 | **[!UICONTROL Proprietário]** | A pessoa que criou a conexão. |
-| **[!UICONTROL Importar novos dados]** | O status da importação de novos dados para conjuntos de dados: <p>![Status verde](assets/status-green.svg) **[!UICONTROL _x _Ligado]**&#x200B;para conjuntos de dados configurados para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para conjuntos de dados não configurados para importar novos dados. |
+| **[!UICONTROL Importar novos dados]** | O status da importação de novos dados para conjuntos de dados: <p>![Status verde](assets/status-green.svg) **[!UICONTROL _x _Ligado]**para conjuntos de dados configurados para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para conjuntos de dados não configurados para importar novos dados. |
 | **[!UICONTROL Data de criação]** | O carimbo de data e hora em que a conexão foi criada. |
 | **[!UICONTROL Última modificação]** | O carimbo de data e hora da última atualização da conexão. |
-| **[!UICONTROL Dados de preenchimento retroativo]** | O status para dados de preenchimento retroativo em conjuntos de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha entre conjuntos de dados,<p>![Status laranja](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de processamentos de preenchimentos retroativos em conjuntos de dados,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos para conjuntos de dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo seja definido para os conjuntos de dados na conexão. |
+| **[!UICONTROL Dados de preenchimento retroativo]** | O status para dados de preenchimento retroativo em conjuntos de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha entre conjuntos de dados,<p>![Status laranja](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de processamentos de preenchimentos retroativos em conjuntos de dados,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos para conjuntos de dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo seja definido para os conjuntos de dados na conexão. |
 | **[!UICONTROL Integrações]** | Mostra todos os aplicativos da Experience Platform que estão habilitados com a conexão. |
 | **[!UICONTROL Usar no CJA]** | Mostra se a conexão foi habilitada para uso com o Customer Journey Analytics. |
 
@@ -113,7 +114,7 @@ Para aplicar um filtro à lista de conexões, selecione ![Filtro](/help/assets/i
 | **[!UICONTROL Usar no CJA]** | Selecione **[!UICONTROL Ativado]** para mostrar apenas as conexões habilitadas para uso com o Customer Journey Analytics. Selecione **[!UICONTROL Desativado]** para mostrar apenas as conexões que ainda não estão habilitadas para uso com o Customer Journey Analytics. |
 | **[!UICONTROL Integrações]** | Somente as conexões com integrações selecionadas são exibidas. |
 
-Selecione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar o painel de filtros.
+Select ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar o painel de filtros.
 
 ### Editar uma conexão
 
@@ -307,9 +308,9 @@ A tabela de conjuntos de dados exibe as seguintes colunas para cada conjunto de 
 | **[!UICONTROL Tipo de conjunto de dados]** | O [tipo de conjunto de dados](create-connection.md#dataset-types). O tipo pode ser **[!UICONTROL Evento]**, **[!UICONTROL Perfil]**, **[!UICONTROL Pesquisa]** ou **[!UICONTROL Resumo]**. Um conjunto de dados adhoc ou relacional é identificado por **[!UICONTROL (Adhoc)]** ou **[!UICONTROL (Relational)]**. Por exemplo, **[!UICONTROL Evento (ad hoc)]** ou **[!UICONTROL Pesquisa (relacional)]**. |
 | **[!UICONTROL Compilado]** | Se um conjunto de dados estiver [habilitado para compilação na Interface do Usuário de Conexão](/help/stitching/use-stitching-ui.md), o valor será **[!UICONTROL true]**. Caso contrário, o valor é **[!UICONTROL false]**. Os conjuntos de dados compilados que são o resultado da [solicitação para compilar o procedimento](/help/stitching//use-stitching.md) não são identificados como compilados nesta tabela e, por padrão, têm um valor de **[!UICONTROL false]**. |
 | **[!UICONTROL Esquema]** | O esquema da Experience Platform no qual esse conjunto de dados se baseia. |
-| **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar uma nova importação de dados. |
-| **[!UICONTROL Transformar dados]** | O status de transformação dos conjuntos de dados de pesquisa B2B aplicáveis. Consulte [Transformar conjuntos de dados para pesquisas B2B](transform-datasets-b2b-lookups.md) para obter mais informações.<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;para conjuntos de dados aplicáveis habilitados para transformação, <p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para conjuntos de dados aplicáveis não habilitados para transformação e<p>**[!UICONTROL N/D]** para todos os outros conjuntos de dados, não aplicável para transformação. |
-| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso os preenchimentos retroativos não estejam configurados. |
+| **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar uma nova importação de dados. |
+| **[!UICONTROL Transformar dados]** | O status de transformação dos conjuntos de dados de pesquisa B2B aplicáveis. Consulte [Transformar conjuntos de dados para pesquisas B2B](transform-datasets-b2b-lookups.md) para obter mais informações.<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**para conjuntos de dados aplicáveis habilitados para transformação, <p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para conjuntos de dados aplicáveis não habilitados para transformação e<p>**[!UICONTROL N/D]** para todos os outros conjuntos de dados, não aplicável para transformação. |
+| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso os preenchimentos retroativos não estejam configurados. |
 
 >[!IMPORTANT]
 >
@@ -330,12 +331,12 @@ Quando nenhum conjunto de dados individual é selecionado na tabela de conjuntos
 | **[!UICONTROL Descrição da conexão]** | Uma descrição mais detalhada que descreve o propósito desta conexão. |
 | **[!UICONTROL Sandbox]** | A [sandbox da Adobe Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/sandbox/home) da qual essa conexão obtém seus conjuntos de dados. Você seleciona esta sandbox ao criar a conexão. Não é possível alterar a sandbox depois que uma conexão é salva. |
 | **[!UICONTROL ID da conexão]** | Um identificador gerado para a conexão. Você pode usar a opção ![Copiar](/help/assets/icons/Copy.svg) para copiar o valor. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Tipo de ID primária &#x200B;]** | O tipo de ID primária da conexão: **[!UICONTROL Pessoa]** para uma conexão baseada em pessoas ou **[!UICONTROL Conta]** para uma conexão baseada em contas. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Containers &#x200B;]** | Os containers configurados para a conexão. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Tipo de ID primária ]** | O tipo de ID primária da conexão: **[!UICONTROL Pessoa]** para uma conexão baseada em pessoas ou **[!UICONTROL Conta]** para uma conexão baseada em contas. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL Containers ]** | Os containers configurados para a conexão. |
 | **[!UICONTROL Visualizações de dados usando conexão]** | As visualizações de dados que usam esta conexão. |
-| **[!UICONTROL Importar novos dados]** | O status da importação de novos dados para conjuntos de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;para quantos conjuntos de dados estão configurados para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para quantos conjuntos de dados a nova importação de dados está desativada. |
-| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo para conjuntos de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha entre conjuntos de dados,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de processamentos de preenchimentos retroativos em conjuntos de dados,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos para conjuntos de dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo seja definido para os conjuntos de dados na conexão. |
-| **[!UICONTROL Transformar dados]** | O status de transformação dos conjuntos de dados de pesquisa B2B aplicáveis. Consulte [Transformar conjuntos de dados para pesquisas B2B](transform-datasets-b2b-lookups.md) para obter mais informações.<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;para o número de conjuntos de dados habilitados para transformação. |
+| **[!UICONTROL Importar novos dados]** | O status da importação de novos dados para conjuntos de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**para quantos conjuntos de dados estão configurados para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** para quantos conjuntos de dados a nova importação de dados está desativada. |
+| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo para conjuntos de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha entre conjuntos de dados,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de processamentos de preenchimentos retroativos em conjuntos de dados,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos para conjuntos de dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]** caso nenhum preenchimento retroativo seja definido para os conjuntos de dados na conexão. |
+| **[!UICONTROL Transformar dados]** | O status de transformação dos conjuntos de dados de pesquisa B2B aplicáveis. Consulte [Transformar conjuntos de dados para pesquisas B2B](transform-datasets-b2b-lookups.md) para obter mais informações.<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**para o número de conjuntos de dados habilitados para transformação. |
 | **[!UICONTROL Criado por]** | O nome da pessoa que criou a conexão. |
 | **[!UICONTROL Última modificação]** | O carimbo de data/hora da última alteração feita na conexão. |
 | **[!UICONTROL Modificado pela última vez por]** | O nome da última pessoa que modificou a conexão. |
@@ -346,8 +347,8 @@ Quando uma linha do conjunto de dados é selecionada na tabela de conjuntos de d
 
 | Detalhes | Descrição |
 | --- | --- |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID da conta global &#x200B;]** | A identidade que você especificou como a ID de conta global da conexão. Aplica-se somente a uma conexão baseada em contas para a qual um container de conta global foi configurado. |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID da conta &#x200B;]** | A identidade que você especificou como a ID de conta da conexão. Aplica-se somente a uma conexão baseada em contas para a qual nenhum container de conta global foi configurado. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID da conta global ]** | A identidade que você especificou como a ID de conta global da conexão. Aplica-se somente a uma conexão baseada em contas para a qual um container de conta global foi configurado. |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL ID da conta ]** | A identidade que você especificou como a ID de conta da conexão. Aplica-se somente a uma conexão baseada em contas para a qual nenhum container de conta global foi configurado. |
 | **[!UICONTROL ID de pessoa]** | A identidade especificada como a ID de pessoa da conexão. |
 | **[!UICONTROL Chave]** | A chave especificada para um conjunto de dados de pesquisa. |
 | **[!UICONTROL Chave correspondente]** | A chave correspondente especificada para um conjunto de dados de pesquisa. |
@@ -358,8 +359,8 @@ Quando uma linha do conjunto de dados é selecionada na tabela de conjuntos de d
 | **[!UICONTROL Lotes adicionados]** | O número de lotes adicionados a uma conexão. |
 | **[!UICONTROL Registros excluídos]** | O número de registros do conjunto de dados (linhas) removidos de uma conexão durante o intervalo de datas selecionado. |
 | **[!UICONTROL Última adição]** | O carimbo de data e hora do último lote adicionado a uma conexão. |
-| **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**&#x200B;se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
-| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**&#x200B;para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**&#x200B;para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**&#x200B;para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]**, caso nenhum preenchimento retroativo tenha sido configurado.<p>Para mostrar uma caixa de diálogo com uma visão geral dos preenchimentos retroativos anteriores do conjunto de dados, selecione <img src="./assets/pastbackfill.svg" alt="Preenchimentos retroativos anteriores" width="15"/> **[!UICONTROL Preenchimentos retroativos anteriores]**. |
+| **[!UICONTROL Importar novos dados]** | O status de importação de novos dados para o conjunto de dados: <p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _Ativado]**se o conjunto de dados estiver configurado para importar novos dados e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _x Desativado_]** se o conjunto de dados estiver configurado para não importar novos dados. |
+| **[!UICONTROL Dados de preenchimento retroativo]** | O status dos dados de preenchimento retroativo do conjunto de dados.<p>![Status vermelho](assets/status-red.svg)   **[!UICONTROL _x _preenchimentos retroativos com falha]**para o número de preenchimentos retroativos com falha,<p>![Status vermelho](assets/status-orange.svg)   **[!UICONTROL _x _processamento de preenchimentos retroativos]**para o número de preenchimentos retroativos em processamento,<p>![Status verde](assets/status-green.svg)   **[!UICONTROL _x _preenchimentos retroativos concluídos]**para o número de preenchimentos retroativos concluídos e<p>![Status cinza](assets/status-gray.svg)   **[!UICONTROL _Desativado_]**, caso nenhum preenchimento retroativo tenha sido configurado.<p>Para mostrar uma caixa de diálogo com uma visão geral dos preenchimentos retroativos anteriores do conjunto de dados, selecione <img src="./assets/pastbackfill.svg" alt="Preenchimentos retroativos anteriores" width="15"/> **[!UICONTROL Preenchimentos retroativos anteriores]**. |
 | **[!UICONTROL Tipo de fonte de dados]** | Tipo de fonte de dados, conforme definido quando o conjunto de dados foi adicionado à conexão. |
 | **[!UICONTROL Tipo de conjunto de dados]** | O [tipo de conjunto de dados](create-connection.md#dataset-types). O tipo pode ser **[!UICONTROL Evento]**, **[!UICONTROL Perfil]**, **[!UICONTROL Pesquisa]** ou **[!UICONTROL Resumo]**. Um conjunto de dados adhoc ou relacional é identificado por **[!UICONTROL (Adhoc)]** ou **[!UICONTROL (Relational)]**. Por exemplo, **[!UICONTROL Evento (ad hoc)]** ou **[!UICONTROL Pesquisa (relacional)]**. |
 | **[!UICONTROL Esquema]** | O esquema da Adobe Experience Platform no qual esse conjunto de dados se baseia. |
@@ -469,22 +470,22 @@ Quando uma linha do conjunto de dados é selecionada na tabela de conjuntos de d
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="Linhas relatáveis principais do perfil do empresário"
 >abstract="O número total de linhas relatáveis de perfil de empresa disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação ao mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="Linhas relatáveis históricas de perfil de empresa"
 >abstract="O número total de linhas relatáveis de perfil de empresa disponíveis durante um período superior aos últimos 13 meses no mês atual, com uma variação percentual em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="Linhas relatáveis principais do perfil de empresa"
 >abstract="As linhas relatáveis principais do perfil de empresa são valores instantâneos, não totais agregados. Esses valores são atualizados dinamicamente com base no último mês do intervalo de datas selecionado. Os valores refletem o instantâneo do mês selecionado."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="Linhas relatáveis históricas do perfil de empresa"
 >abstract="As linhas relatáveis históricas do perfil de empresa são valores instantâneos, não totais agregados. Esses valores são atualizados dinamicamente com base no último mês do intervalo de datas selecionado. Os valores refletem o instantâneo do mês selecionado."
 
@@ -512,26 +513,25 @@ Essa interface ajuda você a determinar se o uso do Customer Journey Analytics e
 
 Para cada módulo ao qual você tem direito, uma seção que pode ser recolhida está disponível com detalhes de uso.
 
-### Uso do CJA
+### Uso do Customer Journey Analytics
 
-A interface de **[!UICONTROL Uso do CJA]** usa as seguintes métricas:
+
+A interface de **[!UICONTROL uso do Customer Journey Analytics]** usa as seguintes métricas:
 
 | Nome da métrica | Descrição |
 |---|---|
-| **Linhas relatáveis históricas** | Contagem de linhas para um período anterior a 13 meses. |
-| **Principais linhas relatáveis** | Contagem de linhas dos últimos 13 meses. |
+| **Linhas reportáveis de dados principais** | Contagem de linhas dos últimos 13 meses. |
+| **Linhas de capacidade de dados estendida** | Contagem de linhas disponíveis por um período superior a 13 meses. |
+| **Linhas assimiladas** | Quantas linhas são assimiladas por um período específico. |
 | **Volume de dados principais** | Quantidade total de dados armazenados em disco. |
 | **Tamanho médio das linhas** | Quantidade média de armazenamento consumido para cada linha de dados assimilados e armazenados. |
-| **Linhas assimiladas** | Quantas linhas foram assimiladas para o período especificado. |
-| **Linhas relatáveis** | Quantas linhas de dados você possui como parte da conexão no período especificado. |
-| **Linhas cumulativas** | Quantas linhas foram assimiladas até o mês especificado. |
 
 >[!NOTE]
 >
 >Desde julho de 2024, os dados são coletados para os registros principal, histórico e total. Entre em contato com o gerente da conta para obter dados históricos anteriores.
 >
 
-A interface **[!UICONTROL Uso do CJA]** consiste em dois painéis:
+A interface **[!UICONTROL Uso do Customer Journey Analytics]** consiste em dois painéis:
 
 * O painel **[!UICONTROL Métricas de uso principais]**, que exibe:
 
@@ -583,7 +583,7 @@ A interface **[!UICONTROL Uso do CJA]** consiste em dois painéis:
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
 
   +++
@@ -608,8 +608,8 @@ A interface **[!UICONTROL Uso do Content Analytics]** consiste em dois painéis:
 
   * Duas visualizações de resumo que exibem o total e o percentual do mês anterior para:
 
-    * **[!UICONTROL Linhas Relatáveis Principais Do Analytics Principal]**. O número total de linhas específicas do Content Analytics disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação com o mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024.
-    * **Linhas mensais do Content Analytics**. Rastreia o número de linhas do Content Analytics disponíveis para relatórios. Linhas relatáveis são as linhas assimiladas menos as linhas que são ignoradas e excluídas durante a assimilação. As linhas relatáveis servem como uma métrica principal para cobrança e uso de dados.
+    * **[!UICONTROL Principais linhas reportáveis do Analytics principal]**. O número total de linhas específicas do Content Analytics disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação com o mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024.
+    * **[!UICONTROL Linhas mensais do Content Analytics]**. Rastreia o número de linhas do Content Analytics disponíveis para relatórios. Linhas relatáveis são as linhas assimiladas menos as linhas que são ignoradas e excluídas durante a assimilação. As linhas relatáveis servem como uma métrica principal para cobrança e uso de dados.
 
   * Uma visualização de barra vertical empilhada que mostra as **[!UICONTROL Linhas Principais do Content Analytics]** dos últimos 13 meses.
 
@@ -640,40 +640,44 @@ A interface **[!UICONTROL Uso do Content Analytics]** consiste em dois painéis:
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
   +++
 
 
-### Uso do CJA B2B Edition
+### Uso do Customer Journey Analytics B2B Edition
 
-A interface de **[!UICONTROL Uso do CJA B2B edition]** usa as seguintes métricas:
+A interface de **[!UICONTROL Uso do Customer Journey Analytics B2B edition]** usa as seguintes métricas:
 
 | Nome da métrica | Descrição |
 |---|---|
-| **BPP Relatável Principal** | O número total de linhas reportáveis de perfil de empresário disponíveis nos últimos 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior.  Por exemplo, em 1.º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento de janeiro de 2023 a janeiro de 2024. |
-| **BPP Histórico Relatável** | O número total de linhas reportáveis de perfil de empresário disponíveis durante um período superior a 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023. |
+| **Principais perfis empresariais reportáveis** | O número total de linhas reportáveis de perfil de empresário disponíveis nos últimos 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior.  Por exemplo, em 1.º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento de janeiro de 2023 a janeiro de 2024. |
+| **Perfis históricos de empresários reportáveis** | O número total de linhas reportáveis de perfil de empresário disponíveis durante um período superior a 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023. |
+
+>[!IMPORTANT]
+>
+>Os números de perfis de empresários relatados são a soma dos perfis de empresários para cada conexão. os perfis empresariais não são desduplicados em conexões, mas são aditivos.
 
 >[!NOTE]
 >
 >Desde julho de 2024, os dados são coletados para os registros principal, histórico e total. Entre em contato com o gerente da conta para obter dados históricos anteriores.
 >
 
-A interface **[!UICONTROL Uso do CJA B2B edition]** consiste em um painel que mostra subpainéis para:
+A interface **[!UICONTROL Uso do Customer Journey Analytics B2B edition]** consiste em um painel que mostra subpainéis para:
 
-+++ BPP reportável principal
++++ Principais perfis de empresários reportáveis.
 
-O subpainel **[!UICONTROL PRINCIPAIS BPP]** reportáveis mede o número total de registros mensais principais de perfis empresariais reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
+O subpainel **[!UICONTROL Principais perfis empresariais reportáveis]** mede o número total de registros principais mensais de perfis empresariais reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
 
-Você pode passar o mouse sobre pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam a **[!UICONTROL BPP Relatável Principal]** e **[!UICONTROL BPP Relatável Histórico]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
+Você pode passar o mouse sobre os pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam aos **[!UICONTROL perfis empresariais Principais reportáveis]** e **[!UICONTROL perfis empresariais Históricos reportáveis]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
 
 +++
 
-+++ BPP histórico reportável.
++++ Perfis históricos de empresários reportáveis.
 
-O subpainel **[!UICONTROL BPP histórico reportável]** mede o número total de registros mensais históricos de perfis de empresários reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
+O subpainel **[!UICONTROL Perfis históricos de empresários que devem ser relatados]** mede o número total de registros mensais de perfis históricos de empresários que devem ser relatados adicionados ao sistema a cada mês, fornecendo à insight taxas de assimilação e crescimento de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
 
-Você pode passar o mouse sobre pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam a **[!UICONTROL BPP Relatável Principal]** e **[!UICONTROL BPP Relatável Histórico]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
+Você pode passar o mouse sobre os pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam aos **[!UICONTROL perfis empresariais Principais reportáveis]** e **[!UICONTROL perfis empresariais Históricos reportáveis]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
 
 +++
 
@@ -688,14 +692,31 @@ Para meses anteriores a setembro de 2024, os dados foram coletados no nível do 
   | Opções de **[!UICONTROL Exibir por]** | Opções de **[!UICONTROL Detalhar por]** |
   |---|---|
   | **[!UICONTROL Conexão]** | **[!UICONTROL -]** e **[!UICONTROL Conjunto de dados]** |
-  | **[!UICONTROL Conjunto de dados]** | **[!UICONTROL -]** |
   | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
   | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
 +++
 
+
+#### Relatar perfis empresariais para uma conexão
+
+Você pode obter perfis aproximados de empresários para uma única conexão no Analysis Workspace por meio de um relatório simples.
+
+1. Use uma visualização de dados que contenha todos os eventos para uma única conexão sem filtros de evento aplicados.
+1. Crie uma tabela de forma livre.
+   1. Use a dimensão **[!UICONTROL Mês]**.
+   1. Use a métrica **[!UICONTROL Pessoas]**.
+   1. Aplique uma segmentação por conjunto de dados para ver os perfis empresariais por conjunto de dados.
+
+
+   ![Projeto do Workspace para relatar perfis empresariais em uma única conexão](assets/report-bpp-connection.png)
+
+A métrica mensal **[!UICONTROL Pessoas]** corresponde aos perfis empresariais porque:
+
+* Em uma conexão baseada em conta, quando os dados são assimilados, uma ID exclusiva é criada para cada par de conta + pessoa encontrado no conjunto de dados do evento. Esse par conta + pessoa é usado como o identificador de pessoa para a métrica pessoas. Se uma ID de pessoa estiver vinculada a duas contas diferentes, ela será tratada como duas pessoas.
+* O Analysis Workspace relata apenas as contagens de eventos e a cobrança da Adobe só verifica os conjuntos de dados do evento.
 
 ### Uso de streaming de mídia
 
@@ -748,7 +769,7 @@ A interface **[!UICONTROL Uso de Mídia de Streaming]** consiste em dois painéi
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
   +++
 
