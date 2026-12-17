@@ -18,15 +18,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '2073'
-ht-degree: 9%
+source-wordcount: '2077'
+ht-degree: 8%
 ---
 
 # Configurar uma visualização de matriz
 
-A visualização de matriz é uma grade de valores que mostra como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam entre si. Cada célula mostra a interseção do item de dimensão da linha com o item de dimensão da coluna.
+A visualização de matriz é uma grade de valores que mostra como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam entre si. Cada célula mostra a interseção de um item de dimensão de linha e um item de dimensão de coluna.
 
 ![Visualização de matriz](assets/matrix-overview.png)
 
@@ -54,7 +54,7 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 
    | Campo | Função |
    |---------|----------|
-   | [!UICONTROL **Tipo de matriz**] | Se a visualização de Matriz mostra a contagem de sobreposição ou a intensidade da correlação. Algumas configurações estão disponíveis somente para um tipo.<ul><li>[!UICONTROL **Contagem de sobreposição**]: cada célula mostra o quanto o item de dimensão de linha e o item de dimensão de coluna se sobrepõem, como o valor da métrica selecionada.</li><li>[!UICONTROL **Intensidade da correlação**]: cada célula mostra a proximidade entre a métrica selecionada para o item de dimensão de linha e a tendência do item de dimensão de coluna ao longo do tempo.</li></ul><p>Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
+   | [!UICONTROL **Tipo de matriz**] | Se a visualização de Matriz mostra a contagem de sobreposição ou a intensidade da correlação. Algumas configurações estão disponíveis somente para um tipo.<ul><li>[!UICONTROL **Contagem de sobreposição**]: cada célula mostra o quanto o item de dimensão de linha e o item de dimensão de coluna se sobrepõem, como o valor da métrica selecionada.</li><li>[!UICONTROL **Intensidade da correlação**]: cada célula mostra a proximidade entre o item de dimensão de linha e a tendência do item de dimensão de coluna ao longo do tempo para a métrica selecionada.</li></ul><p>Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](#understand-overlap-count-and-correlation-strength).</p><!-- FOLLOW-UP: Placeholder. The field name, its options, its position in the build settings, and the default type are TBD. --> |
    | [!UICONTROL **Dimensão da linha**] | A dimensão cujos itens aparecem como linhas na Matriz. |
    | [!UICONTROL **Dimensão da coluna**] | A dimensão cujos itens aparecem como colunas na Matriz. <p>Se você selecionar a mesma dimensão para as dimensões de linha e de coluna, a visualização de matriz comparará os itens de dimensão entre si. Por exemplo, se ambas as dimensões forem _Tipo de Dispositivo_, cada célula mostrará a sobreposição ou correlação entre dois tipos de dispositivo, como _Celular_ e _Tablet_. Os valores acima e abaixo da diagonal se espelham.</p> |
    | [!UICONTROL **Métrica**] | A métrica que cada célula mostra para a combinação de seu item de dimensão de linha e item de dimensão de coluna.<ul><li>**Contagem de sobreposição:** a métrica é calculada para as pessoas, sessões ou eventos (dependendo do contêiner) que tinham o item de dimensão de linha e o item de dimensão de coluna. Com o container Pessoa ou Sessão, isso inclui todos os eventos dessas pessoas ou sessões, incluindo eventos com outros itens de dimensão. Para contar as próprias pessoas ou sessões, escolha _Pessoas_ ou _Sessões_.</li><li>**Intensidade da correlação:** a métrica tem tendência ao longo do tempo para cada item de dimensão.</li></ul><p>Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](#understand-overlap-count-and-correlation-strength).</p> |
@@ -62,7 +62,7 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 
 1. (Opcional) Escolha quais itens de dimensão aparecem como linhas ou colunas. Por padrão, a visualização de Matriz mostra os itens de dimensão com os valores mais altos para a métrica selecionada. Para mostrar itens de dimensão específicos ou somente itens de dimensão que correspondam a uma pesquisa:
 
-   1. Select o ícone **Filtro** ![Filtro](/help/assets/icons/Filter.svg) ao lado dos campos [!UICONTROL **Dimensão de linha**] ou [!UICONTROL **Dimensão de coluna**]. O ícone é exibido depois de selecionar uma dimensão. Ele não está disponível para dimensões de tempo, como _Dia_ ou _Semana_.
+   1. Select o ícone **Filtro** ![Filtro](/help/assets/icons/Filter.svg) ao lado do campo [!UICONTROL **Dimensão de linha**] ou do campo [!UICONTROL **Dimensão de coluna**]. O ícone é exibido depois de selecionar uma dimensão. Ele não está disponível para dimensões de tempo, como _Dia_ ou _Semana_.
 
    1. Na caixa de diálogo [!UICONTROL **Pesquisar**], digite uma palavra ou frase em [!UICONTROL **Pesquisar palavra ou frase**].
 
@@ -99,7 +99,7 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="Contagem de sobreposição versus intensidade de correlação"
->abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada para pessoas, sessões ou eventos (dependendo do contêiner) que tinham o item de dimensão de linha e o item de dimensão de coluna. Para pessoas e sessões, isso inclui todos os eventos, não apenas os eventos com esses dois itens de dimensão.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próxima a métrica dos dois itens de dimensão se move ao longo do tempo. Um valor de +1 significa que eles variam na mesma direção, 0 significa que não há relação entre eles e -1 significa que variam em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte.</p>"
+>abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada para pessoas, sessões ou eventos (dependendo do contêiner) que tinham o item de dimensão de linha e o item de dimensão de coluna. Para pessoas e sessões, isso inclui todos os eventos, não apenas os eventos com esses dois itens de dimensão.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próximos os dois itens de dimensão se movem juntos ao longo do tempo para a métrica. Um valor de +1 significa que eles variam na mesma direção, 0 significa que não há relação entre eles e -1 significa que variam em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte.</p>"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -107,7 +107,7 @@ Ao [criar uma visualização de matriz](#build-a-matrix-visualization), você es
 
 * [!UICONTROL **Contagem de sobreposição**]: mostra a quantidade de sobreposição existente para cada item de dimensão de linha com cada item de dimensão de coluna, dentro do contêiner selecionado. Cada célula mostra o valor da métrica selecionada para as pessoas, sessões ou eventos (dependendo do contêiner) que tinham o item de dimensão de linha e o item de dimensão de coluna. Com o container Pessoa ou Sessão, isso inclui todos os eventos dessas pessoas ou sessões, incluindo eventos com outros itens de dimensão. Para alterar quais pessoas, sessões ou eventos contam como sobreposição, altere a configuração [!UICONTROL **Contêiner**]. Para obter mais informações, consulte [Criar uma visualização de matriz](#build-a-matrix-visualization).
 
-* [!UICONTROL **Intensidade da correlação**]: mostra o quão perto a métrica selecionada para cada item de dimensão de linha e cada item de dimensão de coluna se move juntos no intervalo de datas do painel, como uma correlação linear de -1 a +1. Um valor de +1 significa que os dois itens de dimensão sempre sobem e caem juntos, 0 significa que não há relação e -1 significa que eles sempre se movem em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem ter uma forte correlação. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
+* [!UICONTROL **Intensidade da correlação**]: mostra a proximidade entre cada item de dimensão de linha e cada item de dimensão de coluna ao longo do intervalo de datas do painel para a métrica selecionada, como uma correlação linear de -1 a +1. Um valor de +1 significa que os dois itens de dimensão sempre sobem e caem juntos, 0 significa que não há relação e -1 significa que eles sempre se movem em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem ter uma forte correlação. <!-- SME CHECK: Confirm that the linear correlation is Pearson. -->
 
   A correlação é calculada usando a granularidade de tempo selecionada na configuração [!UICONTROL **Granularidade de correlação**], que pode afetar o resultado. Por exemplo, os dados diários normalmente flutuam mais do que os dados mensais, de modo que os mesmos dois itens de dimensão podem mostrar uma correlação mais fraca com a granularidade do dia e uma correlação mais forte com a granularidade do mês. Por padrão, a granularidade é baseada no intervalo de datas do painel, portanto, alterar o intervalo de datas também pode alterar a intensidade da correlação. Para ver a correlação em uma granularidade diferente, altere a configuração [!UICONTROL **Granularidade da correlação**]. Para obter mais informações, consulte [Editar as configurações de Matriz](#edit-the-matrix-settings).
 
@@ -135,7 +135,7 @@ Depois de criar uma visualização de matriz, é possível alterar suas configur
 
 Para editar as configurações de Matriz:
 
-1. Em uma visualização de Matriz, selecione ![Editar](/help/assets/icons/Edit.svg) ao lado do subtítulo na parte superior da visualização. O subtítulo resume as configurações atuais, como a métrica e as dimensões.
+1. Em uma visualização de Matriz, selecione o ícone **Editar** ![Editar](/help/assets/icons/Edit.svg) ao lado do subtítulo na parte superior da visualização. O subtítulo resume as configurações atuais, como a métrica e as dimensões.
 
 1. Altere qualquer uma das configurações descritas em [Criar uma visualização de matriz](#build-a-matrix-visualization).
 
@@ -201,7 +201,7 @@ Para criar um segmento:
 
 1. Select [!UICONTROL **Criar segmento**].
 
-   O construtor de segmentos é exibido. Na seção [!UICONTROL **Definição**], a definição de segmento é criada com base no item de dimensão da linha e no item de dimensão da coluna para a célula selecionada.
+   O Construtor de segmentos é aberto. Na seção [!UICONTROL **Definição**], a definição de segmento é criada com base no item de dimensão da linha e no item de dimensão da coluna para a célula selecionada.
 
 1. Especifique um título para o segmento e faça quaisquer outras alterações desejadas. Para obter mais informações sobre como criar um segmento, consulte [Construtor de segmentos](/help/components/segments/seg-builder.md).
 
