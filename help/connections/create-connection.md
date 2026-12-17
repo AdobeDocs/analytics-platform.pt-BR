@@ -810,7 +810,7 @@ Para habilitar a filtragem de linhas, selecione **[!UICONTROL Habilitar filtrage
 
 * Para adicionar uma condição:
 
-  1. Selecione ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL Adicionar condição]**.
   1. Forneça detalhes sobre a condição.
      1. Para selecionar um campo dos dados do evento, use o menu suspenso **[!UICONTROL Campo]**. Todos os campos definidos no esquema associado ao conjunto de dados do evento estão disponíveis para seleção.
      1. Para selecionar um operador, use o menu suspenso **[!UICONTROL Operador]**. Você pode selecionar entre:
