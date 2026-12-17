@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '1727'
+source-wordcount: '1816'
 ht-degree: 1%
 ---
 
@@ -37,7 +37,7 @@ ht-degree: 1%
 
 A visualização de matriz no Analysis Workspace permite visualizar como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam entre si.
 
-Os itens de Dimension para uma dimensão são mostrados como linhas (ao longo do eixo Y), enquanto os itens de dimensão para a outra dimensão são mostrados como colunas (ao longo do eixo X). Cada célula de interseção mostra os dados de sobreposição ou correlação, que se baseiam na métrica escolhida.
+Os itens de Dimension para uma dimensão são mostrados como linhas (ao longo do eixo Y), enquanto os itens de dimensão para a outra dimensão são mostrados como colunas (ao longo do eixo X). Cada célula de interseção mostra dados de sobreposição ou dados de correlação, com base na métrica escolhida.
 
 Por exemplo, a visualização de matriz a seguir mostra a contagem de sobreposição de eventos para nomes de dispositivos por código de país.
 
@@ -51,11 +51,11 @@ Por exemplo, a visualização de matriz a seguir mostra a contagem de sobreposi�
 
 ## Recursos principais
 
-* **Comparar duas dimensões diferentes**: veja como os itens de dimensão em uma dimensão se relacionam com itens em outra dimensão.
+* **Comparar duas dimensões diferentes**: veja como os itens de dimensão em uma dimensão se relacionam com os itens de dimensão em outra dimensão.
 
 * **Comparar uma dimensão com ela mesma**: veja como os itens de dimensão na mesma dimensão se relacionam entre si.
 
-* **Escolha os itens de dimensão a serem comparados**: por padrão, os itens de dimensão com os valores de métrica mais altos são incluídos na matriz. Como alternativa, você pode pesquisar os itens de dimensão específicos que deseja comparar. Para obter mais informações, consulte [Criar uma visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization).
+* **Escolha os itens de dimensão para comparar**: por padrão, os itens de dimensão com os valores de métrica mais altos são incluídos na Matriz. Como alternativa, você pode pesquisar os itens de dimensão específicos que deseja comparar. Para obter mais informações, consulte [Criar uma visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization).
 
 * **Sobreposição**: veja o valor da métrica escolhida para as pessoas, sessões ou eventos que incluem um item de dimensão de linha e um item de dimensão de coluna. Para obter mais informações, consulte [Entender a contagem de sobreposição e a intensidade da correlação](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength).
 
@@ -67,19 +67,19 @@ Por exemplo, a visualização de matriz a seguir mostra a contagem de sobreposi�
 
 ### Sobreposição
 
-Escolha [!UICONTROL **Contagem de sobreposição**] ao criar a visualização de matriz para descobrir onde os itens de dimensão ocorrem juntos.
+Escolha [!UICONTROL **Contagem de sobreposição**] ao criar a visualização de matriz para descobrir onde os itens de dimensão ocorrem juntos no contêiner selecionado.
 
 | Insight | Exemplos | Configuração de matriz |
 |---------|----------|---------|
-| Encontre padrões e lacunas em duas dimensões. | <ul><li>Quais campanhas têm bom desempenho em algumas regiões, mas não em outras?</li><li>Quais tipos de conteúdo têm melhor desempenho em cada tipo de dispositivo?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais campanhas têm bom desempenho em algumas regiões, mas não em outras:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Campanha_</li><li>[!UICONTROL **Dimensão da coluna**]: _Região_</li><li>[!UICONTROL **Métrica**]: _Pedidos_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Sessão**]</li></ul><p>Cada célula mostra os pedidos de sessões que incluíam a campanha e a região. Compare as células na linha de uma campanha para ver as regiões em que a campanha tem bom ou mau desempenho.</p> |
 | Analisar quais produtos foram comprados ou visualizados juntos. | <ul><li>Quais produtos são comprados juntos na mesma ordem?</li><li>Quais pares de produtos as mesmas pessoas visualizam, adicionam ao carrinho ou compram em qualquer combinação?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais produtos são comprados juntos na mesma ordem:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Nome do produto_</li><li>[!UICONTROL **Dimensão da coluna**]: _Nome do produto_</li><li>[!UICONTROL **Métrica**]: _Pedidos_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Evento**]</li></ul><p>Cada célula mostra o número de pedidos que incluíam ambos os produtos.</p><p>Para ver com quais pares de produtos as mesmas pessoas interagem, use _Pessoas_ como métrica e [!UICONTROL **Pessoa**] como contêiner. Cada célula mostra o número de pessoas que tinham ambos os produtos em qualquer um dos eventos, por exemplo, visualizando um produto e comprando o outro.</p> |
-| Analise o comportamento entre canais. | <ul><li>Quantas pessoas vieram de cada combinação de canais de marketing?</li><li>Quantas pessoas usam cada combinação de dispositivos ou fontes de dados, como um celular e um tablet?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quantas pessoas vieram de cada combinação de canais de marketing:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Canal de marketing_</li><li>[!UICONTROL **Dimensão da coluna**]: _Canal de marketing_</li><li>[!UICONTROL **Métrica**]: _Pessoas_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Pessoa**]</li></ul><p>Cada célula mostra o número de pessoas que vieram de ambos os canais de marketing.</p> |
+| Analise o comportamento entre canais. | <ul><li>Quantas pessoas vieram de cada combinação de canais de marketing?</li><li>Quantas pessoas usam cada combinação de dispositivos ou fontes de dados (como um celular e um tablet) na mesma sessão?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quantas pessoas vieram de cada combinação de canais de marketing:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Canal de marketing_</li><li>[!UICONTROL **Dimensão da coluna**]: _Canal de marketing_</li><li>[!UICONTROL **Métrica**]: _Pessoas_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Pessoa**]</li></ul><p>Cada célula mostra o número de pessoas que vieram de ambos os canais de marketing.</p><p>Você pode usar os seguintes componentes e valores para ver quantas pessoas usam cada combinação de dispositivos ou fontes de dados (como um celular e um tablet) na mesma sessão:</p> <ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Dispositivo_</li><li>[!UICONTROL **Dimensão da coluna**]: _Dispositivo_</li><li>[!UICONTROL **Métrica**]: _Pessoas_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Sessão**]</li></ul> <p>Cada célula mostra o número de pessoas que usaram ambos os dispositivos na mesma sessão.</p> |
+| Encontre padrões e lacunas em duas dimensões. | <ul><li>Quais campanhas têm bom desempenho em algumas regiões, mas não em outras?</li><li>Quais tipos de conteúdo têm melhor desempenho em cada tipo de dispositivo?</li></ul> | Por exemplo, ao [configurar a visualização de matriz](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization), você pode usar os seguintes componentes e valores para ver quais campanhas têm bom desempenho em algumas regiões, mas não em outras:<ul><li>[!UICONTROL **Tipo de matriz**]: [!UICONTROL **Contagem de sobreposição**]</li><li>[!UICONTROL **Dimensão da linha**]: _Campanha_</li><li>[!UICONTROL **Dimensão da coluna**]: _Região_</li><li>[!UICONTROL **Métrica**]: _Pedidos_</li><li>[!UICONTROL **Contêiner**]: [!UICONTROL **Sessão**]</li></ul><p>Cada célula mostra os pedidos de sessões que incluíam a campanha e a região. Compare as células na linha de uma campanha para ver as regiões em que a campanha tem bom ou mau desempenho.</p> |
 
 {style="table-layout:auto"}
 
 ### Correlação
 
-Escolha [!UICONTROL **Força de correlação**] ao criar a visualização de matriz para encontrar itens de dimensão cujas linhas de tendência se movem juntas ou em direções opostas.
+Escolha [!UICONTROL **Força de correlação**] ao criar a visualização de matriz para encontrar itens de dimensão cujas linhas de tendência se movem juntas ou em direções opostas. Você pode clicar com o botão direito do mouse em qualquer célula da visualização para [exibir os dados de tendência](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#view-trend-data).
 
 | Insight | Exemplos | Configuração de matriz |
 |---------|----------|---------|
@@ -93,7 +93,7 @@ Escolha [!UICONTROL **Força de correlação**] ao criar a visualização de mat
 
 ## Escolha entre as visualizações Matriz, Tabela de forma livre, Venn ou Dispersão
 
-A visualização de matriz tem semelhanças com [o uso de várias colunas de dimensão em uma tabela de forma livre](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), a [visualização de Venn](/help/analysis-workspace/visualizations/venn.md) e a [visualização de dispersão](/help/analysis-workspace/visualizations/scatterplot.md). Cada visualização mostra como os componentes se relacionam entre si, mas diferem nos componentes que usam e como exibem os resultados.
+A visualização de matriz tem semelhanças com [o uso de várias colunas de dimensão em uma tabela de forma livre](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md), a [visualização de Venn](/help/analysis-workspace/visualizations/venn.md) e a [visualização de dispersão](/help/analysis-workspace/visualizations/scatterplot.md). Todas essas visualizações mostram como os componentes se relacionam entre si, mas diferem nos componentes que usam e como exibem os resultados.
 
 ### Quando usar cada visualização
 
