@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 86%
+source-wordcount: '7300'
+ht-degree: 83%
 ---
 # Gerenciar conexões {#manage-connections}
 
@@ -113,7 +114,7 @@ Para aplicar um filtro à lista de conexões, selecione ![Filtro](/help/assets/i
 | **[!UICONTROL Usar no CJA]** | Selecione **[!UICONTROL Ativado]** para mostrar apenas as conexões habilitadas para uso com o Customer Journey Analytics. Selecione **[!UICONTROL Desativado]** para mostrar apenas as conexões que ainda não estão habilitadas para uso com o Customer Journey Analytics. |
 | **[!UICONTROL Integrações]** | Somente as conexões com integrações selecionadas são exibidas. |
 
-Selecione ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar o painel de filtros.
+Select ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Ocultar filtros]** para ocultar o painel de filtros.
 
 ### Editar uma conexão
 
@@ -469,22 +470,22 @@ Quando uma linha do conjunto de dados é selecionada na tabela de conjuntos de d
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="Linhas relatáveis principais do perfil do empresário"
 >abstract="O número total de linhas relatáveis de perfil de empresa disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação ao mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024."
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="Linhas relatáveis históricas de perfil de empresa"
 >abstract="O número total de linhas relatáveis de perfil de empresa disponíveis durante um período superior aos últimos 13 meses no mês atual, com uma variação percentual em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="Linhas relatáveis principais do perfil de empresa"
 >abstract="As linhas relatáveis principais do perfil de empresa são valores instantâneos, não totais agregados. Esses valores são atualizados dinamicamente com base no último mês do intervalo de datas selecionado. Os valores refletem o instantâneo do mês selecionado."
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="Linhas relatáveis históricas do perfil de empresa"
 >abstract="As linhas relatáveis históricas do perfil de empresa são valores instantâneos, não totais agregados. Esses valores são atualizados dinamicamente com base no último mês do intervalo de datas selecionado. Os valores refletem o instantâneo do mês selecionado."
 
@@ -512,26 +513,25 @@ Essa interface ajuda você a determinar se o uso do Customer Journey Analytics e
 
 Para cada módulo ao qual você tem direito, uma seção que pode ser recolhida está disponível com detalhes de uso.
 
-### Uso do CJA
+### Uso do Customer Journey Analytics
 
-A interface de **[!UICONTROL Uso do CJA]** usa as seguintes métricas:
+
+A interface de **[!UICONTROL uso do Customer Journey Analytics]** usa as seguintes métricas:
 
 | Nome da métrica | Descrição |
 |---|---|
-| **Linhas relatáveis históricas** | Contagem de linhas para um período anterior a 13 meses. |
-| **Principais linhas relatáveis** | Contagem de linhas dos últimos 13 meses. |
+| **Linhas reportáveis de dados principais** | Contagem de linhas dos últimos 13 meses. |
+| **Linhas de capacidade de dados estendida** | Contagem de linhas disponíveis por um período superior a 13 meses. |
+| **Linhas assimiladas** | Quantas linhas são assimiladas por um período específico. |
 | **Volume de dados principais** | Quantidade total de dados armazenados em disco. |
 | **Tamanho médio das linhas** | Quantidade média de armazenamento consumido para cada linha de dados assimilados e armazenados. |
-| **Linhas assimiladas** | Quantas linhas foram assimiladas para o período especificado. |
-| **Linhas relatáveis** | Quantas linhas de dados você possui como parte da conexão no período especificado. |
-| **Linhas cumulativas** | Quantas linhas foram assimiladas até o mês especificado. |
 
 >[!NOTE]
 >
 >Desde julho de 2024, os dados são coletados para os registros principal, histórico e total. Entre em contato com o gerente da conta para obter dados históricos anteriores.
 >
 
-A interface **[!UICONTROL Uso do CJA]** consiste em dois painéis:
+A interface **[!UICONTROL Uso do Customer Journey Analytics]** consiste em dois painéis:
 
 * O painel **[!UICONTROL Métricas de uso principais]**, que exibe:
 
@@ -583,7 +583,7 @@ A interface **[!UICONTROL Uso do CJA]** consiste em dois painéis:
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
 
   +++
@@ -608,8 +608,8 @@ A interface **[!UICONTROL Uso do Content Analytics]** consiste em dois painéis:
 
   * Duas visualizações de resumo que exibem o total e o percentual do mês anterior para:
 
-    * **[!UICONTROL Linhas Relatáveis Principais Do Analytics Principal]**. O número total de linhas específicas do Content Analytics disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação com o mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024.
-    * **Linhas mensais do Content Analytics**. Rastreia o número de linhas do Content Analytics disponíveis para relatórios. Linhas relatáveis são as linhas assimiladas menos as linhas que são ignoradas e excluídas durante a assimilação. As linhas relatáveis servem como uma métrica principal para cobrança e uso de dados.
+    * **[!UICONTROL Principais linhas reportáveis do Analytics principal]**. O número total de linhas específicas do Content Analytics disponíveis nos últimos 13 meses para o mês atual, com uma variação percentual em comparação com o mês anterior.  Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora do evento de janeiro de 2023 a janeiro de 2024.
+    * **[!UICONTROL Linhas mensais do Content Analytics]**. Rastreia o número de linhas do Content Analytics disponíveis para relatórios. Linhas relatáveis são as linhas assimiladas menos as linhas que são ignoradas e excluídas durante a assimilação. As linhas relatáveis servem como uma métrica principal para cobrança e uso de dados.
 
   * Uma visualização de barra vertical empilhada que mostra as **[!UICONTROL Linhas Principais do Content Analytics]** dos últimos 13 meses.
 
@@ -640,40 +640,44 @@ A interface **[!UICONTROL Uso do Content Analytics]** consiste em dois painéis:
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
   +++
 
 
-### Uso do CJA B2B Edition
+### Uso do Customer Journey Analytics B2B Edition
 
-A interface de **[!UICONTROL Uso do CJA B2B edition]** usa as seguintes métricas:
+A interface de **[!UICONTROL Uso do Customer Journey Analytics B2B edition]** usa as seguintes métricas:
 
 | Nome da métrica | Descrição |
 |---|---|
-| **BPP Relatável Principal** | O número total de linhas reportáveis de perfil de empresário disponíveis nos últimos 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior.  Por exemplo, em 1.º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento de janeiro de 2023 a janeiro de 2024. |
-| **BPP Histórico Relatável** | O número total de linhas reportáveis de perfil de empresário disponíveis durante um período superior a 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023. |
+| **Principais perfis empresariais reportáveis** | O número total de linhas reportáveis de perfil de empresário disponíveis nos últimos 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior.  Por exemplo, em 1.º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento de janeiro de 2023 a janeiro de 2024. |
+| **Perfis históricos de empresários reportáveis** | O número total de linhas reportáveis de perfil de empresário disponíveis durante um período superior a 13 meses para o mês atual, com uma alteração de porcentagem em comparação ao mês anterior. Por exemplo, em 1º de fevereiro de 2024, o número mostra o total de linhas disponíveis com um carimbo de data e hora de evento anterior a janeiro de 2023. |
+
+>[!IMPORTANT]
+>
+>Os números de perfis de empresários relatados são a soma dos perfis de empresários para cada conexão. os perfis empresariais não são desduplicados em conexões, mas são aditivos.
 
 >[!NOTE]
 >
 >Desde julho de 2024, os dados são coletados para os registros principal, histórico e total. Entre em contato com o gerente da conta para obter dados históricos anteriores.
 >
 
-A interface **[!UICONTROL Uso do CJA B2B edition]** consiste em um painel que mostra subpainéis para:
+A interface **[!UICONTROL Uso do Customer Journey Analytics B2B edition]** consiste em um painel que mostra subpainéis para:
 
-+++ BPP reportável principal
++++ Principais perfis de empresários reportáveis.
 
-O subpainel **[!UICONTROL PRINCIPAIS BPP]** reportáveis mede o número total de registros mensais principais de perfis empresariais reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
+O subpainel **[!UICONTROL Principais perfis empresariais reportáveis]** mede o número total de registros principais mensais de perfis empresariais reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
 
-Você pode passar o mouse sobre pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam a **[!UICONTROL BPP Relatável Principal]** e **[!UICONTROL BPP Relatável Histórico]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
+Você pode passar o mouse sobre os pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam aos **[!UICONTROL perfis empresariais Principais reportáveis]** e **[!UICONTROL perfis empresariais Históricos reportáveis]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
 
 +++
 
-+++ BPP histórico reportável.
++++ Perfis históricos de empresários reportáveis.
 
-O subpainel **[!UICONTROL BPP histórico reportável]** mede o número total de registros mensais históricos de perfis de empresários reportáveis adicionados ao sistema a cada mês, fornecendo à insight taxas de crescimento e assimilação de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
+O subpainel **[!UICONTROL Perfis históricos de empresários que devem ser relatados]** mede o número total de registros mensais de perfis históricos de empresários que devem ser relatados adicionados ao sistema a cada mês, fornecendo à insight taxas de assimilação e crescimento de dados. O subpainel fornece um resumo do total de linhas assimiladas deste mês e a mudança em relação ao mês anterior.
 
-Você pode passar o mouse sobre pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam a **[!UICONTROL BPP Relatável Principal]** e **[!UICONTROL BPP Relatável Histórico]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
+Você pode passar o mouse sobre os pontos de dados na visualização para exibir um pop-up com mais detalhes que se aplicam aos **[!UICONTROL perfis empresariais Principais reportáveis]** e **[!UICONTROL perfis empresariais Históricos reportáveis]**. Use o ![Calendário](/help/assets/icons/Calendar.svg) para selecionar o intervalo de tempo.
 
 +++
 
@@ -688,14 +692,31 @@ Para meses anteriores a setembro de 2024, os dados foram coletados no nível do 
   | Opções de **[!UICONTROL Exibir por]** | Opções de **[!UICONTROL Detalhar por]** |
   |---|---|
   | **[!UICONTROL Conexão]** | **[!UICONTROL -]** e **[!UICONTROL Conjunto de dados]** |
-  | **[!UICONTROL Conjunto de dados]** | **[!UICONTROL -]** |
   | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
   | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
 +++
 
+
+#### Relatar perfis empresariais para uma conexão
+
+Você pode obter perfis aproximados de empresários para uma única conexão no Analysis Workspace por meio de um relatório simples.
+
+1. Use uma visualização de dados que contenha todos os eventos para uma única conexão sem filtros de evento aplicados.
+1. Crie uma tabela de forma livre.
+   1. Use a dimensão **[!UICONTROL Mês]**.
+   1. Use a métrica **[!UICONTROL Pessoas]**.
+   1. Aplique uma segmentação por conjunto de dados para ver os perfis empresariais por conjunto de dados.
+
+
+   ![Projeto do Workspace para relatar perfis empresariais em uma única conexão](assets/report-bpp-connection.png)
+
+A métrica mensal **[!UICONTROL Pessoas]** corresponde aos perfis empresariais porque:
+
+* Em uma conexão baseada em conta, quando os dados são assimilados, uma ID exclusiva é criada para cada par de conta + pessoa encontrado no conjunto de dados do evento. Esse par conta + pessoa é usado como o identificador de pessoa para a métrica pessoas. Se uma ID de pessoa estiver vinculada a duas contas diferentes, ela será tratada como duas pessoas.
+* O Analysis Workspace relata apenas as contagens de eventos e a cobrança da Adobe só verifica os conjuntos de dados do evento.
 
 ### Uso de streaming de mídia
 
@@ -748,7 +769,7 @@ A interface **[!UICONTROL Uso de Mídia de Streaming]** consiste em dois painéi
     | **[!UICONTROL Sandbox]** | **[!UICONTROL Conexão]** |
     | **[!UICONTROL Tag]** | **[!UICONTROL Conexão]** |
 
-  Você pode selecionar um mês para o qual deseja obter o detalhamento. Selecione um mês em **[!UICONTROL Mês de detalhamento]**.
+  Você pode selecionar um mês para o qual deseja obter o detalhamento. Select um mês a partir de **[!UICONTROL Mês do detalhamento]**.
 
   +++
 
