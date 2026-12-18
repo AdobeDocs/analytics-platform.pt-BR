@@ -2,7 +2,7 @@
 user-guide-title: Guia do Customer Journey Analytics
 user-guide-description: Saiba mais sobre o Adobe Customer Journey Analytics e como usar o Analysis Workspace com dados da Experience Platform.
 breadcrumb-title: Guia do Customer Journey Analytics
-source-git-commit: d4dd3614d45f87aed10125d7119eb502ef979276
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
 source-wordcount: '1535'
 ht-degree: 88%
@@ -32,7 +32,7 @@ ht-degree: 88%
     + [Página de destino](../getting-started/landing.md)
     + [Perguntas frequentes](../getting-started/cja-faq.md)
     + [Comparar com soluções de BI](../getting-started/cja-vs-bi.md)
-    + {hide-from-toc}[Transformar e filtrar dados](../getting-started/transform-filter-data.md)
+    + [Transformar e filtrar dados](../getting-started/transform-filter-data.md)
     + {hide-from-toc}[Comparação de produtos do Analytics](/help/getting-started/analytics-product-comparison.md)
   + Customer Journey Analytics B2B Edition {#cja-b2b}
     + [Visão geral](/help/getting-started/cja-b2b-edition.md)
