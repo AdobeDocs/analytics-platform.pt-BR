@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: bd396cb4909d131ed60c97e7101cf85946555e38
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '582'
 ht-degree: 1%
 ---
 # Visão geral dos feeds de dados
@@ -67,7 +67,7 @@ Verifique se você atende a todos os requisitos a seguir antes de usar os feeds 
 
 ## Introdução
 
-Use os artigos a seguir para planejar, migrar e criar feeds de dados.
+Use os artigos a seguir para planejar, migrar, criar e gerenciar os feeds de dados.
 
 ### Planejar os feeds de dados
 
@@ -85,9 +85,11 @@ Use os artigos a seguir para planejar, migrar e criar feeds de dados.
 
 1. [Mapear colunas do feed de dados do Adobe Analytics para o Customer Journey Analytics](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md): encontre o equivalente do Customer Journey Analytics de cada coluna do Adobe Analytics que você deseja manter.
 
-### Criar e configurar feeds de dados
+### Criar, configurar e gerenciar feeds de dados
 
 * [Criar um feed de dados](/help/components/exports/cja-data-feeds/create-feed.md): escolha componentes, configure o agendamento e configure a entrega.
+
+* [Gerenciar feeds de dados](/help/components/exports/cja-data-feeds/df-manage-feeds.md): Editar, parar, pausar, ativar, marcar e arquivar feeds de dados. Também exiba o histórico de tarefas do feed de dados.
 
 * [Segmentação em feeds de dados](/help/components/exports/cja-data-feeds/df-segmentation.md): aplique segmentos para filtrar os dados em um feed de dados.
 
