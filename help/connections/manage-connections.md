@@ -6,7 +6,6 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -36,9 +35,9 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
+source-git-commit: 6c97e9e61e670ea622d01df0c0f90fd0a1b6f413
 workflow-type: tm+mt
-source-wordcount: '7300'
+source-wordcount: '7306'
 ht-degree: 83%
 ---
 # Gerenciar conexões {#manage-connections}
@@ -708,7 +707,7 @@ Você pode obter perfis aproximados de empresários para uma única conexão no 
 1. Crie uma tabela de forma livre.
    1. Use a dimensão **[!UICONTROL Mês]**.
    1. Use a métrica **[!UICONTROL Pessoas]**.
-   1. Aplique uma segmentação por conjunto de dados para ver os perfis empresariais por conjunto de dados.
+   1. (opcionalmente) Aplique uma segmentação por id de conjunto de dados para ver os perfis empresariais de um conjunto de dados em uma conexão.
 
 
    ![Projeto do Workspace para relatar perfis empresariais em uma única conexão](assets/report-bpp-connection.png)
