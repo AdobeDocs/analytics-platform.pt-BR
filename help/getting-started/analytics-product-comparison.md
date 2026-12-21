@@ -1,6 +1,6 @@
 ---
 title: Comparação de produtos do Customer Journey Analytics
-description: Compare os atributos do cliente dos relatórios do Jornada Analytics e das ferramentas de exportação, como Analysis Workspace, Report Builder, Exportação completa de tabela, Feeds de dados, APIs e MCP.
+description: Compare atributos de ferramentas de relatório e exportação do Customer Journey Analytics, como Analysis Workspace, Report Builder, Exportação completa de tabela, Feeds de dados, APIs e MCP.
 keywords: sequência de cliques;feed de dados;datafeed;comparação de produto;Analysis Workspace;Report Builder;Exportação de tabela completa
 feature: Components
 hold: true
@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '399'
-ht-degree: 43%
+source-wordcount: '411'
+ht-degree: 42%
 ---
 
 # Comparação de produtos do Analytics
@@ -43,12 +43,12 @@ Use esta página para comparar os relatórios do Customer Journey Analytics e as
 | **Onde a filtragem de bot é aplicada** <br> [Saiba mais](/help/data-views/create-dataview.md#segment-settings) | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados | Visualização de dados |
 | **Limite de linha visível (antes da paginação)** | 400 | 50,000 | Limite de 3 milhões, 30 milhões, 150 milhões ou 300 milhões, dependendo do nível | Dependente da camada | 50,000 | 50,000 | 50,000 | 50,000 |
 | **Várias visualizações de dados** | Sim, um projeto pode conter dados de várias visualizações de dados | Sim, um projeto pode conter dados de várias visualizações de dados | Não, uma exportação pode conter dados de apenas uma visualização de dados | Não, uma exportação pode conter dados de apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Não, cada consulta pode referenciar apenas uma visualização de dados | Sim, se solicitado pelo usuário |
-| **Número de colunas da dimensão** | Até 5 | ? | Até 10 | Ilimitado | Até 5 | ? | ? | ? |
-| **Número de colunas de métrica** | ? | ? | Até 10 | Ilimitado | ? | ? | ? | ? |
+| **Número de colunas da dimensão** | Até 5 | ? | Até 10 | Ilimitado, para [dimensões com suporte](/help/components/exports/cja-data-feeds/df-components.md#unsupported-dimensions) | Até 5 | ? | ? | ? |
+| **Número de colunas de métrica** | ? | ? | Até 10 | Ilimitado, para [métricas suportadas](/help/components/exports/cja-data-feeds/df-components.md#unsupported-metrics) | ? | ? | ? | ? |
 | **Segmentação** <br> [Saiba mais](/help/components/segments/seg-overview.md) | Sim | Sim | Sim | Sim, com [limitações](/help/components/exports/cja-data-feeds/df-segmentation.md) | Sim | Sim | Sim | Sim |
 | **Métricas calculadas** <br> [Saiba mais](/help/components/calc-metrics/calc-metr-overview.md) | Sim | Sim | Sim, com [limitações](/help/analysis-workspace/export/export-cloud.md#calculated-metric-functions-support) | Não | Sim | Sim | Sim | Sim |
 | **Campos derivados** <br> [Saiba mais](/help/data-views/derived-fields/derived-fields.md) | Sim | Sim | Sim | Sim | Sim | Sim | Sim | Sim |
-| **Atribuição** <br> [Saiba mais](/help/analysis-workspace/attribution/overview.md) | Sim | Limitado | Sim, com [limitações](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | Não | Sim | Sim | Sim | Sim |
+| **Atribuição** <br> [Saiba mais](/help/analysis-workspace/attribution/overview.md) | Sim | Limitado | Sim, com [limitações](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | Não<p>As configurações de persistência de visualização de dados são aplicadas.</p> | Sim | Sim | Sim | Sim |
 | **Delivery programado** | Sim | Sim | Sim | Sim | — | — | — | — |
 | **Destinos do delivery** | Email | Email | Amazon S3, Azure RBAC, Azure SAS, GCP | Amazon S3, Azure RBAC, Azure SAS, GCP | — | — | — | — |
 

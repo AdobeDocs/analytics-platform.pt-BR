@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '7581'
+source-wordcount: '7634'
 ht-degree: 90%
 ---
 
@@ -70,6 +70,7 @@ Foram feitas as seguintes atualizações na documentação do Customer Journey A
 | Recurso | Descrição |
 |---|---|
 | **dezembro de 2026** | |
+| Transformar e filtrar dados | Adição de [Transformar e filtrar dados](/help/getting-started/transform-filter-data.md), que compara as opções para transformar e filtrar dados no Experience Platform e no Customer Journey Analytics. Para cada opção, o artigo explica onde se aplica no fluxo de dados, se afeta os dados históricos e outros aplicativos da Experience Platform, bem como suas vantagens e limitações. |
 | Medidas de proteção para a pessoa B2B para a compilação de conta | Adicionadas [medidas de proteção](/help/technotes/guardrails.md) para linhas reportáveis por conta e para a pessoa B2B para a janela de pesquisa de compilação de conta e frequência de repetição. Também foram removidas linhas duplicadas e esclarecidos os nomes das medidas de proteção da visualização de dados. |
 | Grades de proteção para linhas por conexão por ano | Atualização da [garantia para linhas por conexão por ano](/help/technotes/guardrails.md#data-transfer-limits) com limites mais altos para alguns data centers. |
 | **novembro de 2026** | |

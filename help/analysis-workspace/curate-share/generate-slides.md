@@ -124,7 +124,7 @@ As histórias de dados consistem em um slide de título, um slide de resumo exec
 
 1. Vá para o projeto do Workspace que contém os dados que você deseja usar como a base da sua apresentação de slides.
 
-1. Selecione **[!UICONTROL Gerar slides]** no canto superior direito da página.
+1. Select **[!UICONTROL Gerar slides]** no canto superior direito da página.
 
    A caixa de diálogo Gerar slides é exibida.
 
@@ -144,13 +144,13 @@ As histórias de dados consistem em um slide de título, um slide de resumo exec
    - **[!UICONTROL Annotations]** - Choose whether annotations are visible in your generated slide presentation. For more information about annotations, see [Annotations overview](/help/components/annotations/overview.md).  -  
    -->
 
-1. (Condicional) Selecione **[!UICONTROL Tema padrão]** se quiser gerar slides em menos etapas e se um tema corporativo não for necessário para a apresentação de slides.
+1. (Condicional) **[!UICONTROL Tema padrão]** do Select se você quiser gerar slides em menos etapas e se um tema corporativo não for necessário para a apresentação de slides.
 
    Basta escolher o tema de cores da sua apresentação selecionando a cor desejada.
 
    ![Gerar slides com o tema padrão](assets/generate-slides-default-theme.png)
 
-1. (Condicional) Selecione **[!UICONTROL Carregar modelo]** se a apresentação de slides precisar corresponder a um tema corporativo. Essa opção exige que você faça upload de um modelo personalizado e aplique seus estilos personalizados.
+1. (Condicional) Select **[!UICONTROL Carregar modelo]** se a apresentação de slides precisar corresponder a um tema corporativo. Essa opção exige que você faça upload de um modelo personalizado e aplique seus estilos personalizados.
 
    O modelo personalizado mais recente que você carregou é armazenado localmente no cache do navegador e está disponível ao gerar apresentações de slides futuras.
 
@@ -170,7 +170,7 @@ As histórias de dados consistem em um slide de título, um slide de resumo exec
 
       Ou
 
-      Selecione **[!UICONTROL Procurar]** e procure e selecione seu modelo em branco que tenha seus estilos personalizados aplicados do sistema de arquivos.
+      Select **[!UICONTROL Navegue]**, procure e selecione seu modelo em branco que tenha seus estilos personalizados aplicados do sistema de arquivos.
 
    1. Na seção **[!UICONTROL Mapeamento de layout]**, cada layout de slide usado em apresentações geradas é mapeado automaticamente para um slide do tema carregado. Revise as seleções para verificar se estão corretas.
 
@@ -188,7 +188,7 @@ As histórias de dados consistem em um slide de título, um slide de resumo exec
 
       Ou
 
-      Selecione **[!UICONTROL Procurar]** e procure e selecione seu modelo personalizado no sistema de arquivos.
+      Select **[!UICONTROL Navegue]** e, em seguida, navegue até o modelo personalizado e selecione-o no sistema de arquivos.
 
       Verifique se o arquivo carregado tem layouts principais com os seguintes nomes: &quot;Title_Slide&quot;, &quot;Section_Divider&quot;, &quot;Title_Text&quot;, &quot;Title_Chart&quot;, &quot;Title_Two_Content_Mixed&quot;, &quot;Title_Three_Content_Mixed&quot;.
 
@@ -206,7 +206,7 @@ As histórias de dados consistem em um slide de título, um slide de resumo exec
 
    +++
 
-1. Selecione **[!UICONTROL Exportar PPT]**.
+1. Select **[!UICONTROL Exportar PPT]**.
 
    A apresentação .pptx é baixada automaticamente para sua estação de trabalho.
 
@@ -224,10 +224,10 @@ Os administradores de perfil de produto cujas organizações têm licença para 
 
 No [!UICONTROL Adobe Admin Console], a permissão [!UICONTROL Reporting Tools] **[!UICONTROL Narrativa de dados]** determina o acesso a esse recurso. Um [administrador de perfil de produto](https://helpx.adobe.com/br/enterprise/using/manage-product-profiles.html) precisa seguir estas etapas no [!UICONTROL Admin Console] se quiser desabilitar o acesso:
 1. Navegue até **[!UICONTROL Admin Console]** > **[!UICONTROL Produtos e serviços]** > **[!UICONTROL Customer Journey Analytics]** > **[!UICONTROL Perfis de produtos]**
-1. Selecione o título do perfil de produto para o qual você deseja fornecer acesso à [!UICONTROL narrativa de dados].
+1. Select o título do perfil de produto para o qual você deseja fornecer acesso à [!UICONTROL narrativa de dados].
 1. No perfil de produto específico, selecione **[!UICONTROL Permissões]**.
 1. Selecione ![Editar](/help/assets/icons/Edit.svg) para editar as **[!UICONTROL Ferramentas de relatório]**.
-1. Selecione ![AddCircle](/help/assets/icons/RemoveCircle.svg) para remover **Data storytelling** de **[!UICONTROL Itens de permissão incluídos]**.
+1. Select ![AddCircle](/help/assets/icons/RemoveCircle.svg) para remover **Data storytelling** de **[!UICONTROL itens de permissão incluídos]**.
 
    <!--add screenshot of permission in the admin console-->
 

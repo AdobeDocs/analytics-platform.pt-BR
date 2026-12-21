@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '2077'
-ht-degree: 8%
+ht-degree: 11%
 ---
 
 # Configurar uma visualização de matriz
@@ -98,8 +98,8 @@ Consulte [Visão geral da matriz](/help/analysis-workspace/visualizations/matrix
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
->title="Contagem de sobreposição versus intensidade de correlação"
->abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada para pessoas, sessões ou eventos (dependendo do contêiner) que tinham o item de dimensão de linha e o item de dimensão de coluna. Para pessoas e sessões, isso inclui todos os eventos, não apenas os eventos com esses dois itens de dimensão.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próximos os dois itens de dimensão se movem juntos ao longo do tempo para a métrica. Um valor de +1 significa que eles variam na mesma direção, 0 significa que não há relação entre eles e -1 significa que variam em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte.</p>"
+>title="Contagem de sobreposição versus intensidade da correlação"
+>abstract="<p>**Contagem de sobreposição** é o valor da métrica selecionada para pessoas, sessões ou eventos (dependendo do container) que tinham tanto o item de dimensão de linha quanto o item de dimensão de coluna. Para pessoas e sessões, isso inclui todos os eventos, não apenas os eventos com esses dois itens de dimensão.</p><p>**A intensidade da correlação** é uma correlação linear, de -1 a +1, do quão próximos os dois itens de dimensão se movem juntos ao longo do tempo para a métrica. Um valor de +1 significa que eles variam na mesma direção, 0 significa que não há relação entre eles e -1 significa que variam em direções opostas. A intensidade da correlação é calculada separadamente da sobreposição, de modo que os itens de dimensão com pouca sobreposição ainda podem apresentar uma correlação forte.</p>"
 
 <!-- markdownlint-enable MD034 -->
 

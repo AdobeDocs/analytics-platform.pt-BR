@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 2da1c7c78e46205bb143a287e7d24431deb76af7
 workflow-type: tm+mt
-source-wordcount: '632'
-ht-degree: 92%
+source-wordcount: '629'
+ht-degree: 90%
 ---
 # Regras de processamento, VISTA e classificações em comparação ao Preparo de dados
 

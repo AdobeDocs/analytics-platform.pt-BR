@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '1816'
-ht-degree: 1%
+ht-degree: 2%
 ---
 
 # Visão geral da matriz {#matrix-overview}
@@ -31,7 +31,7 @@ ht-degree: 1%
 >[!CONTEXTUALHELP]
 >id="cja_matrix_button"
 >title="Matriz"
->abstract="Mostra como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam com base em uma métrica escolhida."
+>abstract="Mostra como os itens de dimensão de duas dimensões se sobrepõem ou se correlacionam, com base em uma métrica escolhida."
 
 <!-- markdownlint-enable MD034 -->
 

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '4344'
+source-wordcount: '4403'
 ht-degree: 14%
 ---
 # Criar um feed de dados
@@ -97,8 +97,8 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
    | Campo | Função |
    |---------|----------|
    | [!UICONTROL **Nome**] | O nome do feed de dados. Os nomes devem ser exclusivos na visualização de dados selecionada e podem ter até 255 caracteres. <!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
-   | [!UICONTROL **Tags**] | Aplique tags ao feed de dados para facilitar a categorização. <!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
-   | [!UICONTROL **Descrição**] | Especifique uma descrição para o feed de dados (até 500 caracteres). A descrição adicionada fica visível ao editar o feed de dados. |
+   | [!UICONTROL **Tags**] | Aplique tags ao feed de dados para facilitar a categorização. Você também pode adicionar tags posteriormente, conforme descrito em [Marcar um feed de dados](/help/components/exports/cja-data-feeds/df-manage-feeds.md#tag-a-data-feed). |
+   | [!UICONTROL **Descrição**] | Especifique uma descrição para o feed de dados (até 500 caracteres). A descrição adicionada fica visível quando você [exibe os detalhes do feed de dados](/help/components/exports/cja-data-feeds/df-manage-feeds.md#view-data-feed-details) ou [edita o feed de dados](/help/components/exports/cja-data-feeds/df-manage-feeds.md#edit-a-data-feed). |
    | [!UICONTROL **Visualização de dados**] | Select a visualização de dados que contém os dados que você deseja exportar.<p>Considere o seguinte ao selecionar uma visualização de dados:</p> <ul><li>Se vários feeds de dados forem criados para a mesma visualização, cada feed de dados deverá ter definições de coluna diferentes.</li><li>A lista de colunas disponíveis depende da empresa de logon à qual a visualização de dados selecionada pertence. Se você alterar a visualização de dados, a lista de colunas disponíveis poderá ser alterada. </li></ul> |
 
 1. Selecione [!UICONTROL **Próximo**].
@@ -230,6 +230,8 @@ Antes de criar um feed de dados, é importante ter uma compreensão básica dos 
    | [!UICONTROL **Habilitar manifesto**] | Escolha se deseja incluir um arquivo de manifesto em cada entrega do feed de dados. O arquivo de manifesto contém informações para cada arquivo incluído no feed de dados. |
 
 1. Selecione **[!UICONTROL Salvar]**.
+
+   O feed de dados é adicionado à guia [!UICONTROL Feeds de dados] da página [!UICONTROL Exportações]. Para obter informações sobre como editar, parar, pausar, ativar, marcar e arquivar feeds de dados, bem como exibir o histórico de trabalho, consulte [Gerenciar feeds de dados](/help/components/exports/cja-data-feeds/df-manage-feeds.md).
 
 ## Entender a janela de processamento {#data-feed-processing-window}
 
